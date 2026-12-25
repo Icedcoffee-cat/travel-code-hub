@@ -638,9 +638,21 @@ JS = r"""
     var el = e.target;
     if (el && el.classList && (el.classList.contains("langs") || el.classList.contains("chips") || el.classList.contains("mainnav"))) syncFades();
   }, true);
+  function revealActiveLang(){
+    document.querySelectorAll(".langs").forEach(function(nav){
+      var active = nav.querySelector('a[aria-current="true"]');
+      if (!active) return;
+      var delta = active.getBoundingClientRect().left - nav.getBoundingClientRect().left;
+      if (delta < 0 || delta + active.offsetWidth > nav.clientWidth) {
+        nav.scrollLeft = Math.max(0, nav.scrollLeft + delta - 12);
+      }
+    });
+    syncFades();
+  }
   window.addEventListener("resize", syncFades);
-  window.addEventListener("load", syncFades);
+  window.addEventListener("load", function(){ revealActiveLang(); syncFades(); });
   syncFades();
+  revealActiveLang();
 
   if (cards.length) apply();
 })();

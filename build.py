@@ -22,6 +22,7 @@ BASE_URL = "https://travel-code-hub.pages.dev"
 
 # Google Search Console 소유권 확인 태그 (HTML 태그 방식)
 GSC_VERIFICATION = '<meta name="google-site-verification" content="C6HcuB38795-fy4LFLiHCwSodiB9dHZJFsgSxZ6HBmQ" />'
+NAVER_VERIFICATION = '<meta name="naver-site-verification" content="997ca0a24d06fa1803117f531a2ddafd60631dbb" />'
 
 ROOT = Path(__file__).resolve().parent
 DATA_PATH = ROOT / "data" / "deals.json"
@@ -1023,6 +1024,7 @@ def build_page(group, lang, deals, flights):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 {GSC_VERIFICATION}
+{NAVER_VERIFICATION}
 <title>{esc(full_title)}</title>
 <meta name="description" content="{esc(desc)}">
 <link rel="canonical" href="{esc(canonical)}">
@@ -1467,6 +1469,7 @@ def build_deals_page():
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 {GSC_VERIFICATION}
+{NAVER_VERIFICATION}
 <title>{esc(full_title)}</title>
 <meta name="description" content="{esc(desc)}">
 <link rel="canonical" href="{esc(canonical)}">

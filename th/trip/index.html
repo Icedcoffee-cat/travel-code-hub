@@ -164,6 +164,27 @@ h1{margin:0;font-size:clamp(26px,5.4vw,36px);line-height:1.18;letter-spacing:-.0
 .toast-close:active{background:rgba(250,248,244,.3)}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .is-hidden{display:none !important}
+.pins{margin-top:18px;display:grid;gap:10px;min-width:0}
+.pins-head{display:grid;gap:4px;margin:0 2px;min-width:0}
+.pins-kicker{margin:0;font-size:12.5px;letter-spacing:.04em;color:var(--muted);font-weight:700;text-transform:uppercase}
+.pins-title{margin:0;font-size:clamp(19px,3.4vw,24px);line-height:1.28;letter-spacing:-.02em;font-weight:800;text-wrap:balance}
+.pins-note{margin:0;font-size:13px;line-height:1.5;color:var(--muted)}
+.pin-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;min-width:0}
+@media (min-width:820px){.pin-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}}
+.pin{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:14px;display:flex;flex-direction:column;gap:8px;min-width:0;box-shadow:var(--shadow)}
+.pin-top{display:flex;align-items:center;justify-content:space-between;gap:8px;min-width:0}
+.pin-kicker{margin:0;font-size:12px;font-weight:700;color:var(--muted);line-height:1.45;min-width:0;overflow-wrap:anywhere}
+.pin-badge{flex:0 0 auto;display:inline-flex;align-items:center;min-height:22px;padding:1px 8px;border-radius:999px;background:var(--badge-bg);color:var(--badge-txt);font-size:11px;font-weight:800;letter-spacing:.02em;white-space:nowrap;line-height:1.5}
+.pin h3{margin:0;font-size:16.5px;line-height:1.38;font-weight:800;letter-spacing:-.01em;text-wrap:balance;min-width:0;overflow-wrap:anywhere}
+.pin-price{margin:0;font-size:15px;font-weight:800;line-height:1.45;min-width:0;overflow-wrap:anywhere}
+.pin-sub,.pin-caveat{margin:0;font-size:12.5px;line-height:1.55;color:var(--muted);min-width:0;overflow-wrap:anywhere}
+.pin-links{margin:auto 0 0;padding-top:2px;display:flex;flex-wrap:wrap;gap:8px;min-width:0}
+.pin-link{flex:1 1 140px;min-width:0;min-height:44px;padding:8px 14px;display:inline-flex;align-items:center;justify-content:center;border-radius:12px;background:var(--badge-bg);color:var(--badge-txt);font-size:13.5px;font-weight:800;line-height:1.35;text-decoration:none;text-align:center;overflow-wrap:anywhere}
+.pin-link.alt{background:var(--soft);color:var(--text);border:1px solid var(--border)}
+.pin-link:active{background:#3A3A36}
+.pin-link.alt:active{background:var(--subtle)}
+.pins-foot{margin:0 2px;font-size:12px;line-height:1.5;color:var(--muted)}
+html[lang="th"] .pin-kicker,html[lang="th"] .pin-link,html[lang="th"] .pin-badge{line-height:1.6}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none !important}}
 </style>
 </head>
@@ -190,6 +211,8 @@ h1{margin:0;font-size:clamp(26px,5.4vw,36px);line-height:1.18;letter-spacing:-.0
     
     <p class="disc">หน้านี้มีลิงก์พันธมิตร หากคุณจองหรือซื้อผ่านลิงก์ เราอาจได้รับค่าคอมมิชชันโดยไม่มีค่าใช้จ่ายเพิ่มเติม ราคาตรวจสอบ ณ วันที่ระบุและอาจเปลี่ยนแปลงได้ตอนชำระเงิน</p>
   </section>
+
+  
 
   <section class="viewtabs" aria-label="ยอดนิยม / ภูมิภาค / หมวดหมู่"><div class="tabbar" role="tablist" aria-label="View"><button type="button" class="tab" role="tab" id="tab-best" aria-selected="true" aria-controls="panel-best" data-tab="best">ยอดนิยม</button><button type="button" class="tab" role="tab" id="tab-region" aria-selected="false" aria-controls="panel-region" data-tab="region" tabindex="-1">ภูมิภาค</button><button type="button" class="tab" role="tab" id="tab-cat" aria-selected="false" aria-controls="panel-cat" data-tab="cat" tabindex="-1">หมวดหมู่</button></div><div class="tabpanel" id="panel-best" role="tabpanel" aria-labelledby="tab-best"><p class="hint">3 อันดับยอดนิยม — แตะเพื่อไปยังการ์ดนั้น</p><ol class="bestlist"><li><a href="#th-trip-37694225"><span class="rank">1</span><span class="bt">5G eSIM เกาหลีใต้ | ChatGPT พร้อมใช้งาน | แพ็กเกจรายวัน/รวมปริมาณดาต้า | 1–30 วัน</span><span class="bd">-50%</span></a></li><li><a href="#th-trip-37658069"><span class="rank">2</span><span class="bt">eSIM 4G/5G ของ SoftBank ประเทศญี่ปุ่น | TikTok &amp; ChatGPT | 1–30 วัน | QR Code</span><span class="bd">-50%</span></a></li><li><a href="#th-trip-40019044"><span class="rank">3</span><span class="bt">eSIM 4G/5G ยุโรป | TikTok &amp; ChatGPT พร้อมใช้งาน | 1–30 วัน | QR Code</span><span class="bd">-50%</span></a></li></ol></div><div class="tabpanel is-hidden" id="panel-region" role="tabpanel" aria-labelledby="tab-region" hidden><p class="hint">แตะภูมิภาคเพื่อกรองรายการด้านล่าง</p><div class="scrollwrap"><div class="chips" role="group" aria-label="ภูมิภาค"><button type="button" class="chip" data-region-btn="all" aria-pressed="true">ทั้งหมด</button><button type="button" class="chip" data-region-btn="eu" aria-pressed="false">ยุโรป 1</button><button type="button" class="chip" data-region-btn="kr" aria-pressed="false">เกาหลีใต้ 1</button><button type="button" class="chip" data-region-btn="jp" aria-pressed="false">ญี่ปุ่น 1</button><span class="chip-spacer" aria-hidden="true"></span></div><span class="scrollfade" aria-hidden="true"></span></div></div><div class="tabpanel is-hidden" id="panel-cat" role="tabpanel" aria-labelledby="tab-cat" hidden><p class="hint">แตะหมวดหมู่เพื่อกรองรายการด้านล่าง</p><div class="scrollwrap"><div class="chips" role="group" aria-label="หมวดหมู่"><button type="button" class="chip" data-cat-btn="all" aria-pressed="true">ทั้งหมด</button><button type="button" class="chip" data-cat-btn="esim" aria-pressed="false">eSIM 3</button><span class="chip-spacer" aria-hidden="true"></span></div><span class="scrollfade" aria-hidden="true"></span></div></div></section>
 

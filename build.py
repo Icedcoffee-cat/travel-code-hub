@@ -298,6 +298,297 @@ L = {
     },
 }
 
+
+# ─────────────────────────────────────────────────────────────
+# 최상단 핀 섹션 — 최신 쇼츠 주제 3개 (홈 페이지만 · 6개국어)
+#   링크는 모두 2026-12-25 실측·검증된 제휴 링크만 사용한다.
+#   · KLKSHDLDEC 쿠폰은 한국어(ko) 홈 전용.
+#   · 갤럭시 마카오 그랜드 리조트 덱: 2026-11-16~2027-03-25 정비 휴장, 2027-03-26 재개장 예정.
+#   · 알펜시아: 기존 리프트권 링크 판매종료(12/17) → 트립닷컴 호텔 2080807(홀리데이 인 리조트 알펜시아).
+# ─────────────────────────────────────────────────────────────
+_GALAXY_KL = {
+    "ko": "https://www.klook.com/ko/hotels/detail/490967-galaxy-hotel/?aid=145590",
+    "en": "https://www.klook.com/en-US/hotels/detail/490967-galaxy-hotel/?aid=145590",
+    "zh": "https://www.klook.com/zh-HK/hotels/detail/490967-galaxy-hotel/?aid=145590",
+    "ja": "https://www.klook.com/ja/hotels/detail/490967-galaxy-hotel/?aid=145590",
+    "th": "https://www.klook.com/th/hotels/detail/490967-galaxy-hotel/?aid=145590",
+    "pt": "https://www.klook.com/en-US/hotels/detail/490967-galaxy-hotel/?aid=145590",
+}
+_GALAXY_TR = {
+    "ko": "https://kr.trip.com/hotels/macau-hotel-detail-344983/galaxy-hotel/?Allianceid=11539907&SID=337265951&trip_sub3=D21686016",
+    "en": "https://www.trip.com/hotels/macau-hotel-detail-344983/galaxy-hotel/?Allianceid=11539907&SID=337265951&trip_sub3=D21686016",
+    "zh": "https://hk.trip.com/hotels/macau-hotel-detail-344983/galaxy-hotel/?Allianceid=11539907&SID=337265951&trip_sub3=D21686016",
+    "ja": "https://jp.trip.com/hotels/macau-hotel-detail-344983/galaxy-hotel/?Allianceid=11539907&SID=337265951&trip_sub3=D21686016",
+    "th": "https://th.trip.com/hotels/macau-hotel-detail-344983/galaxy-hotel/?Allianceid=11539907&SID=337265951&trip_sub3=D21686016",
+    "pt": "https://br.trip.com/hotels/macau-hotel-detail-344983/galaxy-hotel/?Allianceid=11539907&SID=337265951&trip_sub3=D21686016",
+}
+_ALP_TR = {
+    "ko": "https://kr.trip.com/hotels/pyeongchang-gun-hotel-detail-2080807/holiday-inn-resort-alpensia-pyeongchang-by-ihg/?Allianceid=11539907&SID=337265951&trip_sub3=D21686016",
+    "en": "https://www.trip.com/hotels/pyeongchang-gun-hotel-detail-2080807/holiday-inn-resort-alpensia-pyeongchang-by-ihg/?Allianceid=11539907&SID=337265951&trip_sub3=D21686016",
+    "zh": "https://hk.trip.com/hotels/pyeongchang-gun-hotel-detail-2080807/holiday-inn-resort-alpensia-pyeongchang-by-ihg/?Allianceid=11539907&SID=337265951&trip_sub3=D21686016",
+    "ja": "https://jp.trip.com/hotels/pyeongchang-gun-hotel-detail-2080807/holiday-inn-resort-alpensia-pyeongchang-by-ihg/?Allianceid=11539907&SID=337265951&trip_sub3=D21686016",
+    "th": "https://th.trip.com/hotels/pyeongchang-gun-hotel-detail-2080807/holiday-inn-resort-alpensia-pyeongchang-by-ihg/?Allianceid=11539907&SID=337265951&trip_sub3=D21686016",
+    "pt": "https://br.trip.com/hotels/pyeongchang-gun-hotel-detail-2080807/holiday-inn-resort-alpensia-pyeongchang-by-ihg/?Allianceid=11539907&SID=337265951&trip_sub3=D21686016",
+}
+_SD_KL = {
+    "ko": "https://www.klook.com/ko/activity/2128-disney-resort-shang-hai/?aid=145590",
+    "en": "https://www.klook.com/en-US/activity/2128-disney-resort-shang-hai/?aid=145590",
+    "zh": "https://www.klook.com/zh-HK/activity/2128-disney-resort-shang-hai/?aid=145590",
+    "ja": "https://www.klook.com/ja/activity/2128-disney-resort-shang-hai/?aid=145590",
+    "th": "https://www.klook.com/th/activity/2128-disney-resort-shang-hai/?aid=145590",
+    "pt": "https://www.klook.com/en-US/activity/2128-disney-resort-shang-hai/?aid=145590",
+}
+
+PINS = {
+    "ko": {
+        "kicker": "최신 쇼츠 주제",
+        "title": "쇼츠에서 다룬 여행 3곳",
+        "note": "유튜브·스레드 최신 쇼츠에서 소개한 주제를 바로 예약할 수 있게 모았습니다.",
+        "foot": "가격·운영 정보는 2026-12-25 확인 기준이며 결제 시점에 달라질 수 있어요. 이 섹션에는 제휴 링크가 포함되어 있습니다.",
+        "cards": [
+            {
+                "kicker": "마카오 · 호텔", "title": "갤럭시 마카오 — 그랜드 리조트 덱",
+                "price": "클룩 1박 ₩245,156~ · 트립닷컴 1박 ₩225,295~",
+                "sub": "클룩 1/11 요금 기준 30일 내 최저가 · ★4.9(1K+) / 트립닷컴 2027-01-11~12 시티 디럭스룸 킹 · 9.5/10(1,386)",
+                "caveat": "그랜드 리조트 덱은 연례 정비로 2026-11-16~2027-03-25 휴장, 2027-03-26 재개장 예정 · 야외 온수 수영장·자쿠지는 정상 운영",
+                "links": [
+                    {"label": "클룩에서 보기", "href": _GALAXY_KL["ko"]},
+                    {"label": "트립닷컴에서 보기", "href": _GALAXY_TR["ko"]},
+                ],
+            },
+            {
+                "kicker": "평창 · 스키 리조트", "title": "홀리데이 인 리조트 알펜시아 평창 (IHG)",
+                "price": "트립닷컴에서 객실 예약",
+                "sub": "쇼츠 '평창 알펜시아 겨울 기록' 주제 · 날짜별 요금은 트립닷컴 달력에서 확인",
+                "caveat": "기존 리프트권 특가는 12/17 판매종료 — 호텔 객실 예약 페이지로 연결합니다.",
+                "links": [{"label": "트립닷컴에서 보기", "href": _ALP_TR["ko"]}],
+            },
+            {
+                "kicker": "상하이 · 입장권", "title": "상하이 디즈니랜드 1일 티켓 + 15% 쿠폰",
+                "price": "1일 ₩77,500~ · 2일 ₩141,500~",
+                "sub": "4.8(25.8K) · 1M+ 선택 · 즉시 확정 · 10주년·주토피아 랜드",
+                "code": "KLKSHDLDEC", "code_label": "쿠폰코드", "copy_label": "복사",
+                "code_note": "15% 쿠폰 · 12/31 23:59까지 · ₩80,000 이상 결제 시 최대 ₩20,000 · 한국어 사이트·원화 결제 기준 · 1계정 1회",
+                "caveat": "1일권 1장(₩77,500)은 쿠폰 최소 금액 ₩80,000 미만 — 2일권 또는 2인 이상 결제 시 적용",
+                "links": [
+                    {"label": "클룩에서 보기", "href": _SD_KL["ko"]},
+                    {"label": "상세 카드 보기", "href": "#ko-klook-2128", "internal": True},
+                ],
+            },
+        ],
+    },
+    "en": {
+        "kicker": "Latest Shorts",
+        "title": "Three trips from our latest Shorts",
+        "note": "The places and deals from our latest YouTube and Threads Shorts — book them straight from here.",
+        "foot": "Prices and operating details checked on 25 Dec 2026 (KST) and may change at checkout. This section includes affiliate links.",
+        "cards": [
+            {
+                "kicker": "Macau · Hotel", "title": "Galaxy Macau — Grand Resort Deck",
+                "price": "Check live prices on Klook and Trip.com",
+                "sub": "Klook ★4.9 (1K+ reviews) · Trip.com 9.5/10 (1,386 reviews) — rates vary by date; pick your dates on the calendar",
+                "caveat": "The Grand Resort Deck is closed for annual maintenance from 16 Nov 2026 through 25 Mar 2027 (reopening 26 Mar 2027). The outdoor heated pool and jacuzzi stay open.",
+                "links": [
+                    {"label": "View on Klook", "href": _GALAXY_KL["en"]},
+                    {"label": "View on Trip.com", "href": _GALAXY_TR["en"]},
+                ],
+            },
+            {
+                "kicker": "Pyeongchang · Ski resort", "title": "Holiday Inn Resort Alpensia Pyeongchang by IHG",
+                "price": "Book rooms on Trip.com",
+                "sub": "From our Shorts 'Pyeongchang Alpensia winter diary' — rates vary by date; check the calendar",
+                "caveat": "The old lift-pass link ended on 17 Dec — this goes to the official hotel booking page.",
+                "links": [{"label": "View on Trip.com", "href": _ALP_TR["en"]}],
+            },
+            {
+                "kicker": "Shanghai · Ticket", "title": "Shanghai Disneyland 1-Day Ticket",
+                "price": "See live price on Klook",
+                "sub": "Klook ★4.8 (25.8K reviews) · 1M+ booked · instant confirmation · 10th anniversary & Zootopia land",
+                "caveat": "The 15% code from our Korean Shorts works on the Korean Klook site (KRW payment) only.",
+                "links": [{"label": "View on Klook", "href": _SD_KL["en"]}],
+            },
+        ],
+    },
+    "zh": {
+        "kicker": "最新 Shorts 主題",
+        "title": "最新 Shorts 介紹的 3 個行程",
+        "note": "把最新 YouTube・Threads Shorts 介紹的主題整理出來，可以直接點連結預訂。",
+        "foot": "價格與營業資訊以 2026-12-25（KST）查核為準，結帳時可能變動。本區含有聯盟連結。",
+        "cards": [
+            {
+                "kicker": "澳門 · 酒店", "title": "澳門銀河酒店 — 天浪淘園",
+                "price": "Klook HK$1,440.8 起／晚（1月11日價格・30日內最低價）",
+                "sub": "Klook 評分 4.9（1K+ 則評價）· 亦可到 Trip.com 比較其他日期",
+                "caveat": "天浪淘園年度維修：2026-11-16 至 2027-03-25 暫停開放，2027-03-26 重新開放 · 戶外恆溫泳池及按摩池照常開放",
+                "links": [
+                    {"label": "在 Klook 查看", "href": _GALAXY_KL["zh"]},
+                    {"label": "在 Trip.com 查看", "href": _GALAXY_TR["zh"]},
+                ],
+            },
+            {
+                "kicker": "平昌 · 滑雪度假村", "title": "平昌阿爾卑西亞假日度假酒店（IHG）",
+                "price": "在 Trip.com 預訂客房",
+                "sub": "Shorts「平昌阿爾卑西亞冬季紀錄」主題 · 房價依日期變動，請於日曆查看",
+                "caveat": "舊的纜車票連結已於 12/17 停售 — 改為官方酒店預訂頁。",
+                "links": [{"label": "在 Trip.com 查看", "href": _ALP_TR["zh"]}],
+            },
+            {
+                "kicker": "上海 · 門票", "title": "上海迪士尼樂園 1 日門票",
+                "price": "價格請於 Klook 頁面查看",
+                "sub": "Klook 評分 4.8（25.8K 則評價）· 1M+ 人預訂 · 即時確認 · 10 週年・動物方城市園區",
+                "caveat": "韓國 Shorts 出現的 15% 優惠代碼只適用於韓文 Klook 網站（韓元結帳）。",
+                "links": [{"label": "在 Klook 查看", "href": _SD_KL["zh"]}],
+            },
+        ],
+    },
+    "ja": {
+        "kicker": "最新ショート",
+        "title": "最新ショートで紹介した3つの旅",
+        "note": "YouTube・Threads の最新ショートで紹介したテーマを、そのまま予約できるようにまとめました。",
+        "foot": "価格・営業情報は 2026-12-25（KST）確認時点のもので、決済時に変わる場合があります。このセクションにはアフィリエイトリンクが含まれます。",
+        "cards": [
+            {
+                "kicker": "マカオ · ホテル", "title": "ギャラクシー・マカオ — グランド・リゾート・デッキ",
+                "price": "料金は Klook・Trip.com のページで確認",
+                "sub": "Klook 評価 4.9（1K+ 件）· Trip.com 9.5/10（1,386 件）· 料金は日付により変動",
+                "caveat": "グランド・リゾート・デッキは年次メンテナンスのため 2026-11-16〜2027-03-25 休業、2027-03-26 再開予定 · 屋外温水プールとジャグジーは営業中",
+                "links": [
+                    {"label": "Klook で見る", "href": _GALAXY_KL["ja"]},
+                    {"label": "Trip.com で見る", "href": _GALAXY_TR["ja"]},
+                ],
+            },
+            {
+                "kicker": "平昌 · スキーリゾート", "title": "ホリデイ・イン・リゾート・アルペンシア平昌（IHG）",
+                "price": "Trip.com で客室を予約",
+                "sub": "ショート「平昌アルペンシア 冬の記録」のテーマ · 料金は日付により変動します",
+                "caveat": "リフト券の旧リンクは 12/17 に販売終了 — 公式ホテル予約ページにしています。",
+                "links": [{"label": "Trip.com で見る", "href": _ALP_TR["ja"]}],
+            },
+            {
+                "kicker": "上海 · チケット", "title": "上海ディズニーランド 1デー・チケット",
+                "price": "料金は Klook ページで確認",
+                "sub": "Klook 評価 4.8（25.8K 件）· 1M+ 予約 · 即時確定 · 10周年・ズートピアランド",
+                "caveat": "韓国ショートの15%クーポンコードは韓国語 Klook サイト専用（ウォン決済）です。",
+                "links": [{"label": "Klook で見る", "href": _SD_KL["ja"]}],
+            },
+        ],
+    },
+    "th": {
+        "kicker": "Shorts ล่าสุด",
+        "title": "3 ทริปจาก Shorts ล่าสุดของเรา",
+        "note": "หัวข้อจาก YouTube และ Threads Shorts ล่าสุด กดจองได้ทันทีจากหน้านี้",
+        "foot": "ราคาและข้อมูลการให้บริการตรวจสอบเมื่อ 25 ธ.ค. 2026 (KST) และอาจเปลี่ยนแปลงตอนชำระเงิน ส่วนนี้มีลิงก์พันธมิตร",
+        "cards": [
+            {
+                "kicker": "มาเก๊า · โรงแรม", "title": "Galaxy Macau — Grand Resort Deck",
+                "price": "ดูราคาล่าสุดที่ Klook และ Trip.com",
+                "sub": "Klook คะแนน 4.9 (1K+) · Trip.com 9.5/10 (1,386 รีวิว) · ราคาเปลี่ยนตามวันที่เลือก",
+                "caveat": "Grand Resort Deck ปิดปรับปรุงประจำปี 16 พ.ย. 2026 – 25 มี.ค. 2027 (เปิดอีกครั้ง 26 มี.ค. 2027) · สระว่ายน้ำระบบทำความร้อนกลางแจ้งและจากุซซี่ยังเปิดให้บริการ",
+                "links": [
+                    {"label": "ดูที่ Klook", "href": _GALAXY_KL["th"]},
+                    {"label": "ดูที่ Trip.com", "href": _GALAXY_TR["th"]},
+                ],
+            },
+            {
+                "kicker": "พยองชาง · สกีรีสอร์ต", "title": "Holiday Inn Resort Alpensia Pyeongchang by IHG",
+                "price": "จองห้องพักที่ Trip.com",
+                "sub": "จาก Shorts 'พยองชาง อัลเพนเซีย บันทึกฤดูหนาว' · ราคาเปลี่ยนตามวันที่เลือก",
+                "caveat": "ลิงก์ตั๋วลิฟต์เดิมสิ้นสุดการขายเมื่อ 17 ธ.ค. — ลิงก์นี้ไปที่หน้าจองโรงแรมอย่างเป็นทางการ",
+                "links": [{"label": "ดูที่ Trip.com", "href": _ALP_TR["th"]}],
+            },
+            {
+                "kicker": "เซี่ยงไฮ้ · ตั๋ว", "title": "ตั๋ว Shanghai Disneyland 1 วัน",
+                "price": "ดูราคาที่หน้า Klook",
+                "sub": "Klook คะแนน 4.8 (25.8K) · จองแล้ว 1M+ · ยืนยันทันที · โซน 10 ปีและ Zootopia",
+                "caveat": "โค้ดส่วนลด 15% จาก Shorts ภาษาเกาหลีใช้ได้เฉพาะเว็บ Klook ภาษาเกาหลี (ชำระเป็นวอน) เท่านั้น",
+                "links": [{"label": "ดูที่ Klook", "href": _SD_KL["th"]}],
+            },
+        ],
+    },
+    "pt": {
+        "kicker": "Shorts recentes",
+        "title": "Três viagens dos nossos Shorts recentes",
+        "note": "Temas dos nossos Shorts mais recentes no YouTube e no Threads — reserve direto por aqui.",
+        "foot": "Preços e informações verificados em 25/12/2026 (KST) e podem mudar no checkout. Esta seção contém links de afiliados.",
+        "cards": [
+            {
+                "kicker": "Macau · Hotel", "title": "Galaxy Hotel Macau — Grand Resort Deck",
+                "price": "Veja o preço atual na Klook e na Trip.com",
+                "sub": "Klook 4.9 (1K+ avaliações) · Trip.com 9.5/10 (1.386 avaliações) · preços variam por data",
+                "caveat": "O Grand Resort Deck fica fechado para manutenção anual de 16/11/2026 a 25/03/2027 (reabre em 26/03/2027). A piscina aquecida externa e o jacuzzi continuam abertos.",
+                "links": [
+                    {"label": "Ver na Klook (página em inglês)", "href": _GALAXY_KL["pt"]},
+                    {"label": "Ver na Trip.com", "href": _GALAXY_TR["pt"]},
+                ],
+            },
+            {
+                "kicker": "Pyeongchang · Estância de esqui", "title": "Holiday Inn Resort Alpensia Pyeongchang by IHG",
+                "price": "Reserve quartos na Trip.com",
+                "sub": "Do Shorts 'Pyeongchang Alpensia — diário de inverno' · preços variam por data",
+                "caveat": "O link antigo do passe de esqui foi encerrado em 17/12 — este é o link oficial de reserva do hotel.",
+                "links": [{"label": "Ver na Trip.com", "href": _ALP_TR["pt"]}],
+            },
+            {
+                "kicker": "Xangai · Ingresso", "title": "Ingresso Shanghai Disneyland — 1 dia",
+                "price": "Veja o preço na Klook",
+                "sub": "Klook 4.8 (25,8K avaliações) · 1M+ reservas · confirmação imediata · 10º aniversário e Zootopia (página em inglês)",
+                "caveat": "O código de 15% do Shorts em coreano vale apenas no site coreano da Klook (pagamento em won).",
+                "links": [{"label": "Ver na Klook", "href": _SD_KL["pt"]}],
+            },
+        ],
+    },
+}
+
+
+def pin_card(c):
+    out = ['<article class="pin">', '<div class="pin-top">',
+           f'<p class="pin-kicker">{esc(c["kicker"])}</p>',
+           '<span class="pin-badge">Shorts</span>', '</div>',
+           f'<h3>{esc(c["title"])}</h3>']
+    if c.get("price"):
+        out.append(f'<p class="pin-price">{esc(c["price"])}</p>')
+    if c.get("sub"):
+        out.append(f'<p class="pin-sub">{esc(c["sub"])}</p>')
+    if c.get("code"):
+        out.append('<p class="codebox">'
+                   f'<span class="k">{esc(c.get("code_label", "code"))}</span><b>{esc(c["code"])}</b>'
+                   f'<button type="button" class="copy" data-code="{esc(c["code"])}">{esc(c.get("copy_label", "Copy"))}</button>'
+                   '</p>')
+        if c.get("code_note"):
+            out.append(f'<p class="codenote">{esc(c["code_note"])}</p>')
+    if c.get("caveat"):
+        out.append(f'<p class="pin-caveat">{esc(c["caveat"])}</p>')
+    if c.get("links"):
+        ls = []
+        for i, l in enumerate(c["links"]):
+            cls = "pin-link" if i == 0 else "pin-link alt"
+            if l.get("internal"):
+                ls.append(f'<a class="{cls}" href="{esc(l["href"])}">{esc(l["label"])}</a>')
+            else:
+                ls.append(f'<a class="{cls}" href="{esc(l["href"])}" target="_blank" rel="noopener sponsored">{esc(l["label"])}</a>')
+        out.append('<div class="pin-links">' + "".join(ls) + '</div>')
+    out.append('</article>')
+    return "".join(out)
+
+
+def pins_section(lang):
+    p = PINS.get(lang)
+    if not p:
+        return ""
+    cards = "".join(pin_card(c) for c in p["cards"])
+    return (
+        f'<section class="pins" aria-label="{esc(p["kicker"])}">'
+        '<div class="pins-head">'
+        f'<p class="pins-kicker">{esc(p["kicker"])}</p>'
+        f'<h2 class="pins-title">{esc(p["title"])}</h2>'
+        f'<p class="pins-note">{esc(p["note"])}</p>'
+        '</div>'
+        f'<div class="pin-grid">{cards}</div>'
+        f'<p class="pins-foot">{esc(p["foot"])}</p>'
+        '</section>'
+    )
+
+
 CSS = """
 :root{
   --bg:#FAF8F4; --surface:#FFFFFF; --text:#222220; --muted:#76746E;
@@ -438,6 +729,27 @@ h1{margin:0;font-size:clamp(26px,5.4vw,36px);line-height:1.18;letter-spacing:-.0
 .toast-close:active{background:rgba(250,248,244,.3)}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .is-hidden{display:none !important}
+.pins{margin-top:18px;display:grid;gap:10px;min-width:0}
+.pins-head{display:grid;gap:4px;margin:0 2px;min-width:0}
+.pins-kicker{margin:0;font-size:12.5px;letter-spacing:.04em;color:var(--muted);font-weight:700;text-transform:uppercase}
+.pins-title{margin:0;font-size:clamp(19px,3.4vw,24px);line-height:1.28;letter-spacing:-.02em;font-weight:800;text-wrap:balance}
+.pins-note{margin:0;font-size:13px;line-height:1.5;color:var(--muted)}
+.pin-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;min-width:0}
+@media (min-width:820px){.pin-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}}
+.pin{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:14px;display:flex;flex-direction:column;gap:8px;min-width:0;box-shadow:var(--shadow)}
+.pin-top{display:flex;align-items:center;justify-content:space-between;gap:8px;min-width:0}
+.pin-kicker{margin:0;font-size:12px;font-weight:700;color:var(--muted);line-height:1.45;min-width:0;overflow-wrap:anywhere}
+.pin-badge{flex:0 0 auto;display:inline-flex;align-items:center;min-height:22px;padding:1px 8px;border-radius:999px;background:var(--badge-bg);color:var(--badge-txt);font-size:11px;font-weight:800;letter-spacing:.02em;white-space:nowrap;line-height:1.5}
+.pin h3{margin:0;font-size:16.5px;line-height:1.38;font-weight:800;letter-spacing:-.01em;text-wrap:balance;min-width:0;overflow-wrap:anywhere}
+.pin-price{margin:0;font-size:15px;font-weight:800;line-height:1.45;min-width:0;overflow-wrap:anywhere}
+.pin-sub,.pin-caveat{margin:0;font-size:12.5px;line-height:1.55;color:var(--muted);min-width:0;overflow-wrap:anywhere}
+.pin-links{margin:auto 0 0;padding-top:2px;display:flex;flex-wrap:wrap;gap:8px;min-width:0}
+.pin-link{flex:1 1 140px;min-width:0;min-height:44px;padding:8px 14px;display:inline-flex;align-items:center;justify-content:center;border-radius:12px;background:var(--badge-bg);color:var(--badge-txt);font-size:13.5px;font-weight:800;line-height:1.35;text-decoration:none;text-align:center;overflow-wrap:anywhere}
+.pin-link.alt{background:var(--soft);color:var(--text);border:1px solid var(--border)}
+.pin-link:active{background:#3A3A36}
+.pin-link.alt:active{background:var(--subtle)}
+.pins-foot{margin:0 2px;font-size:12px;line-height:1.5;color:var(--muted)}
+html[lang="th"] .pin-kicker,html[lang="th"] .pin-link,html[lang="th"] .pin-badge{line-height:1.6}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none !important}}
 """
 
@@ -983,6 +1295,7 @@ def build_page(group, lang, deals, flights):
     )
 
     flight_banner = f'<p class="disc">{esc(t["flight_disclaimer"])}</p>' if is_flight else ""
+    pins_html = pins_section(lang) if group == "home" else ""
 
     # JSON-LD
     graph = [
@@ -1050,6 +1363,8 @@ def build_page(group, lang, deals, flights):
     {flight_banner}
     <p class="disc">{esc(t["disclosure"])}</p>
   </section>
+
+  {pins_html}
 
   {viewtabs}
 

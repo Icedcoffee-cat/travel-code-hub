@@ -20,123 +20,162 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","name":"NOL mate 특가","description":"NOL mate 공식 링크에서 확인한 항공·교통·투어·eSIM 특가.","url":"https://travel-code-hub.pages.dev/nolmate/","inLanguage":"ko","dateModified":"2026-12-25","isPartOf":{"@type":"WebSite","name":"여행 코드 허브","url":"https://travel-code-hub.pages.dev/"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"이 사이트의 할인 코드와 특가는 어디서 확인한 건가요?","acceptedAnswer":{"@type":"Answer","text":"클룩·트립닷컴·NOL mate·세시간전 공식 페이지에서 직접 확인한 내용만 정리하고, 각 카드에 확인 날짜를 적어 두었습니다. 가격과 재고는 결제 시점에 달라질 수 있습니다."}},{"@type":"Question","name":"다른 언어 페이지의 코드를 한국 계정에서 쓸 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"아니요. 한국어 페이지의 코드는 한국어 사이트·원화 결제 기준으로 확인한 것이고, 다른 언어 페이지에는 해당 언어권 페이지에서 확인한 링크형 딜만 넣었습니다. 계정과 지역에 따라 적용 여부가 다르니 결제창에서 확인하세요."}},{"@type":"Question","name":"항공권 최저가는 어디서 보나요?","acceptedAnswer":{"@type":"Answer","text":"상단 메뉴의 '항공권 특가'에서 트립닷컴 기준 최저가와 프로모션을 확인할 수 있습니다."}}]}]}</script>
 <style>
 :root{
-  --ivory:#FAF8F4; --paper:#FFFFFF; --ink:#222220; --muted:#6B675F; --faint:#98938A;
-  --line:#E6E0D4; --tint:#F2EEE5; --pine:#2E4A3F; --rust:#A6402B;
-  --radius:16px; --shadow:0 1px 0 rgba(34,34,32,.04);
+  --bg:#FAF8F4; --surface:#FFFFFF; --text:#222220; --muted:#76746E;
+  --border:#D1D5DB; --badge-bg:#222220; --badge-txt:#FAF8F4;
+  --discount-bg:#FFEBEE; --discount-txt:#C62828;
+  --subtle:#F3F4F6; --soft:#F9FAFB; --faint:#9CA3AF; --max:1200px;
+  --radius:16px; --shadow:0 1px 2px rgba(34,34,32,.05);
 }
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html,body{margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:16px}
-body{background:var(--ivory);color:var(--ink);line-height:1.5;word-break:keep-all;overflow-wrap:anywhere;
-  font-family:Pretendard,"Noto Sans KR","Noto Sans TC","Noto Sans JP","Noto Sans Thai",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{background:var(--bg);color:var(--text);font-size:15px;line-height:1.55;word-break:keep-all;overflow-wrap:anywhere;
+  font-family:"Pretendard","Noto Sans KR","Apple SD Gothic Neo","Noto Sans TC","PingFang TC","Noto Sans JP","Hiragino Sans","Yu Gothic","Noto Sans Thai","Leelawadee UI","Thonburi","Sukhumvit Set",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
   font-variant-numeric:tabular-nums;-webkit-text-size-adjust:100%}
-html[lang="th"] body{word-break:normal}
+@media (min-width:768px){body{font-size:16px}}
+html[lang="th"] body{line-height:1.6;word-break:normal;font-family:"Noto Sans Thai","Leelawadee UI","Thonburi","Sukhumvit Set","Noto Sans KR","Noto Sans TC","Noto Sans JP",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
 html[lang="en"] body,html[lang="pt"] body{word-break:normal}
+html[lang="th"] h1,html[lang="th"] h3,html[lang="th"] .price{line-height:1.5}
+html[lang="th"] .mainnav a,html[lang="th"] .langs a,html[lang="th"] .tab,html[lang="th"] .chip,html[lang="th"] .sortchip,html[lang="th"] .b,html[lang="th"] .go,html[lang="th"] .copy,html[lang="th"] .bestlist .bt{line-height:1.6}
 a{color:inherit}
-.wrap{max-width:1080px;margin:0 auto;padding:14px 16px 56px}
-.head{display:grid;gap:10px;padding:4px 0 2px}
-.head-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 14px;min-width:0}
-.mark{font-weight:800;font-size:18px;letter-spacing:-.02em;text-decoration:none;white-space:nowrap}
-.langs{display:flex;flex-wrap:wrap;gap:6px}
-.langs a{display:inline-flex;align-items:center;min-height:32px;padding:0 10px;border:1px solid var(--line);border-radius:999px;
-  background:var(--paper);color:var(--muted);font-size:12.5px;font-weight:600;text-decoration:none;white-space:nowrap}
-.langs a[aria-current="true"]{background:var(--ink);border-color:var(--ink);color:var(--ivory)}
-.mainnav{display:flex;gap:6px;overflow-x:auto;padding-bottom:2px;scrollbar-width:none;-webkit-overflow-scrolling:touch;min-width:0}
+:focus-visible{outline:2px solid var(--text);outline-offset:2px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 16px 56px}
+.topbar{position:sticky;top:0;z-index:40;background:var(--bg);border-bottom:1px solid var(--border)}
+.topbar-inner{max-width:var(--max);margin:0 auto;padding:8px 16px;display:flex;align-items:center;gap:12px;min-width:0}
+.mark{flex:0 0 auto;font-weight:800;font-size:17px;letter-spacing:-.02em;line-height:1.3;text-decoration:none;white-space:nowrap}
+.langwrap{position:relative;flex:1 1 auto;min-width:0}
+.langs{display:flex;flex-wrap:nowrap;align-items:center;gap:6px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;white-space:nowrap;font-size:13px;padding:2px 24px 2px 0;padding-right:24px;scroll-padding-right:24px;min-width:0}
+.langs::-webkit-scrollbar{display:none}
+.langs a{flex:0 0 auto;flex-shrink:0;display:inline-flex;align-items:center;min-height:34px;padding:0 12px;border:1px solid var(--border);border-radius:999px;background:var(--surface);color:var(--muted);font-size:13px;font-weight:600;line-height:1.3;text-decoration:none;white-space:nowrap}
+.langs a[aria-current="true"]{background:var(--badge-bg);border-color:var(--badge-bg);color:var(--badge-txt)}
+.scrollwrap{position:relative;min-width:0}
+.langfade,.scrollfade{position:absolute;top:0;right:0;bottom:0;width:28px;pointer-events:none;background:linear-gradient(to right,rgba(250,248,244,0),var(--bg) 95%);opacity:1;transition:opacity .15s ease}
+.scrollwrap:not(.has-overflow) .scrollfade,.scrollwrap.at-end .scrollfade,.langwrap.at-end .langfade{opacity:0}
+.mainnav{display:flex;gap:8px;overflow-x:auto;padding:12px 24px 2px 0;padding-right:24px;scroll-padding-right:24px;scrollbar-width:none;-webkit-overflow-scrolling:touch;min-width:0;white-space:nowrap}
 .mainnav::-webkit-scrollbar{display:none}
-.mainnav a{flex:0 0 auto;display:inline-flex;align-items:center;min-height:38px;padding:0 14px;border-radius:999px;background:var(--paper);
-  border:1px solid var(--line);color:var(--muted);font-size:13.5px;font-weight:700;text-decoration:none;white-space:nowrap}
-.mainnav a[aria-current="page"]{background:var(--ink);border-color:var(--ink);color:var(--ivory)}
-.hero{padding:18px 2px 6px;display:grid;gap:6px}
-.kicker{margin:0;font-size:12.5px;letter-spacing:.04em;color:var(--muted);text-transform:uppercase}
-h1{margin:0;font-size:clamp(24px,5.4vw,34px);line-height:1.2;letter-spacing:-.03em;font-weight:800;text-wrap:balance}
-.tagline{margin:0;color:var(--muted);font-size:14.5px;max-width:62ch}
-.disc{margin:10px 0 0;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--tint);color:var(--muted);font-size:12.5px;line-height:1.55}
-.panel{margin-top:18px;background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:14px;display:grid;gap:10px;min-width:0}
-.panel h2{margin:0;font-size:13px;letter-spacing:.08em;color:var(--muted);font-weight:700;text-transform:uppercase}
-.panel .hint{margin:0;font-size:12px;color:var(--faint)}
-.trio{display:grid;gap:12px;margin-top:18px}
-@media (min-width:820px){.trio{grid-template-columns:repeat(3,minmax(0,1fr))}}
-.trio .panel{margin-top:0}
+.mainnav a{flex:0 0 auto;display:inline-flex;align-items:center;min-height:40px;padding:0 16px;border-radius:999px;background:var(--surface);border:1px solid var(--border);color:var(--muted);font-size:14px;font-weight:700;line-height:1.35;text-decoration:none;white-space:nowrap}
+.mainnav a[aria-current="page"]{background:var(--badge-bg);border-color:var(--badge-bg);color:var(--badge-txt)}
+.head{display:grid;gap:10px;padding:12px 0 2px}
+.head-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 14px;min-width:0}
+.hero{padding:18px 2px 4px;display:grid;gap:8px}
+.kicker{margin:0;font-size:12.5px;letter-spacing:.04em;color:var(--muted);text-transform:uppercase;font-weight:600}
+h1{margin:0;font-size:clamp(26px,5.4vw,36px);line-height:1.18;letter-spacing:-.03em;font-weight:800;text-wrap:balance}
+.tagline{margin:0;color:var(--muted);font-size:15px;line-height:1.55;max-width:64ch}
+.disc{margin:8px 0 0;padding:10px 12px;border:1px solid var(--border);border-radius:12px;background:var(--soft);color:var(--muted);font-size:12.5px;line-height:1.6}
+.panel{margin-top:18px;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:14px;display:grid;gap:10px;min-width:0;box-shadow:var(--shadow)}
+.panel h2{margin:0;font-size:13px;letter-spacing:.06em;color:var(--muted);font-weight:700;text-transform:uppercase}
+.panel .hint{margin:0;font-size:13px;color:var(--muted)}
 .langgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
 @media (min-width:560px){.langgrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
-.langcard{display:flex;align-items:center;justify-content:space-between;gap:6px;min-height:44px;padding:0 12px;border-radius:12px;background:var(--ivory);
-  border:1px solid var(--line);text-decoration:none;font-size:13px;font-weight:700;min-width:0}
+.langcard{display:flex;align-items:center;justify-content:space-between;gap:6px;min-height:48px;padding:0 12px;border-radius:12px;background:var(--soft);border:1px solid var(--border);text-decoration:none;font-size:14px;font-weight:700;min-width:0}
 .langcard span{color:var(--muted);font-weight:600;font-size:12px;white-space:nowrap}
-.langcard[aria-current="true"]{background:var(--ink);border-color:var(--ink);color:var(--ivory)}
-.langcard[aria-current="true"] span{color:#D8D3C7}
-.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:2px;scrollbar-width:none;-webkit-overflow-scrolling:touch;min-width:0}
+.langcard[aria-current="true"]{background:var(--badge-bg);border-color:var(--badge-bg);color:var(--badge-txt)}
+.viewtabs{margin-top:18px;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:10px;display:grid;gap:10px;min-width:0;box-shadow:var(--shadow)}
+.tabbar{display:flex;gap:4px;background:var(--subtle);border-radius:999px;padding:4px;min-width:0}
+.tab{flex:1 1 0;min-width:0;min-height:42px;padding:0 8px;border:0;border-radius:999px;background:transparent;color:var(--muted);font:inherit;font-size:13.5px;font-weight:700;line-height:1.35;cursor:pointer;white-space:nowrap}
+.tab[aria-selected="true"]{background:var(--badge-bg);color:var(--badge-txt);box-shadow:0 1px 2px rgba(0,0,0,.08)}
+.tab:active{background:var(--surface)}
+.tab[aria-selected="true"]:active{background:#3A3A36}
+.tabpanel{min-width:0;display:grid;gap:8px}
+.tabpanel .hint{margin:0;font-size:13px;color:var(--muted);line-height:1.5}
+.bestlist{display:grid;gap:8px;margin:0;padding:0;list-style:none;min-width:0}
+@media (min-width:820px){.bestlist{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.bestlist li{min-width:0}
+.bestlist a{display:flex;align-items:center;gap:10px;min-height:46px;padding:8px 10px;border-radius:12px;background:var(--soft);border:1px solid var(--border);text-decoration:none;font-size:14px;min-width:0}
+.bestlist a:active{background:var(--subtle)}
+.bestlist .rank{flex:0 0 auto;width:24px;height:24px;border-radius:999px;background:var(--badge-bg);color:var(--badge-txt);font-size:12px;font-weight:800;display:inline-flex;align-items:center;justify-content:center}
+.bestlist .bt{flex:1 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;line-height:1.5}
+.bestlist .bd{flex:0 0 auto;font-weight:800;color:var(--discount-txt);font-size:13px;white-space:nowrap}
+.chips{display:flex;flex-wrap:nowrap;gap:8px;overflow-x:auto;padding:2px 24px 2px 0;padding-right:24px;scroll-padding-right:24px;scrollbar-width:none;-webkit-overflow-scrolling:touch;min-width:0;white-space:nowrap}
 .chips::-webkit-scrollbar{display:none}
-.chip{flex:0 0 auto;min-height:38px;padding:0 14px;border:1px solid var(--line);border-radius:999px;background:var(--paper);color:var(--muted);
-  font:inherit;font-size:13px;font-weight:700;cursor:pointer;white-space:nowrap}
-.chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--ivory)}
-.chip.link{text-decoration:none;display:inline-flex;align-items:center;color:var(--pine);border-color:#CFD9D2;background:#F3F7F4}
-.bestlist{display:grid;gap:6px;margin:0;padding:0;list-style:none}
-.bestlist a{display:flex;align-items:center;gap:10px;min-height:40px;padding:6px 10px;border-radius:10px;background:var(--ivory);border:1px solid var(--line);
-  text-decoration:none;font-size:13px;min-width:0}
-.bestlist .rank{flex:none;width:22px;height:22px;border-radius:999px;background:var(--ink);color:var(--ivory);font-size:11.5px;font-weight:800;display:inline-flex;align-items:center;justify-content:center}
-.bestlist .bt{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.bestlist .bd{flex:none;font-weight:800;color:var(--rust);font-size:12.5px}
+.chip{flex:0 0 auto;min-height:40px;padding:0 14px;border:1px solid var(--border);border-radius:999px;background:var(--surface);color:var(--muted);font:inherit;font-size:13.5px;font-weight:700;line-height:1.35;cursor:pointer;white-space:nowrap}
+.chip[aria-pressed="true"]{background:var(--badge-bg);border-color:var(--badge-bg);color:var(--badge-txt)}
+.chip:active{background:var(--subtle)}
+.chip[aria-pressed="true"]:active{background:#3A3A36}
+.chip.link{text-decoration:none;display:inline-flex;align-items:center;color:var(--text);border-color:var(--border);background:var(--soft)}
+.chip-spacer{flex:0 0 12px;width:12px;min-width:12px;pointer-events:none}
+.viewtabs .scrollfade{background:linear-gradient(to right,rgba(255,255,255,0),var(--surface) 95%)}
 .controls{margin-top:16px;display:grid;gap:10px;min-width:0}
-.search{display:flex;align-items:center;gap:8px;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:0 12px;min-height:46px;min-width:0}
-.search:focus-within{border-color:var(--ink)}
+.search{display:flex;align-items:center;gap:8px;background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:0 12px;min-height:48px;min-width:0}
+.search:focus-within{border-color:var(--text);box-shadow:0 0 0 3px rgba(34,34,32,.06)}
 .search svg{flex:none;width:18px;height:18px;color:var(--muted)}
-.search input{flex:1;min-width:0;border:0;outline:0;background:transparent;color:var(--ink);font:inherit;font-size:15px;padding:10px 0;appearance:none}
+.search input{flex:1;min-width:0;border:0;outline:0;background:transparent;color:var(--text);font:inherit;font-size:15px;padding:10px 0;appearance:none}
 .search input::placeholder{color:var(--faint)}
 .search input::-webkit-search-cancel-button{-webkit-appearance:none}
 .meta{font-size:13px;color:var(--muted)}
+.sortrow{display:flex;align-items:flex-start;gap:8px;flex-wrap:wrap;min-width:0}
+.sortchips{display:flex;flex-wrap:wrap;gap:8px;min-width:0;flex:1 1 auto}
+.sortchip{flex:0 1 auto;min-height:40px;padding:0 14px;border:1px solid var(--border);border-radius:999px;background:var(--surface);color:var(--text);font:inherit;font-size:13.5px;font-weight:700;line-height:1.35;cursor:pointer;white-space:nowrap}
+.sortchip[aria-pressed="true"]{background:var(--badge-bg);border-color:var(--badge-bg);color:var(--badge-txt)}
+.sortchip:active{background:var(--subtle)}
+.sortchip[aria-pressed="true"]:active{background:#3A3A36}
+.best-caption{margin:10px 2px 0;font-size:12.5px;line-height:1.5;color:var(--muted)}
 .grid{margin-top:12px;display:grid;grid-template-columns:minmax(0,1fr);gap:12px;min-width:0}
-@media (min-width:760px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (min-width:1060px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
-.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:16px;display:flex;flex-direction:column;gap:8px;min-width:0;scroll-margin-top:16px}
-.card:target{outline:2px solid var(--ink);outline-offset:2px}
-.card-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 8px}
-.brand{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:700;color:var(--muted);min-width:0}
-.dot{width:8px;height:8px;border-radius:999px;background:var(--pine);display:inline-block;flex:none}
-.badges{display:flex;flex-wrap:wrap;gap:5px}
-.b{display:inline-flex;align-items:center;min-height:22px;padding:0 8px;border-radius:999px;font-size:11.5px;font-weight:800;letter-spacing:.02em;white-space:nowrap}
-.b.new{background:var(--pine);color:#fff}
-.b.urgent{background:var(--rust);color:#fff}
-.b.off{background:var(--tint);color:var(--ink);border:1px solid var(--line)}
-.card h3{margin:0;font-size:16.5px;line-height:1.35;font-weight:800;letter-spacing:-.01em;text-wrap:balance}
-.price-row{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 8px}
-.price{font-size:21px;font-weight:800;letter-spacing:-.01em;line-height:1.2}
-.was{font-size:12.5px;color:var(--faint);text-decoration:line-through}
-.save{font-size:12.5px;font-weight:800;color:var(--rust)}
-.terms{margin:0;display:flex;flex-wrap:wrap;gap:4px 10px;font-size:12.5px;color:var(--muted);line-height:1.5}
-.dl{display:inline-flex;align-items:center;gap:5px;font-weight:700;color:var(--ink)}
-.dl .dot{background:var(--faint)}
-.dl.urgent{color:var(--rust)}
-.dl.urgent .dot{background:var(--rust)}
-.note{margin:0;font-size:13px;line-height:1.55;color:var(--muted)}
-.codebox{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin:0;padding:10px 12px;border-radius:12px;background:var(--tint);border:1px dashed #CFC7B5;font-size:12.5px}
-.codebox .k{color:var(--muted)}
+@media (min-width:768px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}}
+@media (min-width:1100px){.grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:16px;display:flex;flex-direction:column;gap:8px;min-width:0;scroll-margin-top:76px;box-shadow:var(--shadow)}
+.card:target{outline:2px solid var(--text);outline-offset:2px}
+.card-top{display:flex;justify-content:space-between;align-items:flex-start;gap:8px;min-width:0}
+.brand{display:inline-flex;align-items:center;gap:6px;flex:1 1 auto;min-width:0;font-size:12.5px;font-weight:700;color:var(--muted);line-height:1.45}
+.brand-t{min-width:0;overflow-wrap:anywhere}
+.dot{width:8px;height:8px;border-radius:999px;background:var(--badge-bg);display:inline-block;flex:none}
+.badges{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px;min-width:0;flex:0 1 auto}
+.b{display:inline-flex;align-items:center;flex-shrink:0;min-height:24px;padding:1px 8px;border-radius:999px;font-size:11.5px;font-weight:800;letter-spacing:.02em;white-space:nowrap;line-height:1.5}
+.b.best{background:var(--badge-bg);color:var(--badge-txt)}
+.b.new{background:var(--surface);color:var(--text);border:1px solid var(--text)}
+.b.urgent{background:var(--discount-bg);color:var(--discount-txt);border:1px solid #FECDD3}
+.b.off{background:var(--subtle);color:var(--text);border:1px solid var(--border)}
+.b.disc{background:var(--discount-bg);color:var(--discount-txt);border:1px solid #FECDD3}
+.card h3{margin:0;font-size:17px;line-height:1.38;font-weight:800;letter-spacing:-.01em;text-wrap:balance;min-width:0}
+.price-row{display:flex;align-items:center;flex-wrap:wrap;gap:6px 8px;min-width:0}
+.price{font-size:clamp(21px,2.8vw,24px);font-weight:800;letter-spacing:-.015em;line-height:1.25}
+.was{font-size:13px;color:var(--muted);text-decoration:line-through}
+.save{font-weight:800}
+.note{margin:0;font-size:14px;line-height:1.55;color:var(--muted)}
+.codebox{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin:0;padding:10px 12px;border-radius:12px;background:var(--soft);border:1px dashed var(--border);font-size:13px;line-height:1.5}
+.codebox .k{color:var(--muted);font-size:12.5px}
 .codebox b{font-family:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace;font-size:14px;letter-spacing:.03em;overflow-wrap:anywhere}
-.copy{margin-left:auto;min-height:34px;padding:0 12px;border:0;border-radius:999px;background:var(--ink);color:var(--ivory);font:inherit;font-size:12.5px;font-weight:800;cursor:pointer;white-space:nowrap}
-.codenote{margin:0;font-size:12px;color:var(--muted)}
+.copy{margin-left:auto;min-height:48px;padding:0 16px;border:0;border-radius:999px;background:var(--badge-bg);color:var(--badge-txt);font:inherit;font-size:13px;font-weight:800;line-height:1.5;cursor:pointer;white-space:nowrap}
+.copy:active{background:#3A3A36}
+.codenote{margin:0;font-size:12px;line-height:1.5;color:var(--muted)}
+.terms{margin:auto 0 0;padding-top:2px;display:flex;flex-wrap:wrap;gap:4px 10px;font-size:12.5px;color:var(--muted);line-height:1.55}
+.dl{display:inline-flex;align-items:center;gap:5px;font-weight:700;color:var(--text)}
+.dl .dot{background:var(--muted)}
+.dl.urgent{color:var(--discount-txt)}
+.dl.urgent .dot{background:var(--discount-txt)}
 .foot{margin-top:2px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px}
-.verified{flex:1 1 100px;font-size:11.5px;color:var(--faint)}
-.go{flex:none;min-height:42px;padding:0 16px;display:inline-flex;align-items:center;justify-content:center;border-radius:12px;background:var(--ink);color:var(--ivory);font-size:13.5px;font-weight:800;text-decoration:none;white-space:nowrap}
+.verified{flex:1 1 100px;min-width:0;font-size:12px;line-height:1.45;color:var(--muted)}
+.go{flex:0 0 auto;min-height:48px;padding:0 18px;display:inline-flex;align-items:center;justify-content:center;border-radius:12px;background:var(--badge-bg);color:var(--badge-txt);font-size:14px;font-weight:800;line-height:1.4;text-decoration:none;white-space:nowrap}
+.go:active{background:#3A3A36}
 .empty{padding:36px 12px;text-align:center;color:var(--muted);font-size:14px}
-.section-title{margin:28px 4px 0;font-size:13px;letter-spacing:.08em;color:var(--muted);font-weight:700;text-transform:uppercase}
-.footnote{margin:22px 2px 0;font-size:12px;line-height:1.6;color:var(--muted)}
-.disclosure{margin:14px 0 0;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--tint);font-size:12px;line-height:1.6;color:var(--muted)}
-.toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,16px);background:var(--ink);color:var(--ivory);padding:10px 16px;border-radius:999px;
-  font-size:13.5px;font-weight:700;opacity:0;pointer-events:none;transition:opacity .18s ease,transform .18s ease;z-index:50;max-width:calc(100vw - 32px)}
-.toast.show{opacity:1;transform:translate(-50%,0)}
+.section-title{margin:28px 4px 0;font-size:13px;letter-spacing:.06em;color:var(--muted);font-weight:700;text-transform:uppercase}
+.footnote{margin:22px 2px 0;font-size:12.5px;line-height:1.6;color:var(--muted)}
+.disclosure{margin:14px 0 0;padding:12px 14px;border:1px solid var(--border);border-radius:12px;background:var(--soft);font-size:12.5px;line-height:1.6;color:var(--muted)}
+.toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,16px);display:flex;align-items:center;gap:10px;background:var(--badge-bg);color:var(--badge-txt);padding:8px 8px 8px 16px;border-radius:999px;font-size:13.5px;font-weight:700;line-height:1.5;opacity:0;pointer-events:none;transition:opacity .18s ease,transform .18s ease;z-index:50;max-width:calc(100vw - 32px);box-shadow:0 8px 24px rgba(0,0,0,.16)}
+.toast.show{opacity:1;transform:translate(-50%,0);pointer-events:auto}
+.toast-msg{min-width:0;overflow-wrap:anywhere}
+.toast-close{flex:0 0 auto;width:32px;height:32px;min-width:32px;border:0;border-radius:999px;background:rgba(250,248,244,.16);color:var(--badge-txt);font:inherit;font-size:15px;font-weight:800;line-height:1;cursor:pointer;display:inline-flex;align-items:center;justify-content:center}
+.toast-close:active{background:rgba(250,248,244,.3)}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .is-hidden{display:none !important}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none !important}}
 </style>
 </head>
 <body>
-<div class="wrap">
-  <header class="head">
-    <div class="head-top">
-      <a class="mark" href="../">여행 코드 허브</a>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="mark" href="../">여행 코드 허브</a>
+    <div class="langwrap">
       <nav class="langs" aria-label="Language"><a href="./" hreflang="ko" lang="ko" aria-current="true">한국어</a><a href="../en/" hreflang="en" lang="en">English</a><a href="../zh/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a><a href="../ja/" hreflang="ja" lang="ja">日本語</a><a href="../th/" hreflang="th" lang="th">ภาษาไทย</a><a href="../pt/" hreflang="pt" lang="pt">Português</a></nav>
+      <span class="langfade" aria-hidden="true"></span>
     </div>
-    <nav class="mainnav" aria-label="Menu"><a href="../">전체</a><a href="../klook/">클룩</a><a href="../trip/">트립닷컴</a><a href="./" aria-current="page">NOL mate</a><a href="../3hours/">세시간전</a><a href="../flights/">항공권 특가</a></nav>
-  </header>
+  </div>
+</header>
+<div class="wrap">
+  <div class="scrollwrap">
+    <nav class="mainnav" aria-label="Menu"><a href="../">전체</a><a href="../klook/">클룩</a><a href="../trip/">트립닷컴</a><a href="./" aria-current="page">NOL mate</a><a href="../3hours/">세시간전</a><a href="../flights/">항공권 특가</a><span class="chip-spacer" aria-hidden="true"></span></nav>
+    <span class="scrollfade" aria-hidden="true"></span>
+  </div>
 
   <section class="hero">
     <p class="kicker">기준일 2026-12-25</p>
@@ -146,7 +185,7 @@ h1{margin:0;font-size:clamp(24px,5.4vw,34px);line-height:1.2;letter-spacing:-.03
     <p class="disc">이 페이지에는 제휴 링크가 포함되어 있으며, 예약·구매 시 일정액의 수수료를 제공받습니다. 가격은 표시된 확인일 기준이며 결제 시점에 달라질 수 있습니다.</p>
   </section>
 
-  <section class="trio" aria-label="navigation panels"><div class="panel"><h2>언어별</h2><p class="hint">다른 언어 페이지로 바로 이동</p><div class="langgrid"><a class="langcard" href="../" hreflang="ko" aria-current="true">한국어<span>20</span></a><a class="langcard" href="../en/" hreflang="en">English<span>8</span></a><a class="langcard" href="../zh/" hreflang="zh-Hant">繁體中文<span>12</span></a><a class="langcard" href="../ja/" hreflang="ja">日本語<span>4</span></a><a class="langcard" href="../th/" hreflang="th">ภาษาไทย<span>6</span></a><a class="langcard" href="../pt/" hreflang="pt">Português<span>3</span></a></div></div><div class="panel"><h2>지역별</h2><p class="hint">지역을 누르면 아래 목록이 걸러져요</p><div class="chips"><button type="button" class="chip" data-region-btn="all" aria-pressed="true">전체</button><button type="button" class="chip" data-region-btn="jp" aria-pressed="false">일본 1</button><button type="button" class="chip" data-region-btn="hk" aria-pressed="false">홍콩 3</button><button type="button" class="chip" data-region-btn="asia" aria-pressed="false">아시아 1</button></div></div><div class="panel"><h2>베스트별</h2><p class="hint">할인율 높은 순 TOP 3 — 누르면 해당 카드로 이동</p><ol class="bestlist"><li><a href="#ko-nol-ngongping"><span class="rank">1</span><span class="bt">홍콩 옹핑 360 케이블카 (스탠다드 편도)</span><span class="bd">-58%</span></a></li><li><a href="#ko-nol-usj"><span class="rank">2</span><span class="bt">★1+1★ USJ 유니버설 스튜디오 재팬 1일권</span><span class="bd">-45%</span></a></li><li><a href="#ko-nol-nightview"><span class="rank">3</span><span class="bt">홍콩 백만불 야경투어 (한국어 가이드)</span><span class="bd">-17%</span></a></li></ol></div></section>
+  <section class="viewtabs" aria-label="베스트 / 지역별 / 카테고리"><div class="tabbar" role="tablist" aria-label="View"><button type="button" class="tab" role="tab" id="tab-best" aria-selected="true" aria-controls="panel-best" data-tab="best">베스트</button><button type="button" class="tab" role="tab" id="tab-region" aria-selected="false" aria-controls="panel-region" data-tab="region" tabindex="-1">지역별</button><button type="button" class="tab" role="tab" id="tab-cat" aria-selected="false" aria-controls="panel-cat" data-tab="cat" tabindex="-1">카테고리</button></div><div class="tabpanel" id="panel-best" role="tabpanel" aria-labelledby="tab-best"><p class="hint">베스트 TOP 3 — 누르면 해당 카드로 이동</p><ol class="bestlist"><li><a href="#ko-nol-ngongping"><span class="rank">1</span><span class="bt">홍콩 옹핑 360 케이블카 (스탠다드 편도)</span><span class="bd">-58%</span></a></li><li><a href="#ko-nol-usj"><span class="rank">2</span><span class="bt">★1+1★ USJ 유니버설 스튜디오 재팬 1일권</span><span class="bd">-45%</span></a></li><li><a href="#ko-nol-nightview"><span class="rank">3</span><span class="bt">홍콩 백만불 야경투어 (한국어 가이드)</span><span class="bd">-17%</span></a></li></ol></div><div class="tabpanel is-hidden" id="panel-region" role="tabpanel" aria-labelledby="tab-region" hidden><p class="hint">지역을 누르면 아래 목록이 걸러져요</p><div class="scrollwrap"><div class="chips" role="group" aria-label="지역별"><button type="button" class="chip" data-region-btn="all" aria-pressed="true">전체</button><button type="button" class="chip" data-region-btn="jp" aria-pressed="false">일본 1</button><button type="button" class="chip" data-region-btn="hk" aria-pressed="false">홍콩 3</button><button type="button" class="chip" data-region-btn="asia" aria-pressed="false">아시아 1</button><span class="chip-spacer" aria-hidden="true"></span></div><span class="scrollfade" aria-hidden="true"></span></div></div><div class="tabpanel is-hidden" id="panel-cat" role="tabpanel" aria-labelledby="tab-cat" hidden><p class="hint">카테고리를 누르면 아래 목록이 걸러져요</p><div class="scrollwrap"><div class="chips" role="group" aria-label="카테고리"><button type="button" class="chip" data-cat-btn="all" aria-pressed="true">전체</button><button type="button" class="chip" data-cat-btn="ticket" aria-pressed="false">입장권·패스 2</button><button type="button" class="chip" data-cat-btn="tour" aria-pressed="false">투어 1</button><button type="button" class="chip" data-cat-btn="stay" aria-pressed="false">교통·숙소 1</button><button type="button" class="chip" data-cat-btn="esim" aria-pressed="false">eSIM 1</button><span class="chip-spacer" aria-hidden="true"></span></div><span class="scrollfade" aria-hidden="true"></span></div></div></section>
 
   <section class="controls" aria-label="Search and filters">
     <label class="search">
@@ -154,19 +193,24 @@ h1{margin:0;font-size:clamp(24px,5.4vw,34px);line-height:1.2;letter-spacing:-.03
       <input id="q" type="search" inputmode="search" autocomplete="off" placeholder="도시·상품·브랜드 검색 (예: 오사카, eSIM, USJ)" aria-label="도시·상품·브랜드 검색 (예: 오사카, eSIM, USJ)">
     </label>
     
-    <div class="chips" role="group" aria-label="Quick filters"><button type="button" class="chip" data-quick="urgent" aria-pressed="false">마감임박</button><button type="button" class="chip" data-quick="new" aria-pressed="false">신규 (NEW)</button><button type="button" class="chip" data-quick="code" aria-pressed="false">쿠폰코드 있음</button><button type="button" class="chip" data-quick="discount" aria-pressed="false">할인율순</button><a class="chip link" href="../flights/">항공권 특가</a></div>
+    <div class="scrollwrap"><div class="chips" role="group" aria-label="Quick filters"><button type="button" class="chip" data-quick="urgent" aria-pressed="false">마감임박</button><button type="button" class="chip" data-quick="new" aria-pressed="false">신규 (NEW)</button><button type="button" class="chip" data-quick="code" aria-pressed="false">쿠폰코드 있음</button><a class="chip link" href="../flights/">항공권 특가</a><span class="chip-spacer" aria-hidden="true"></span></div><span class="scrollfade" aria-hidden="true"></span></div>
+    <div class="sortrow"><div class="sortchips" role="group" aria-label="정렬"><button type="button" class="sortchip" data-sort="deadline" aria-pressed="false">마감임박순</button><button type="button" class="sortchip" data-sort="new" aria-pressed="false">최신순</button><button type="button" class="sortchip" data-sort="discount" aria-pressed="false">할인율순</button></div></div>
     <p class="meta" id="count">5개 표시</p>
   </section>
+  <p class="best-caption">베스트 기준: 검증일 · 할인율 · 마감 임박순</p>
 
   <main class="grid" id="cards">
-<article class="card" id="ko-nol-usj" data-idx="0" data-region="jp" data-brand="nolmate" data-code="0" data-urgent="0" data-new="0" data-disc="45" data-hay="★1+1★ usj 유니버설 스튜디오 재팬 1일권 4.8(363) · 즉시 확정·당일 사용 · 2장 고정 구매(1장 값) · 재고 소진 시 종료 · 대한민국 여권 전용 · 이용일 변경 불가 · 같은 날 일반권 89,900원 대비 45% 저렴 입장 1/1~2/23 · 2장 98,200원  49,100원~(1인) 89,900원  nolmate ticket jp"><div class="card-top"><span class="brand"><i class="dot"></i>NOL mate · 입장권·패스</span><span class="badges"><span class="b off">-45%</span></span></div><h3>★1+1★ USJ 유니버설 스튜디오 재팬 1일권</h3><div class="price-row"><span class="price">49,100원~(1인)</span><span class="was">89,900원</span><span class="save">-45%</span></div><p class="terms"><span class="dl"><i class="dot"></i>마감 2/23 · D-60</span><span>입장 1/1~2/23 · 2장 98,200원</span></p><p class="note">4.8(363) · 즉시 확정·당일 사용 · 2장 고정 구매(1장 값) · 재고 소진 시 종료 · 대한민국 여권 전용 · 이용일 변경 불가 · 같은 날 일반권 89,900원 대비 45% 저렴</p><div class="foot"><span class="verified">확인 2026-12-23 14:51 KST</span><a class="go" href="https://nolmate.com/n/mJfHfw" target="_blank" rel="noopener sponsored">예약하러 가기</a></div></article><article class="card" id="ko-nol-ngongping" data-idx="1" data-region="hk" data-brand="nolmate" data-code="0" data-urgent="1" data-new="0" data-disc="58" data-hay="홍콩 옹핑 360 케이블카 (스탠다드 편도) 5.0(2) · 최대 50% 할인쿠폰 반영 · 왕복 21,672원~ · 크리스탈 편도 18,282원~ · 모바일 바로 사용 · 취소 불가 이용 12/23~31만  15,641원~ 37,319원  nolmate ticket hk"><div class="card-top"><span class="brand"><i class="dot"></i>NOL mate · 입장권·패스</span><span class="badges"><span class="b urgent">마감임박</span><span class="b off">-58%</span></span></div><h3>홍콩 옹핑 360 케이블카 (스탠다드 편도)</h3><div class="price-row"><span class="price">15,641원~</span><span class="was">37,319원</span><span class="save">-58%</span></div><p class="terms"><span class="dl urgent"><i class="dot"></i>마감 12/31 · D-6</span><span>이용 12/23~31만</span></p><p class="note">5.0(2) · 최대 50% 할인쿠폰 반영 · 왕복 21,672원~ · 크리스탈 편도 18,282원~ · 모바일 바로 사용 · 취소 불가</p><div class="foot"><span class="verified">확인 2026-12-21 15:16 KST</span><a class="go" href="https://nolmate.com/n/nruqwH" target="_blank" rel="noopener sponsored">예약하러 가기</a></div></article><article class="card" id="ko-nol-nightview" data-idx="2" data-region="hk" data-brand="nolmate" data-code="0" data-urgent="0" data-new="0" data-disc="17" data-hay="홍콩 백만불 야경투어 (한국어 가이드) 4.8(42) · 18:00 조던역 → 템플스트리트·빅토리아 하버·피크트램·빅토리아 피크 · 무료 취소 · 최소 4인 확정 이용 12/22~2027-12-16 전 날짜  63,450원~ 77,350원  nolmate tour hk"><div class="card-top"><span class="brand"><i class="dot"></i>NOL mate · 투어</span><span class="badges"><span class="b off">-17%</span></span></div><h3>홍콩 백만불 야경투어 (한국어 가이드)</h3><div class="price-row"><span class="price">63,450원~</span><span class="was">77,350원</span><span class="save">-17%</span></div><p class="terms"><span class="dl"><i class="dot"></i>기간 미표기</span><span>이용 12/22~2027-12-16 전 날짜</span></p><p class="note">4.8(42) · 18:00 조던역 → 템플스트리트·빅토리아 하버·피크트램·빅토리아 피크 · 무료 취소 · 최소 4인 확정</p><div class="foot"><span class="verified">확인 2026-12-21 15:16 KST</span><a class="go" href="https://nolmate.com/n/m01nQR" target="_blank" rel="noopener sponsored">예약하러 가기</a></div></article><article class="card" id="ko-nol-ael" data-idx="3" data-region="hk" data-brand="nolmate" data-code="0" data-urgent="0" data-new="0" data-disc="5" data-hay="홍콩 공항철도 ael 티켓 (공항~칭이) 4.9(20) · 즉시 확정 · 모바일 바로 사용 · 홍콩역 편도 21,072원 · 구룡역 18,634원 · 약 24분 · 취소 불가 이용 12/21~2027-03-20  12,968원~ 13,723원  nolmate stay hk"><div class="card-top"><span class="brand"><i class="dot"></i>NOL mate · 교통·숙소</span><span class="badges"><span class="b off">-5%</span></span></div><h3>홍콩 공항철도 AEL 티켓 (공항~칭이)</h3><div class="price-row"><span class="price">12,968원~</span><span class="was">13,723원</span><span class="save">-5%</span></div><p class="terms"><span class="dl"><i class="dot"></i>기간 미표기</span><span>이용 12/21~2027-03-20</span></p><p class="note">4.9(20) · 즉시 확정 · 모바일 바로 사용 · 홍콩역 편도 21,072원 · 구룡역 18,634원 · 약 24분 · 취소 불가</p><div class="foot"><span class="verified">확인 2026-12-21 15:16 KST</span><a class="go" href="https://nolmate.com/n/jHZN9x" target="_blank" rel="noopener sponsored">예약하러 가기</a></div></article><article class="card" id="ko-nol-esim" data-idx="4" data-region="asia" data-brand="nolmate" data-code="0" data-urgent="0" data-new="0" data-disc="10" data-hay="중국·홍콩·마카오 완전 무제한 esim 4.8(20) · 1일 3,330원 · 5일 16,300원 · 30일 77,400원 · 매일 완전 무제한 데이터 · qr 발송 · 취소 가능 이용 12/21~2027-03-21 · 1일 기준  3,330원~ 3,700원  nolmate esim asia"><div class="card-top"><span class="brand"><i class="dot"></i>NOL mate · eSIM</span><span class="badges"><span class="b off">-10%</span></span></div><h3>중국·홍콩·마카오 완전 무제한 eSIM</h3><div class="price-row"><span class="price">3,330원~</span><span class="was">3,700원</span><span class="save">-10%</span></div><p class="terms"><span class="dl"><i class="dot"></i>기간 미표기</span><span>이용 12/21~2027-03-21 · 1일 기준</span></p><p class="note">4.8(20) · 1일 3,330원 · 5일 16,300원 · 30일 77,400원 · 매일 완전 무제한 데이터 · QR 발송 · 취소 가능</p><div class="foot"><span class="verified">확인 2026-12-21 15:16 KST</span><a class="go" href="https://nolmate.com/n/IOMwM6" target="_blank" rel="noopener sponsored">예약하러 가기</a></div></article>
+<article class="card" id="ko-nol-usj" data-idx="0" data-region="jp" data-brand="nolmate" data-cat="ticket" data-code="0" data-urgent="0" data-new="0" data-disc="45" data-dl="20270223" data-verified="202612231451" data-hay="★1+1★ usj 유니버설 스튜디오 재팬 1일권 4.8(363) · 즉시 확정·당일 사용 · 2장 고정 구매(1장 값) · 재고 소진 시 종료 · 대한민국 여권 전용 · 이용일 변경 불가 · 같은 날 일반권 89,900원 대비 45% 저렴 입장 1/1~2/23 · 2장 98,200원  49,100원~(1인) 89,900원  nolmate ticket jp"><div class="card-top"><span class="brand"><i class="dot"></i><span class="brand-t">NOL mate · 입장권·패스</span></span><span class="badges"><span class="b best">TOP 3</span></span></div><h3>★1+1★ USJ 유니버설 스튜디오 재팬 1일권</h3><div class="price-row"><span class="price">49,100원~(1인)</span><span class="was">89,900원</span><span class="save b disc">-45%</span></div><p class="note">4.8(363) · 즉시 확정·당일 사용 · 2장 고정 구매(1장 값) · 재고 소진 시 종료 · 대한민국 여권 전용 · 이용일 변경 불가 · 같은 날 일반권 89,900원 대비 45% 저렴</p><p class="terms"><span class="dl"><i class="dot"></i>마감 2/23 · D-60</span><span>입장 1/1~2/23 · 2장 98,200원</span></p><div class="foot"><span class="verified">확인 2026-12-23 14:51 KST</span><a class="go" href="https://nolmate.com/n/mJfHfw" target="_blank" rel="noopener sponsored">예약하러 가기</a></div></article><article class="card" id="ko-nol-ngongping" data-idx="1" data-region="hk" data-brand="nolmate" data-cat="ticket" data-code="0" data-urgent="1" data-new="0" data-disc="58" data-dl="20261231" data-verified="202612211516" data-hay="홍콩 옹핑 360 케이블카 (스탠다드 편도) 5.0(2) · 최대 50% 할인쿠폰 반영 · 왕복 21,672원~ · 크리스탈 편도 18,282원~ · 모바일 바로 사용 · 취소 불가 이용 12/23~31만  15,641원~ 37,319원  nolmate ticket hk"><div class="card-top"><span class="brand"><i class="dot"></i><span class="brand-t">NOL mate · 입장권·패스</span></span><span class="badges"><span class="b best">TOP 3</span><span class="b urgent">마감임박</span></span></div><h3>홍콩 옹핑 360 케이블카 (스탠다드 편도)</h3><div class="price-row"><span class="price">15,641원~</span><span class="was">37,319원</span><span class="save b disc">-58%</span></div><p class="note">5.0(2) · 최대 50% 할인쿠폰 반영 · 왕복 21,672원~ · 크리스탈 편도 18,282원~ · 모바일 바로 사용 · 취소 불가</p><p class="terms"><span class="dl urgent"><i class="dot"></i>마감 12/31 · D-6</span><span>이용 12/23~31만</span></p><div class="foot"><span class="verified">확인 2026-12-21 15:16 KST</span><a class="go" href="https://nolmate.com/n/nruqwH" target="_blank" rel="noopener sponsored">예약하러 가기</a></div></article><article class="card" id="ko-nol-nightview" data-idx="2" data-region="hk" data-brand="nolmate" data-cat="tour" data-code="0" data-urgent="0" data-new="0" data-disc="17" data-dl="0" data-verified="202612211516" data-hay="홍콩 백만불 야경투어 (한국어 가이드) 4.8(42) · 18:00 조던역 → 템플스트리트·빅토리아 하버·피크트램·빅토리아 피크 · 무료 취소 · 최소 4인 확정 이용 12/22~2027-12-16 전 날짜  63,450원~ 77,350원  nolmate tour hk"><div class="card-top"><span class="brand"><i class="dot"></i><span class="brand-t">NOL mate · 투어</span></span><span class="badges"><span class="b best">TOP 3</span></span></div><h3>홍콩 백만불 야경투어 (한국어 가이드)</h3><div class="price-row"><span class="price">63,450원~</span><span class="was">77,350원</span><span class="save b disc">-17%</span></div><p class="note">4.8(42) · 18:00 조던역 → 템플스트리트·빅토리아 하버·피크트램·빅토리아 피크 · 무료 취소 · 최소 4인 확정</p><p class="terms"><span class="dl"><i class="dot"></i>기간 미표기</span><span>이용 12/22~2027-12-16 전 날짜</span></p><div class="foot"><span class="verified">확인 2026-12-21 15:16 KST</span><a class="go" href="https://nolmate.com/n/m01nQR" target="_blank" rel="noopener sponsored">예약하러 가기</a></div></article><article class="card" id="ko-nol-ael" data-idx="3" data-region="hk" data-brand="nolmate" data-cat="stay" data-code="0" data-urgent="0" data-new="0" data-disc="5" data-dl="0" data-verified="202612211516" data-hay="홍콩 공항철도 ael 티켓 (공항~칭이) 4.9(20) · 즉시 확정 · 모바일 바로 사용 · 홍콩역 편도 21,072원 · 구룡역 18,634원 · 약 24분 · 취소 불가 이용 12/21~2027-03-20  12,968원~ 13,723원  nolmate stay hk"><div class="card-top"><span class="brand"><i class="dot"></i><span class="brand-t">NOL mate · 교통·숙소</span></span><span class="badges"></span></div><h3>홍콩 공항철도 AEL 티켓 (공항~칭이)</h3><div class="price-row"><span class="price">12,968원~</span><span class="was">13,723원</span><span class="save b disc">-5%</span></div><p class="note">4.9(20) · 즉시 확정 · 모바일 바로 사용 · 홍콩역 편도 21,072원 · 구룡역 18,634원 · 약 24분 · 취소 불가</p><p class="terms"><span class="dl"><i class="dot"></i>기간 미표기</span><span>이용 12/21~2027-03-20</span></p><div class="foot"><span class="verified">확인 2026-12-21 15:16 KST</span><a class="go" href="https://nolmate.com/n/jHZN9x" target="_blank" rel="noopener sponsored">예약하러 가기</a></div></article><article class="card" id="ko-nol-esim" data-idx="4" data-region="asia" data-brand="nolmate" data-cat="esim" data-code="0" data-urgent="0" data-new="0" data-disc="10" data-dl="0" data-verified="202612211516" data-hay="중국·홍콩·마카오 완전 무제한 esim 4.8(20) · 1일 3,330원 · 5일 16,300원 · 30일 77,400원 · 매일 완전 무제한 데이터 · qr 발송 · 취소 가능 이용 12/21~2027-03-21 · 1일 기준  3,330원~ 3,700원  nolmate esim asia"><div class="card-top"><span class="brand"><i class="dot"></i><span class="brand-t">NOL mate · eSIM</span></span><span class="badges"></span></div><h3>중국·홍콩·마카오 완전 무제한 eSIM</h3><div class="price-row"><span class="price">3,330원~</span><span class="was">3,700원</span><span class="save b disc">-10%</span></div><p class="note">4.8(20) · 1일 3,330원 · 5일 16,300원 · 30일 77,400원 · 매일 완전 무제한 데이터 · QR 발송 · 취소 가능</p><p class="terms"><span class="dl"><i class="dot"></i>기간 미표기</span><span>이용 12/21~2027-03-21 · 1일 기준</span></p><div class="foot"><span class="verified">확인 2026-12-21 15:16 KST</span><a class="go" href="https://nolmate.com/n/IOMwM6" target="_blank" rel="noopener sponsored">예약하러 가기</a></div></article>
   </main>
   <p class="empty is-hidden" id="empty">조건에 맞는 특가가 없어요. 검색어나 필터를 바꿔 보세요.</p>
 
   <p class="footnote">각 카드의 가격·할인·마감일은 카드에 적힌 확인 시점의 값입니다. 예약 전 상품 페이지에서 최종 금액과 조건을 확인하세요.</p>
   <p class="disclosure">이 페이지에는 제휴 링크가 포함되어 있으며, 예약·구매 시 일정액의 수수료를 제공받습니다. 가격은 표시된 확인일 기준이며 결제 시점에 달라질 수 있습니다.</p>
 </div>
-<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="toast" id="toast">
+  <span class="toast-msg" id="toast-msg" role="status" aria-live="polite"></span>
+  <button type="button" class="toast-close" id="toast-close" aria-label="닫기">✕</button>
+</div>
 <script>
 (function(){
   var root = document.documentElement;
@@ -175,8 +219,15 @@ h1{margin:0;font-size:clamp(24px,5.4vw,34px);line-height:1.2;letter-spacing:-.03
   var countEl = document.getElementById("count");
   var emptyEl = document.getElementById("empty");
   var searchEl = document.getElementById("q");
-  var state = { q: "", region: "all", brand: "all", quick: "", sort: "" };
-  var original = cards.map(function(c){ return Number(c.getAttribute("data-idx") || 0); });
+  var state = { q: "", region: "all", brand: "all", cat: "all", quick: "", sort: "" };
+
+  function idxOf(c){ return Number(c.getAttribute("data-idx") || 0); }
+  function numAttr(c, name, fallback){
+    var v = c.getAttribute(name);
+    if (v === null || v === "") return fallback;
+    var n = Number(v);
+    return isNaN(n) ? fallback : n;
+  }
 
   function apply(){
     var terms = state.q.trim().toLowerCase().split(/\s+/).filter(Boolean);
@@ -189,6 +240,7 @@ h1{margin:0;font-size:clamp(24px,5.4vw,34px);line-height:1.2;letter-spacing:-.03
       }
       if (ok && state.region !== "all" && c.getAttribute("data-region") !== state.region) ok = false;
       if (ok && state.brand !== "all" && c.getAttribute("data-brand") !== state.brand) ok = false;
+      if (ok && state.cat !== "all" && c.getAttribute("data-cat") !== state.cat) ok = false;
       if (ok && state.quick === "urgent" && c.getAttribute("data-urgent") !== "1") ok = false;
       if (ok && state.quick === "new" && c.getAttribute("data-new") !== "1") ok = false;
       if (ok && state.quick === "code" && c.getAttribute("data-code") !== "1") ok = false;
@@ -200,56 +252,104 @@ h1{margin:0;font-size:clamp(24px,5.4vw,34px);line-height:1.2;letter-spacing:-.03
 
     var ordered = cards.slice().sort(function(a, b){
       if (state.sort === "discount"){
-        var d = Number(b.getAttribute("data-disc") || 0) - Number(a.getAttribute("data-disc") || 0);
-        if (d !== 0) return d;
+        var da = numAttr(a, "data-disc", -1), db = numAttr(b, "data-disc", -1);
+        if (da !== db) return db - da;
+      } else if (state.sort === "deadline"){
+        var ta = numAttr(a, "data-dl", 0), tb = numAttr(b, "data-dl", 0);
+        if (ta && tb && ta !== tb) return ta - tb;
+        if (ta && !tb) return -1;
+        if (!ta && tb) return 1;
+      } else if (state.sort === "new"){
+        var va = numAttr(a, "data-verified", 0), vb = numAttr(b, "data-verified", 0);
+        if (va !== vb) return vb - va;
       }
-      return Number(a.getAttribute("data-idx") || 0) - Number(b.getAttribute("data-idx") || 0);
+      return idxOf(a) - idxOf(b);
     });
-    ordered.forEach(function(c){ list.appendChild(c); });
+    if (list) ordered.forEach(function(c){ list.appendChild(c); });
   }
 
   if (searchEl){
     searchEl.addEventListener("input", function(e){ state.q = e.target.value || ""; apply(); });
   }
 
+  function toggleGroup(attr, value){
+    document.querySelectorAll("[" + attr + "]").forEach(function(b){
+      b.setAttribute("aria-pressed", value === b.getAttribute(attr) ? "true" : "false");
+    });
+  }
+
   document.addEventListener("click", function(e){
-    var qb = e.target.closest ? e.target.closest("[data-quick]") : null;
-    if (qb){
-      var v = qb.getAttribute("data-quick");
-      if (v === "discount"){
-        state.sort = state.sort === "discount" ? "" : "discount";
-        document.querySelectorAll("[data-quick='discount']").forEach(function(b){ b.setAttribute("aria-pressed", state.sort === "discount" ? "true" : "false"); });
-      } else {
-        state.quick = state.quick === v ? "" : v;
-        document.querySelectorAll("[data-quick]").forEach(function(b){
-          if (b.getAttribute("data-quick") !== "discount") b.setAttribute("aria-pressed", state.quick === b.getAttribute("data-quick") ? "true" : "false");
-        });
-      }
-      apply();
+    var t = e.target;
+    if (!t || !t.closest) return;
+
+    var tab = t.closest("[data-tab]");
+    if (tab){
+      var name = tab.getAttribute("data-tab");
+      document.querySelectorAll("[data-tab]").forEach(function(b){
+        var sel = b === tab;
+        b.setAttribute("aria-selected", sel ? "true" : "false");
+        b.setAttribute("tabindex", sel ? "0" : "-1");
+      });
+      document.querySelectorAll(".tabpanel").forEach(function(p){
+        var show = p.id === "panel-" + name;
+        p.classList.toggle("is-hidden", !show);
+        if (show) p.removeAttribute("hidden"); else p.setAttribute("hidden", "");
+      });
       return;
     }
-    var bb = e.target.closest ? e.target.closest("[data-brand-btn]") : null;
+
+    if (t.closest("#toast-close")){ hideToast(); return; }
+
+    var sb = t.closest("[data-sort]");
+    if (sb){
+      var sv = sb.getAttribute("data-sort");
+      state.sort = state.sort === sv ? "" : sv;
+      toggleGroup("data-sort", state.sort);
+      if (cards.length) apply();
+      return;
+    }
+
+    var qb = t.closest("[data-quick]");
+    if (qb){
+      var qv = qb.getAttribute("data-quick");
+      state.quick = state.quick === qv ? "" : qv;
+      toggleGroup("data-quick", state.quick);
+      if (cards.length) apply();
+      return;
+    }
+
+    var bb = t.closest("[data-brand-btn]");
     if (bb){
       state.brand = bb.getAttribute("data-brand-btn");
-      document.querySelectorAll("[data-brand-btn]").forEach(function(b){ b.setAttribute("aria-pressed", state.brand === b.getAttribute("data-brand-btn") ? "true" : "false"); });
-      apply();
+      toggleGroup("data-brand-btn", state.brand);
+      if (cards.length) apply();
       return;
     }
-    var rb = e.target.closest ? e.target.closest("[data-region-btn]") : null;
+
+    var rb = t.closest("[data-region-btn]");
     if (rb){
       state.region = rb.getAttribute("data-region-btn");
-      document.querySelectorAll("[data-region-btn]").forEach(function(b){ b.setAttribute("aria-pressed", state.region === b.getAttribute("data-region-btn") ? "true" : "false"); });
-      apply();
+      toggleGroup("data-region-btn", state.region);
+      if (cards.length) apply();
       return;
     }
-    var cb = e.target.closest ? e.target.closest(".copy") : null;
+
+    var cb = t.closest("[data-cat-btn]");
     if (cb){
-      var code = cb.getAttribute("data-code") || "";
+      state.cat = cb.getAttribute("data-cat-btn");
+      toggleGroup("data-cat-btn", state.cat);
+      if (cards.length) apply();
+      return;
+    }
+
+    var copyBtn = t.closest(".copy");
+    if (copyBtn){
+      var code = copyBtn.getAttribute("data-code") || "";
       var done = function(){
         showToast(root.getAttribute("data-copied") || "Copied");
-        var old = cb.textContent;
-        cb.textContent = root.getAttribute("data-copied") || old;
-        setTimeout(function(){ cb.textContent = old; }, 1500);
+        var old = copyBtn.textContent;
+        copyBtn.textContent = root.getAttribute("data-copied") || old;
+        setTimeout(function(){ copyBtn.textContent = old; }, 1500);
       };
       var fallback = function(){
         try{
@@ -264,15 +364,54 @@ h1{margin:0;font-size:clamp(24px,5.4vw,34px);line-height:1.2;letter-spacing:-.03
     }
   });
 
+  document.addEventListener("keydown", function(e){
+    var t = e.target;
+    if (!t || !t.closest) return;
+    var tab = t.closest("[data-tab]");
+    if (!tab) return;
+    var tabs = Array.prototype.slice.call(document.querySelectorAll("[data-tab]"));
+    var i = tabs.indexOf(tab);
+    var next = -1;
+    if (e.key === "ArrowRight") next = (i + 1) % tabs.length;
+    else if (e.key === "ArrowLeft") next = (i - 1 + tabs.length) % tabs.length;
+    else if (e.key === "Home") next = 0;
+    else if (e.key === "End") next = tabs.length - 1;
+    if (next >= 0){ e.preventDefault(); tabs[next].focus(); tabs[next].click(); }
+  });
+
   var toastEl = document.getElementById("toast");
+  var toastMsg = document.getElementById("toast-msg");
   var toastTimer = null;
+  function hideToast(){
+    if (!toastEl) return;
+    toastEl.classList.remove("show");
+    if (toastTimer){ clearTimeout(toastTimer); toastTimer = null; }
+  }
   function showToast(msg){
     if (!toastEl) return;
-    toastEl.textContent = msg;
+    if (toastMsg) toastMsg.textContent = msg;
     toastEl.classList.add("show");
     clearTimeout(toastTimer);
-    toastTimer = setTimeout(function(){ toastEl.classList.remove("show"); }, 1800);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove("show"); }, 2600);
   }
+
+  function syncFades(){
+    document.querySelectorAll(".langwrap, .scrollwrap").forEach(function(w){
+      var sc = w.querySelector(".langs, .chips, .mainnav");
+      if (!sc) return;
+      var overflow = sc.scrollWidth > sc.clientWidth + 2;
+      var atEnd = sc.scrollLeft + sc.clientWidth >= sc.scrollWidth - 2;
+      w.classList.toggle("has-overflow", overflow);
+      w.classList.toggle("at-end", atEnd);
+    });
+  }
+  document.addEventListener("scroll", function(e){
+    var el = e.target;
+    if (el && el.classList && (el.classList.contains("langs") || el.classList.contains("chips") || el.classList.contains("mainnav"))) syncFades();
+  }, true);
+  window.addEventListener("resize", syncFades);
+  window.addEventListener("load", syncFades);
+  syncFades();
 
   if (cards.length) apply();
 })();

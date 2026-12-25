@@ -25,123 +25,162 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","name":"Códigos e ofertas Klook","description":"Tours, ingressos e passes das páginas oficiais da Klook (em inglês).","url":"https://travel-code-hub.pages.dev/pt/klook/","inLanguage":"pt","dateModified":"2026-12-25","isPartOf":{"@type":"WebSite","name":"Central de Códigos de Viagem","url":"https://travel-code-hub.pages.dev/"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"De onde vêm estas ofertas?","acceptedAnswer":{"@type":"Answer","text":"Apenas de páginas oficiais da Klook e Trip.com, verificadas na data indicada em cada cartão. Preços e disponibilidade podem mudar no checkout."}},{"@type":"Question","name":"Posso usar os códigos da página coreana?","acceptedAnswer":{"@type":"Answer","text":"Não. Os códigos da página em coreano foram verificados no site coreano com pagamento em won. Esta página em português lista apenas ofertas por link verificadas em páginas em português/inglês. Confira a elegibilidade no checkout."}},{"@type":"Question","name":"Onde estão as ofertas de passagens?","acceptedAnswer":{"@type":"Answer","text":"No menu 'Passagens' — tarifas mais baixas e promoções da Trip.com."}}]}]}</script>
 <style>
 :root{
-  --ivory:#FAF8F4; --paper:#FFFFFF; --ink:#222220; --muted:#6B675F; --faint:#98938A;
-  --line:#E6E0D4; --tint:#F2EEE5; --pine:#2E4A3F; --rust:#A6402B;
-  --radius:16px; --shadow:0 1px 0 rgba(34,34,32,.04);
+  --bg:#FAF8F4; --surface:#FFFFFF; --text:#222220; --muted:#76746E;
+  --border:#D1D5DB; --badge-bg:#222220; --badge-txt:#FAF8F4;
+  --discount-bg:#FFEBEE; --discount-txt:#C62828;
+  --subtle:#F3F4F6; --soft:#F9FAFB; --faint:#9CA3AF; --max:1200px;
+  --radius:16px; --shadow:0 1px 2px rgba(34,34,32,.05);
 }
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html,body{margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:16px}
-body{background:var(--ivory);color:var(--ink);line-height:1.5;word-break:keep-all;overflow-wrap:anywhere;
-  font-family:Pretendard,"Noto Sans KR","Noto Sans TC","Noto Sans JP","Noto Sans Thai",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{background:var(--bg);color:var(--text);font-size:15px;line-height:1.55;word-break:keep-all;overflow-wrap:anywhere;
+  font-family:"Pretendard","Noto Sans KR","Apple SD Gothic Neo","Noto Sans TC","PingFang TC","Noto Sans JP","Hiragino Sans","Yu Gothic","Noto Sans Thai","Leelawadee UI","Thonburi","Sukhumvit Set",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
   font-variant-numeric:tabular-nums;-webkit-text-size-adjust:100%}
-html[lang="th"] body{word-break:normal}
+@media (min-width:768px){body{font-size:16px}}
+html[lang="th"] body{line-height:1.6;word-break:normal;font-family:"Noto Sans Thai","Leelawadee UI","Thonburi","Sukhumvit Set","Noto Sans KR","Noto Sans TC","Noto Sans JP",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
 html[lang="en"] body,html[lang="pt"] body{word-break:normal}
+html[lang="th"] h1,html[lang="th"] h3,html[lang="th"] .price{line-height:1.5}
+html[lang="th"] .mainnav a,html[lang="th"] .langs a,html[lang="th"] .tab,html[lang="th"] .chip,html[lang="th"] .sortchip,html[lang="th"] .b,html[lang="th"] .go,html[lang="th"] .copy,html[lang="th"] .bestlist .bt{line-height:1.6}
 a{color:inherit}
-.wrap{max-width:1080px;margin:0 auto;padding:14px 16px 56px}
-.head{display:grid;gap:10px;padding:4px 0 2px}
-.head-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 14px;min-width:0}
-.mark{font-weight:800;font-size:18px;letter-spacing:-.02em;text-decoration:none;white-space:nowrap}
-.langs{display:flex;flex-wrap:wrap;gap:6px}
-.langs a{display:inline-flex;align-items:center;min-height:32px;padding:0 10px;border:1px solid var(--line);border-radius:999px;
-  background:var(--paper);color:var(--muted);font-size:12.5px;font-weight:600;text-decoration:none;white-space:nowrap}
-.langs a[aria-current="true"]{background:var(--ink);border-color:var(--ink);color:var(--ivory)}
-.mainnav{display:flex;gap:6px;overflow-x:auto;padding-bottom:2px;scrollbar-width:none;-webkit-overflow-scrolling:touch;min-width:0}
+:focus-visible{outline:2px solid var(--text);outline-offset:2px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 16px 56px}
+.topbar{position:sticky;top:0;z-index:40;background:var(--bg);border-bottom:1px solid var(--border)}
+.topbar-inner{max-width:var(--max);margin:0 auto;padding:8px 16px;display:flex;align-items:center;gap:12px;min-width:0}
+.mark{flex:0 0 auto;font-weight:800;font-size:17px;letter-spacing:-.02em;line-height:1.3;text-decoration:none;white-space:nowrap}
+.langwrap{position:relative;flex:1 1 auto;min-width:0}
+.langs{display:flex;flex-wrap:nowrap;align-items:center;gap:6px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;white-space:nowrap;font-size:13px;padding:2px 24px 2px 0;padding-right:24px;scroll-padding-right:24px;min-width:0}
+.langs::-webkit-scrollbar{display:none}
+.langs a{flex:0 0 auto;flex-shrink:0;display:inline-flex;align-items:center;min-height:34px;padding:0 12px;border:1px solid var(--border);border-radius:999px;background:var(--surface);color:var(--muted);font-size:13px;font-weight:600;line-height:1.3;text-decoration:none;white-space:nowrap}
+.langs a[aria-current="true"]{background:var(--badge-bg);border-color:var(--badge-bg);color:var(--badge-txt)}
+.scrollwrap{position:relative;min-width:0}
+.langfade,.scrollfade{position:absolute;top:0;right:0;bottom:0;width:28px;pointer-events:none;background:linear-gradient(to right,rgba(250,248,244,0),var(--bg) 95%);opacity:1;transition:opacity .15s ease}
+.scrollwrap:not(.has-overflow) .scrollfade,.scrollwrap.at-end .scrollfade,.langwrap.at-end .langfade{opacity:0}
+.mainnav{display:flex;gap:8px;overflow-x:auto;padding:12px 24px 2px 0;padding-right:24px;scroll-padding-right:24px;scrollbar-width:none;-webkit-overflow-scrolling:touch;min-width:0;white-space:nowrap}
 .mainnav::-webkit-scrollbar{display:none}
-.mainnav a{flex:0 0 auto;display:inline-flex;align-items:center;min-height:38px;padding:0 14px;border-radius:999px;background:var(--paper);
-  border:1px solid var(--line);color:var(--muted);font-size:13.5px;font-weight:700;text-decoration:none;white-space:nowrap}
-.mainnav a[aria-current="page"]{background:var(--ink);border-color:var(--ink);color:var(--ivory)}
-.hero{padding:18px 2px 6px;display:grid;gap:6px}
-.kicker{margin:0;font-size:12.5px;letter-spacing:.04em;color:var(--muted);text-transform:uppercase}
-h1{margin:0;font-size:clamp(24px,5.4vw,34px);line-height:1.2;letter-spacing:-.03em;font-weight:800;text-wrap:balance}
-.tagline{margin:0;color:var(--muted);font-size:14.5px;max-width:62ch}
-.disc{margin:10px 0 0;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--tint);color:var(--muted);font-size:12.5px;line-height:1.55}
-.panel{margin-top:18px;background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:14px;display:grid;gap:10px;min-width:0}
-.panel h2{margin:0;font-size:13px;letter-spacing:.08em;color:var(--muted);font-weight:700;text-transform:uppercase}
-.panel .hint{margin:0;font-size:12px;color:var(--faint)}
-.trio{display:grid;gap:12px;margin-top:18px}
-@media (min-width:820px){.trio{grid-template-columns:repeat(3,minmax(0,1fr))}}
-.trio .panel{margin-top:0}
+.mainnav a{flex:0 0 auto;display:inline-flex;align-items:center;min-height:40px;padding:0 16px;border-radius:999px;background:var(--surface);border:1px solid var(--border);color:var(--muted);font-size:14px;font-weight:700;line-height:1.35;text-decoration:none;white-space:nowrap}
+.mainnav a[aria-current="page"]{background:var(--badge-bg);border-color:var(--badge-bg);color:var(--badge-txt)}
+.head{display:grid;gap:10px;padding:12px 0 2px}
+.head-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 14px;min-width:0}
+.hero{padding:18px 2px 4px;display:grid;gap:8px}
+.kicker{margin:0;font-size:12.5px;letter-spacing:.04em;color:var(--muted);text-transform:uppercase;font-weight:600}
+h1{margin:0;font-size:clamp(26px,5.4vw,36px);line-height:1.18;letter-spacing:-.03em;font-weight:800;text-wrap:balance}
+.tagline{margin:0;color:var(--muted);font-size:15px;line-height:1.55;max-width:64ch}
+.disc{margin:8px 0 0;padding:10px 12px;border:1px solid var(--border);border-radius:12px;background:var(--soft);color:var(--muted);font-size:12.5px;line-height:1.6}
+.panel{margin-top:18px;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:14px;display:grid;gap:10px;min-width:0;box-shadow:var(--shadow)}
+.panel h2{margin:0;font-size:13px;letter-spacing:.06em;color:var(--muted);font-weight:700;text-transform:uppercase}
+.panel .hint{margin:0;font-size:13px;color:var(--muted)}
 .langgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
 @media (min-width:560px){.langgrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
-.langcard{display:flex;align-items:center;justify-content:space-between;gap:6px;min-height:44px;padding:0 12px;border-radius:12px;background:var(--ivory);
-  border:1px solid var(--line);text-decoration:none;font-size:13px;font-weight:700;min-width:0}
+.langcard{display:flex;align-items:center;justify-content:space-between;gap:6px;min-height:48px;padding:0 12px;border-radius:12px;background:var(--soft);border:1px solid var(--border);text-decoration:none;font-size:14px;font-weight:700;min-width:0}
 .langcard span{color:var(--muted);font-weight:600;font-size:12px;white-space:nowrap}
-.langcard[aria-current="true"]{background:var(--ink);border-color:var(--ink);color:var(--ivory)}
-.langcard[aria-current="true"] span{color:#D8D3C7}
-.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:2px;scrollbar-width:none;-webkit-overflow-scrolling:touch;min-width:0}
+.langcard[aria-current="true"]{background:var(--badge-bg);border-color:var(--badge-bg);color:var(--badge-txt)}
+.viewtabs{margin-top:18px;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:10px;display:grid;gap:10px;min-width:0;box-shadow:var(--shadow)}
+.tabbar{display:flex;gap:4px;background:var(--subtle);border-radius:999px;padding:4px;min-width:0}
+.tab{flex:1 1 0;min-width:0;min-height:42px;padding:0 8px;border:0;border-radius:999px;background:transparent;color:var(--muted);font:inherit;font-size:13.5px;font-weight:700;line-height:1.35;cursor:pointer;white-space:nowrap}
+.tab[aria-selected="true"]{background:var(--badge-bg);color:var(--badge-txt);box-shadow:0 1px 2px rgba(0,0,0,.08)}
+.tab:active{background:var(--surface)}
+.tab[aria-selected="true"]:active{background:#3A3A36}
+.tabpanel{min-width:0;display:grid;gap:8px}
+.tabpanel .hint{margin:0;font-size:13px;color:var(--muted);line-height:1.5}
+.bestlist{display:grid;gap:8px;margin:0;padding:0;list-style:none;min-width:0}
+@media (min-width:820px){.bestlist{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.bestlist li{min-width:0}
+.bestlist a{display:flex;align-items:center;gap:10px;min-height:46px;padding:8px 10px;border-radius:12px;background:var(--soft);border:1px solid var(--border);text-decoration:none;font-size:14px;min-width:0}
+.bestlist a:active{background:var(--subtle)}
+.bestlist .rank{flex:0 0 auto;width:24px;height:24px;border-radius:999px;background:var(--badge-bg);color:var(--badge-txt);font-size:12px;font-weight:800;display:inline-flex;align-items:center;justify-content:center}
+.bestlist .bt{flex:1 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;line-height:1.5}
+.bestlist .bd{flex:0 0 auto;font-weight:800;color:var(--discount-txt);font-size:13px;white-space:nowrap}
+.chips{display:flex;flex-wrap:nowrap;gap:8px;overflow-x:auto;padding:2px 24px 2px 0;padding-right:24px;scroll-padding-right:24px;scrollbar-width:none;-webkit-overflow-scrolling:touch;min-width:0;white-space:nowrap}
 .chips::-webkit-scrollbar{display:none}
-.chip{flex:0 0 auto;min-height:38px;padding:0 14px;border:1px solid var(--line);border-radius:999px;background:var(--paper);color:var(--muted);
-  font:inherit;font-size:13px;font-weight:700;cursor:pointer;white-space:nowrap}
-.chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--ivory)}
-.chip.link{text-decoration:none;display:inline-flex;align-items:center;color:var(--pine);border-color:#CFD9D2;background:#F3F7F4}
-.bestlist{display:grid;gap:6px;margin:0;padding:0;list-style:none}
-.bestlist a{display:flex;align-items:center;gap:10px;min-height:40px;padding:6px 10px;border-radius:10px;background:var(--ivory);border:1px solid var(--line);
-  text-decoration:none;font-size:13px;min-width:0}
-.bestlist .rank{flex:none;width:22px;height:22px;border-radius:999px;background:var(--ink);color:var(--ivory);font-size:11.5px;font-weight:800;display:inline-flex;align-items:center;justify-content:center}
-.bestlist .bt{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.bestlist .bd{flex:none;font-weight:800;color:var(--rust);font-size:12.5px}
+.chip{flex:0 0 auto;min-height:40px;padding:0 14px;border:1px solid var(--border);border-radius:999px;background:var(--surface);color:var(--muted);font:inherit;font-size:13.5px;font-weight:700;line-height:1.35;cursor:pointer;white-space:nowrap}
+.chip[aria-pressed="true"]{background:var(--badge-bg);border-color:var(--badge-bg);color:var(--badge-txt)}
+.chip:active{background:var(--subtle)}
+.chip[aria-pressed="true"]:active{background:#3A3A36}
+.chip.link{text-decoration:none;display:inline-flex;align-items:center;color:var(--text);border-color:var(--border);background:var(--soft)}
+.chip-spacer{flex:0 0 12px;width:12px;min-width:12px;pointer-events:none}
+.viewtabs .scrollfade{background:linear-gradient(to right,rgba(255,255,255,0),var(--surface) 95%)}
 .controls{margin-top:16px;display:grid;gap:10px;min-width:0}
-.search{display:flex;align-items:center;gap:8px;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:0 12px;min-height:46px;min-width:0}
-.search:focus-within{border-color:var(--ink)}
+.search{display:flex;align-items:center;gap:8px;background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:0 12px;min-height:48px;min-width:0}
+.search:focus-within{border-color:var(--text);box-shadow:0 0 0 3px rgba(34,34,32,.06)}
 .search svg{flex:none;width:18px;height:18px;color:var(--muted)}
-.search input{flex:1;min-width:0;border:0;outline:0;background:transparent;color:var(--ink);font:inherit;font-size:15px;padding:10px 0;appearance:none}
+.search input{flex:1;min-width:0;border:0;outline:0;background:transparent;color:var(--text);font:inherit;font-size:15px;padding:10px 0;appearance:none}
 .search input::placeholder{color:var(--faint)}
 .search input::-webkit-search-cancel-button{-webkit-appearance:none}
 .meta{font-size:13px;color:var(--muted)}
+.sortrow{display:flex;align-items:flex-start;gap:8px;flex-wrap:wrap;min-width:0}
+.sortchips{display:flex;flex-wrap:wrap;gap:8px;min-width:0;flex:1 1 auto}
+.sortchip{flex:0 1 auto;min-height:40px;padding:0 14px;border:1px solid var(--border);border-radius:999px;background:var(--surface);color:var(--text);font:inherit;font-size:13.5px;font-weight:700;line-height:1.35;cursor:pointer;white-space:nowrap}
+.sortchip[aria-pressed="true"]{background:var(--badge-bg);border-color:var(--badge-bg);color:var(--badge-txt)}
+.sortchip:active{background:var(--subtle)}
+.sortchip[aria-pressed="true"]:active{background:#3A3A36}
+.best-caption{margin:10px 2px 0;font-size:12.5px;line-height:1.5;color:var(--muted)}
 .grid{margin-top:12px;display:grid;grid-template-columns:minmax(0,1fr);gap:12px;min-width:0}
-@media (min-width:760px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (min-width:1060px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
-.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:16px;display:flex;flex-direction:column;gap:8px;min-width:0;scroll-margin-top:16px}
-.card:target{outline:2px solid var(--ink);outline-offset:2px}
-.card-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 8px}
-.brand{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:700;color:var(--muted);min-width:0}
-.dot{width:8px;height:8px;border-radius:999px;background:var(--pine);display:inline-block;flex:none}
-.badges{display:flex;flex-wrap:wrap;gap:5px}
-.b{display:inline-flex;align-items:center;min-height:22px;padding:0 8px;border-radius:999px;font-size:11.5px;font-weight:800;letter-spacing:.02em;white-space:nowrap}
-.b.new{background:var(--pine);color:#fff}
-.b.urgent{background:var(--rust);color:#fff}
-.b.off{background:var(--tint);color:var(--ink);border:1px solid var(--line)}
-.card h3{margin:0;font-size:16.5px;line-height:1.35;font-weight:800;letter-spacing:-.01em;text-wrap:balance}
-.price-row{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 8px}
-.price{font-size:21px;font-weight:800;letter-spacing:-.01em;line-height:1.2}
-.was{font-size:12.5px;color:var(--faint);text-decoration:line-through}
-.save{font-size:12.5px;font-weight:800;color:var(--rust)}
-.terms{margin:0;display:flex;flex-wrap:wrap;gap:4px 10px;font-size:12.5px;color:var(--muted);line-height:1.5}
-.dl{display:inline-flex;align-items:center;gap:5px;font-weight:700;color:var(--ink)}
-.dl .dot{background:var(--faint)}
-.dl.urgent{color:var(--rust)}
-.dl.urgent .dot{background:var(--rust)}
-.note{margin:0;font-size:13px;line-height:1.55;color:var(--muted)}
-.codebox{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin:0;padding:10px 12px;border-radius:12px;background:var(--tint);border:1px dashed #CFC7B5;font-size:12.5px}
-.codebox .k{color:var(--muted)}
+@media (min-width:768px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}}
+@media (min-width:1100px){.grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:16px;display:flex;flex-direction:column;gap:8px;min-width:0;scroll-margin-top:76px;box-shadow:var(--shadow)}
+.card:target{outline:2px solid var(--text);outline-offset:2px}
+.card-top{display:flex;justify-content:space-between;align-items:flex-start;gap:8px;min-width:0}
+.brand{display:inline-flex;align-items:center;gap:6px;flex:1 1 auto;min-width:0;font-size:12.5px;font-weight:700;color:var(--muted);line-height:1.45}
+.brand-t{min-width:0;overflow-wrap:anywhere}
+.dot{width:8px;height:8px;border-radius:999px;background:var(--badge-bg);display:inline-block;flex:none}
+.badges{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px;min-width:0;flex:0 1 auto}
+.b{display:inline-flex;align-items:center;flex-shrink:0;min-height:24px;padding:1px 8px;border-radius:999px;font-size:11.5px;font-weight:800;letter-spacing:.02em;white-space:nowrap;line-height:1.5}
+.b.best{background:var(--badge-bg);color:var(--badge-txt)}
+.b.new{background:var(--surface);color:var(--text);border:1px solid var(--text)}
+.b.urgent{background:var(--discount-bg);color:var(--discount-txt);border:1px solid #FECDD3}
+.b.off{background:var(--subtle);color:var(--text);border:1px solid var(--border)}
+.b.disc{background:var(--discount-bg);color:var(--discount-txt);border:1px solid #FECDD3}
+.card h3{margin:0;font-size:17px;line-height:1.38;font-weight:800;letter-spacing:-.01em;text-wrap:balance;min-width:0}
+.price-row{display:flex;align-items:center;flex-wrap:wrap;gap:6px 8px;min-width:0}
+.price{font-size:clamp(21px,2.8vw,24px);font-weight:800;letter-spacing:-.015em;line-height:1.25}
+.was{font-size:13px;color:var(--muted);text-decoration:line-through}
+.save{font-weight:800}
+.note{margin:0;font-size:14px;line-height:1.55;color:var(--muted)}
+.codebox{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin:0;padding:10px 12px;border-radius:12px;background:var(--soft);border:1px dashed var(--border);font-size:13px;line-height:1.5}
+.codebox .k{color:var(--muted);font-size:12.5px}
 .codebox b{font-family:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace;font-size:14px;letter-spacing:.03em;overflow-wrap:anywhere}
-.copy{margin-left:auto;min-height:34px;padding:0 12px;border:0;border-radius:999px;background:var(--ink);color:var(--ivory);font:inherit;font-size:12.5px;font-weight:800;cursor:pointer;white-space:nowrap}
-.codenote{margin:0;font-size:12px;color:var(--muted)}
+.copy{margin-left:auto;min-height:48px;padding:0 16px;border:0;border-radius:999px;background:var(--badge-bg);color:var(--badge-txt);font:inherit;font-size:13px;font-weight:800;line-height:1.5;cursor:pointer;white-space:nowrap}
+.copy:active{background:#3A3A36}
+.codenote{margin:0;font-size:12px;line-height:1.5;color:var(--muted)}
+.terms{margin:auto 0 0;padding-top:2px;display:flex;flex-wrap:wrap;gap:4px 10px;font-size:12.5px;color:var(--muted);line-height:1.55}
+.dl{display:inline-flex;align-items:center;gap:5px;font-weight:700;color:var(--text)}
+.dl .dot{background:var(--muted)}
+.dl.urgent{color:var(--discount-txt)}
+.dl.urgent .dot{background:var(--discount-txt)}
 .foot{margin-top:2px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px}
-.verified{flex:1 1 100px;font-size:11.5px;color:var(--faint)}
-.go{flex:none;min-height:42px;padding:0 16px;display:inline-flex;align-items:center;justify-content:center;border-radius:12px;background:var(--ink);color:var(--ivory);font-size:13.5px;font-weight:800;text-decoration:none;white-space:nowrap}
+.verified{flex:1 1 100px;min-width:0;font-size:12px;line-height:1.45;color:var(--muted)}
+.go{flex:0 0 auto;min-height:48px;padding:0 18px;display:inline-flex;align-items:center;justify-content:center;border-radius:12px;background:var(--badge-bg);color:var(--badge-txt);font-size:14px;font-weight:800;line-height:1.4;text-decoration:none;white-space:nowrap}
+.go:active{background:#3A3A36}
 .empty{padding:36px 12px;text-align:center;color:var(--muted);font-size:14px}
-.section-title{margin:28px 4px 0;font-size:13px;letter-spacing:.08em;color:var(--muted);font-weight:700;text-transform:uppercase}
-.footnote{margin:22px 2px 0;font-size:12px;line-height:1.6;color:var(--muted)}
-.disclosure{margin:14px 0 0;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--tint);font-size:12px;line-height:1.6;color:var(--muted)}
-.toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,16px);background:var(--ink);color:var(--ivory);padding:10px 16px;border-radius:999px;
-  font-size:13.5px;font-weight:700;opacity:0;pointer-events:none;transition:opacity .18s ease,transform .18s ease;z-index:50;max-width:calc(100vw - 32px)}
-.toast.show{opacity:1;transform:translate(-50%,0)}
+.section-title{margin:28px 4px 0;font-size:13px;letter-spacing:.06em;color:var(--muted);font-weight:700;text-transform:uppercase}
+.footnote{margin:22px 2px 0;font-size:12.5px;line-height:1.6;color:var(--muted)}
+.disclosure{margin:14px 0 0;padding:12px 14px;border:1px solid var(--border);border-radius:12px;background:var(--soft);font-size:12.5px;line-height:1.6;color:var(--muted)}
+.toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,16px);display:flex;align-items:center;gap:10px;background:var(--badge-bg);color:var(--badge-txt);padding:8px 8px 8px 16px;border-radius:999px;font-size:13.5px;font-weight:700;line-height:1.5;opacity:0;pointer-events:none;transition:opacity .18s ease,transform .18s ease;z-index:50;max-width:calc(100vw - 32px);box-shadow:0 8px 24px rgba(0,0,0,.16)}
+.toast.show{opacity:1;transform:translate(-50%,0);pointer-events:auto}
+.toast-msg{min-width:0;overflow-wrap:anywhere}
+.toast-close{flex:0 0 auto;width:32px;height:32px;min-width:32px;border:0;border-radius:999px;background:rgba(250,248,244,.16);color:var(--badge-txt);font:inherit;font-size:15px;font-weight:800;line-height:1;cursor:pointer;display:inline-flex;align-items:center;justify-content:center}
+.toast-close:active{background:rgba(250,248,244,.3)}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .is-hidden{display:none !important}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none !important}}
 </style>
 </head>
 <body>
-<div class="wrap">
-  <header class="head">
-    <div class="head-top">
-      <a class="mark" href="../">Central de Códigos de Viagem</a>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="mark" href="../">Central de Códigos de Viagem</a>
+    <div class="langwrap">
       <nav class="langs" aria-label="Language"><a href="../../klook/" hreflang="ko" lang="ko">한국어</a><a href="../../en/klook/" hreflang="en" lang="en">English</a><a href="../../zh/klook/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a><a href="../../ja/klook/" hreflang="ja" lang="ja">日本語</a><a href="../../th/klook/" hreflang="th" lang="th">ภาษาไทย</a><a href="./" hreflang="pt" lang="pt" aria-current="true">Português</a></nav>
+      <span class="langfade" aria-hidden="true"></span>
     </div>
-    <nav class="mainnav" aria-label="Menu"><a href="../">Tudo</a><a href="./" aria-current="page">Klook</a><a href="../trip/">Trip.com</a><a href="../flights/">Passagens</a></nav>
-  </header>
+  </div>
+</header>
+<div class="wrap">
+  <div class="scrollwrap">
+    <nav class="mainnav" aria-label="Menu"><a href="../">Tudo</a><a href="./" aria-current="page">Klook</a><a href="../trip/">Trip.com</a><a href="../flights/">Passagens</a><span class="chip-spacer" aria-hidden="true"></span></nav>
+    <span class="scrollfade" aria-hidden="true"></span>
+  </div>
 
   <section class="hero">
     <p class="kicker">Verificado 2026-12-25</p>
@@ -151,7 +190,7 @@ h1{margin:0;font-size:clamp(24px,5.4vw,34px);line-height:1.2;letter-spacing:-.03
     <p class="disc">Esta página contém links de afiliados. Podemos receber uma comissão se você reservar ou comprar por eles, sem custo extra. Os preços foram verificados na data indicada e podem mudar no checkout.</p>
   </section>
 
-  <section class="trio" aria-label="navigation panels"><div class="panel"><h2>Por idioma</h2><p class="hint">Ir para outro idioma</p><div class="langgrid"><a class="langcard" href="../../" hreflang="ko">한국어<span>20</span></a><a class="langcard" href="../../en/" hreflang="en">English<span>8</span></a><a class="langcard" href="../../zh/" hreflang="zh-Hant">繁體中文<span>12</span></a><a class="langcard" href="../../ja/" hreflang="ja">日本語<span>4</span></a><a class="langcard" href="../../th/" hreflang="th">ภาษาไทย<span>6</span></a><a class="langcard" href="../" hreflang="pt" aria-current="true">Português<span>3</span></a></div></div><div class="panel"><h2>Por região</h2><p class="hint">Toque na região para filtrar a lista abaixo</p><div class="chips"><button type="button" class="chip" data-region-btn="all" aria-pressed="true">Tudo</button><button type="button" class="chip" data-region-btn="jp" aria-pressed="false">Japão 1</button><button type="button" class="chip" data-region-btn="tw" aria-pressed="false">Taiwan 1</button></div></div><div class="panel"><h2>Destaques</h2><p class="hint">Top 3 em desconto — toque para ir ao cartão</p><ol class="bestlist"><li><a href="#pt-klook-76306"><span class="rank">1</span><span class="bt">Taipei | Yehliu &amp; Jiufen &amp; Shifen &amp; Golden Waterfall Day Tour</span><span class="bd">-50%</span></a></li><li><a href="#pt-klook-8590"><span class="rank">2</span><span class="bt">Osaka Go Karting Experience by Akiba Kart (Shinsekai)</span><span class="bd">-30%</span></a></li></ol></div></section>
+  <section class="viewtabs" aria-label="Destaques / Regiões / Categorias"><div class="tabbar" role="tablist" aria-label="View"><button type="button" class="tab" role="tab" id="tab-best" aria-selected="true" aria-controls="panel-best" data-tab="best">Destaques</button><button type="button" class="tab" role="tab" id="tab-region" aria-selected="false" aria-controls="panel-region" data-tab="region" tabindex="-1">Regiões</button><button type="button" class="tab" role="tab" id="tab-cat" aria-selected="false" aria-controls="panel-cat" data-tab="cat" tabindex="-1">Categorias</button></div><div class="tabpanel" id="panel-best" role="tabpanel" aria-labelledby="tab-best"><p class="hint">Top 3 destaques — toque para ir ao cartão</p><ol class="bestlist"><li><a href="#pt-klook-76306"><span class="rank">1</span><span class="bt">Taipei | Yehliu &amp; Jiufen &amp; Shifen &amp; Golden Waterfall Day Tour</span><span class="bd">-50%</span></a></li><li><a href="#pt-klook-8590"><span class="rank">2</span><span class="bt">Osaka Go Karting Experience by Akiba Kart (Shinsekai)</span><span class="bd">-30%</span></a></li></ol></div><div class="tabpanel is-hidden" id="panel-region" role="tabpanel" aria-labelledby="tab-region" hidden><p class="hint">Toque na região para filtrar a lista abaixo</p><div class="scrollwrap"><div class="chips" role="group" aria-label="Regiões"><button type="button" class="chip" data-region-btn="all" aria-pressed="true">Tudo</button><button type="button" class="chip" data-region-btn="jp" aria-pressed="false">Japão 1</button><button type="button" class="chip" data-region-btn="tw" aria-pressed="false">Taiwan 1</button><span class="chip-spacer" aria-hidden="true"></span></div><span class="scrollfade" aria-hidden="true"></span></div></div><div class="tabpanel is-hidden" id="panel-cat" role="tabpanel" aria-labelledby="tab-cat" hidden><p class="hint">Toque em uma categoria para filtrar a lista abaixo</p><div class="scrollwrap"><div class="chips" role="group" aria-label="Categorias"><button type="button" class="chip" data-cat-btn="all" aria-pressed="true">Tudo</button><button type="button" class="chip" data-cat-btn="tour" aria-pressed="false">Tour 2</button><span class="chip-spacer" aria-hidden="true"></span></div><span class="scrollfade" aria-hidden="true"></span></div></div></section>
 
   <section class="controls" aria-label="Search and filters">
     <label class="search">
@@ -159,19 +198,24 @@ h1{margin:0;font-size:clamp(24px,5.4vw,34px);line-height:1.2;letter-spacing:-.03
       <input id="q" type="search" inputmode="search" autocomplete="off" placeholder="Buscar cidade, atividade, marca (ex.: Osaka, eSIM, USJ)" aria-label="Buscar cidade, atividade, marca (ex.: Osaka, eSIM, USJ)">
     </label>
     
-    <div class="chips" role="group" aria-label="Quick filters"><button type="button" class="chip" data-quick="urgent" aria-pressed="false">Termina em breve</button><button type="button" class="chip" data-quick="new" aria-pressed="false">Novo</button><button type="button" class="chip" data-quick="code" aria-pressed="false">Com código promocional</button><button type="button" class="chip" data-quick="discount" aria-pressed="false">Maior desconto</button><a class="chip link" href="../flights/">Passagens</a></div>
+    <div class="scrollwrap"><div class="chips" role="group" aria-label="Quick filters"><button type="button" class="chip" data-quick="urgent" aria-pressed="false">Termina em breve</button><button type="button" class="chip" data-quick="new" aria-pressed="false">Novo</button><button type="button" class="chip" data-quick="code" aria-pressed="false">Com código promocional</button><a class="chip link" href="../flights/">Passagens</a><span class="chip-spacer" aria-hidden="true"></span></div><span class="scrollfade" aria-hidden="true"></span></div>
+    <div class="sortrow"><div class="sortchips" role="group" aria-label="Ordenar"><button type="button" class="sortchip" data-sort="deadline" aria-pressed="false">Termina em breve</button><button type="button" class="sortchip" data-sort="new" aria-pressed="false">Mais recentes</button><button type="button" class="sortchip" data-sort="discount" aria-pressed="false">Maior desconto</button></div></div>
     <p class="meta" id="count">2 ofertas exibidas</p>
   </section>
+  <p class="best-caption">Critérios de destaque: verificado · desconto · termina em breve</p>
 
   <main class="grid" id="cards">
-<article class="card" id="pt-klook-8590" data-idx="0" data-region="jp" data-brand="klook" data-code="0" data-urgent="0" data-new="1" data-disc="30" data-hay="osaka go karting experience by akiba kart (shinsekai) 4,8 (2,4 mil) · 50 mil+ reservas · guia em inglês · cancelamento grátis · carteira de motorista internacional (convenção de genebra de 1949) exigida página em inglês (a klook não tem versão em português)  us$38,95 us$55,59  klook tour jp"><div class="card-top"><span class="brand"><i class="dot"></i>Klook · Tour</span><span class="badges"><span class="b new">NOVO</span><span class="b off">-30%</span></span></div><h3>Osaka Go Karting Experience by Akiba Kart (Shinsekai)</h3><div class="price-row"><span class="price">US$38,95</span><span class="was">US$55,59</span><span class="save">-30%</span></div><p class="terms"><span class="dl"><i class="dot"></i>Sem data final listada</span><span>Página em inglês (a Klook não tem versão em português)</span></p><p class="note">4,8 (2,4 mil) · 50 mil+ reservas · Guia em inglês · Cancelamento grátis · Carteira de motorista internacional (Convenção de Genebra de 1949) exigida</p><div class="foot"><span class="verified">Verificado 2026-12-25 en-US page</span><a class="go" href="https://www.klook.com/en-US/activity/8590-osaka-go-karting-experience-akiba-kart-nipponbashi/?aid=145590" target="_blank" rel="noopener sponsored">Ver oferta</a></div></article><article class="card" id="pt-klook-76306" data-idx="1" data-region="tw" data-brand="klook" data-code="0" data-urgent="0" data-new="1" data-disc="50" data-hay="taipei | yehliu &amp; jiufen &amp; shifen &amp; golden waterfall day tour 4,9 (54,6 mil) · 700 mil+ reservas · guia em inglês/chinês · 7h15–9h45 · encontro na taipei main station (east gate 3) · cancelamento grátis 24h antes página em inglês (a klook não tem versão em português)  us$19,50 us$39,00  klook tour tw"><div class="card-top"><span class="brand"><i class="dot"></i>Klook · Tour</span><span class="badges"><span class="b new">NOVO</span><span class="b off">-50%</span></span></div><h3>Taipei | Yehliu &amp; Jiufen &amp; Shifen &amp; Golden Waterfall Day Tour</h3><div class="price-row"><span class="price">US$19,50</span><span class="was">US$39,00</span><span class="save">-50%</span></div><p class="terms"><span class="dl"><i class="dot"></i>Sem data final listada</span><span>Página em inglês (a Klook não tem versão em português)</span></p><p class="note">4,9 (54,6 mil) · 700 mil+ reservas · Guia em inglês/chinês · 7h15–9h45 · Encontro na Taipei Main Station (East Gate 3) · Cancelamento grátis 24h antes</p><div class="foot"><span class="verified">Verificado 2026-12-25 en-US page</span><a class="go" href="https://www.klook.com/en-US/activity/76306-yehliu-jiufen-shifen-golden-waterfall-day-tour/?aid=145590" target="_blank" rel="noopener sponsored">Ver oferta</a></div></article>
+<article class="card" id="pt-klook-8590" data-idx="0" data-region="jp" data-brand="klook" data-cat="tour" data-code="0" data-urgent="0" data-new="1" data-disc="30" data-dl="0" data-verified="202612250000" data-hay="osaka go karting experience by akiba kart (shinsekai) 4,8 (2,4 mil) · 50 mil+ reservas · guia em inglês · cancelamento grátis · carteira de motorista internacional (convenção de genebra de 1949) exigida página em inglês (a klook não tem versão em português)  us$38,95 us$55,59  klook tour jp"><div class="card-top"><span class="brand"><i class="dot"></i><span class="brand-t">Klook · Tour</span></span><span class="badges"><span class="b best">TOP 3</span><span class="b new">NOVO</span></span></div><h3>Osaka Go Karting Experience by Akiba Kart (Shinsekai)</h3><div class="price-row"><span class="price">US$38,95</span><span class="was">US$55,59</span><span class="save b disc">-30%</span></div><p class="note">4,8 (2,4 mil) · 50 mil+ reservas · Guia em inglês · Cancelamento grátis · Carteira de motorista internacional (Convenção de Genebra de 1949) exigida</p><p class="terms"><span class="dl"><i class="dot"></i>Sem data final listada</span><span>Página em inglês (a Klook não tem versão em português)</span></p><div class="foot"><span class="verified">Verificado 2026-12-25 en-US page</span><a class="go" href="https://www.klook.com/en-US/activity/8590-osaka-go-karting-experience-akiba-kart-nipponbashi/?aid=145590" target="_blank" rel="noopener sponsored">Ver oferta</a></div></article><article class="card" id="pt-klook-76306" data-idx="1" data-region="tw" data-brand="klook" data-cat="tour" data-code="0" data-urgent="0" data-new="1" data-disc="50" data-dl="0" data-verified="202612250000" data-hay="taipei | yehliu &amp; jiufen &amp; shifen &amp; golden waterfall day tour 4,9 (54,6 mil) · 700 mil+ reservas · guia em inglês/chinês · 7h15–9h45 · encontro na taipei main station (east gate 3) · cancelamento grátis 24h antes página em inglês (a klook não tem versão em português)  us$19,50 us$39,00  klook tour tw"><div class="card-top"><span class="brand"><i class="dot"></i><span class="brand-t">Klook · Tour</span></span><span class="badges"><span class="b best">TOP 3</span><span class="b new">NOVO</span></span></div><h3>Taipei | Yehliu &amp; Jiufen &amp; Shifen &amp; Golden Waterfall Day Tour</h3><div class="price-row"><span class="price">US$19,50</span><span class="was">US$39,00</span><span class="save b disc">-50%</span></div><p class="note">4,9 (54,6 mil) · 700 mil+ reservas · Guia em inglês/chinês · 7h15–9h45 · Encontro na Taipei Main Station (East Gate 3) · Cancelamento grátis 24h antes</p><p class="terms"><span class="dl"><i class="dot"></i>Sem data final listada</span><span>Página em inglês (a Klook não tem versão em português)</span></p><div class="foot"><span class="verified">Verificado 2026-12-25 en-US page</span><a class="go" href="https://www.klook.com/en-US/activity/76306-yehliu-jiufen-shifen-golden-waterfall-day-tour/?aid=145590" target="_blank" rel="noopener sponsored">Ver oferta</a></div></article>
   </main>
   <p class="empty is-hidden" id="empty">Nenhuma oferta encontrada. Tente outra busca ou filtro.</p>
 
   <p class="footnote">Preços, descontos e prazos são os verificados no momento indicado em cada cartão. Confirme o valor e as condições finais na página do fornecedor antes de reservar.</p>
   <p class="disclosure">Esta página contém links de afiliados. Podemos receber uma comissão se você reservar ou comprar por eles, sem custo extra. Os preços foram verificados na data indicada e podem mudar no checkout.</p>
 </div>
-<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="toast" id="toast">
+  <span class="toast-msg" id="toast-msg" role="status" aria-live="polite"></span>
+  <button type="button" class="toast-close" id="toast-close" aria-label="Fechar">✕</button>
+</div>
 <script>
 (function(){
   var root = document.documentElement;
@@ -180,8 +224,15 @@ h1{margin:0;font-size:clamp(24px,5.4vw,34px);line-height:1.2;letter-spacing:-.03
   var countEl = document.getElementById("count");
   var emptyEl = document.getElementById("empty");
   var searchEl = document.getElementById("q");
-  var state = { q: "", region: "all", brand: "all", quick: "", sort: "" };
-  var original = cards.map(function(c){ return Number(c.getAttribute("data-idx") || 0); });
+  var state = { q: "", region: "all", brand: "all", cat: "all", quick: "", sort: "" };
+
+  function idxOf(c){ return Number(c.getAttribute("data-idx") || 0); }
+  function numAttr(c, name, fallback){
+    var v = c.getAttribute(name);
+    if (v === null || v === "") return fallback;
+    var n = Number(v);
+    return isNaN(n) ? fallback : n;
+  }
 
   function apply(){
     var terms = state.q.trim().toLowerCase().split(/\s+/).filter(Boolean);
@@ -194,6 +245,7 @@ h1{margin:0;font-size:clamp(24px,5.4vw,34px);line-height:1.2;letter-spacing:-.03
       }
       if (ok && state.region !== "all" && c.getAttribute("data-region") !== state.region) ok = false;
       if (ok && state.brand !== "all" && c.getAttribute("data-brand") !== state.brand) ok = false;
+      if (ok && state.cat !== "all" && c.getAttribute("data-cat") !== state.cat) ok = false;
       if (ok && state.quick === "urgent" && c.getAttribute("data-urgent") !== "1") ok = false;
       if (ok && state.quick === "new" && c.getAttribute("data-new") !== "1") ok = false;
       if (ok && state.quick === "code" && c.getAttribute("data-code") !== "1") ok = false;
@@ -205,56 +257,104 @@ h1{margin:0;font-size:clamp(24px,5.4vw,34px);line-height:1.2;letter-spacing:-.03
 
     var ordered = cards.slice().sort(function(a, b){
       if (state.sort === "discount"){
-        var d = Number(b.getAttribute("data-disc") || 0) - Number(a.getAttribute("data-disc") || 0);
-        if (d !== 0) return d;
+        var da = numAttr(a, "data-disc", -1), db = numAttr(b, "data-disc", -1);
+        if (da !== db) return db - da;
+      } else if (state.sort === "deadline"){
+        var ta = numAttr(a, "data-dl", 0), tb = numAttr(b, "data-dl", 0);
+        if (ta && tb && ta !== tb) return ta - tb;
+        if (ta && !tb) return -1;
+        if (!ta && tb) return 1;
+      } else if (state.sort === "new"){
+        var va = numAttr(a, "data-verified", 0), vb = numAttr(b, "data-verified", 0);
+        if (va !== vb) return vb - va;
       }
-      return Number(a.getAttribute("data-idx") || 0) - Number(b.getAttribute("data-idx") || 0);
+      return idxOf(a) - idxOf(b);
     });
-    ordered.forEach(function(c){ list.appendChild(c); });
+    if (list) ordered.forEach(function(c){ list.appendChild(c); });
   }
 
   if (searchEl){
     searchEl.addEventListener("input", function(e){ state.q = e.target.value || ""; apply(); });
   }
 
+  function toggleGroup(attr, value){
+    document.querySelectorAll("[" + attr + "]").forEach(function(b){
+      b.setAttribute("aria-pressed", value === b.getAttribute(attr) ? "true" : "false");
+    });
+  }
+
   document.addEventListener("click", function(e){
-    var qb = e.target.closest ? e.target.closest("[data-quick]") : null;
-    if (qb){
-      var v = qb.getAttribute("data-quick");
-      if (v === "discount"){
-        state.sort = state.sort === "discount" ? "" : "discount";
-        document.querySelectorAll("[data-quick='discount']").forEach(function(b){ b.setAttribute("aria-pressed", state.sort === "discount" ? "true" : "false"); });
-      } else {
-        state.quick = state.quick === v ? "" : v;
-        document.querySelectorAll("[data-quick]").forEach(function(b){
-          if (b.getAttribute("data-quick") !== "discount") b.setAttribute("aria-pressed", state.quick === b.getAttribute("data-quick") ? "true" : "false");
-        });
-      }
-      apply();
+    var t = e.target;
+    if (!t || !t.closest) return;
+
+    var tab = t.closest("[data-tab]");
+    if (tab){
+      var name = tab.getAttribute("data-tab");
+      document.querySelectorAll("[data-tab]").forEach(function(b){
+        var sel = b === tab;
+        b.setAttribute("aria-selected", sel ? "true" : "false");
+        b.setAttribute("tabindex", sel ? "0" : "-1");
+      });
+      document.querySelectorAll(".tabpanel").forEach(function(p){
+        var show = p.id === "panel-" + name;
+        p.classList.toggle("is-hidden", !show);
+        if (show) p.removeAttribute("hidden"); else p.setAttribute("hidden", "");
+      });
       return;
     }
-    var bb = e.target.closest ? e.target.closest("[data-brand-btn]") : null;
+
+    if (t.closest("#toast-close")){ hideToast(); return; }
+
+    var sb = t.closest("[data-sort]");
+    if (sb){
+      var sv = sb.getAttribute("data-sort");
+      state.sort = state.sort === sv ? "" : sv;
+      toggleGroup("data-sort", state.sort);
+      if (cards.length) apply();
+      return;
+    }
+
+    var qb = t.closest("[data-quick]");
+    if (qb){
+      var qv = qb.getAttribute("data-quick");
+      state.quick = state.quick === qv ? "" : qv;
+      toggleGroup("data-quick", state.quick);
+      if (cards.length) apply();
+      return;
+    }
+
+    var bb = t.closest("[data-brand-btn]");
     if (bb){
       state.brand = bb.getAttribute("data-brand-btn");
-      document.querySelectorAll("[data-brand-btn]").forEach(function(b){ b.setAttribute("aria-pressed", state.brand === b.getAttribute("data-brand-btn") ? "true" : "false"); });
-      apply();
+      toggleGroup("data-brand-btn", state.brand);
+      if (cards.length) apply();
       return;
     }
-    var rb = e.target.closest ? e.target.closest("[data-region-btn]") : null;
+
+    var rb = t.closest("[data-region-btn]");
     if (rb){
       state.region = rb.getAttribute("data-region-btn");
-      document.querySelectorAll("[data-region-btn]").forEach(function(b){ b.setAttribute("aria-pressed", state.region === b.getAttribute("data-region-btn") ? "true" : "false"); });
-      apply();
+      toggleGroup("data-region-btn", state.region);
+      if (cards.length) apply();
       return;
     }
-    var cb = e.target.closest ? e.target.closest(".copy") : null;
+
+    var cb = t.closest("[data-cat-btn]");
     if (cb){
-      var code = cb.getAttribute("data-code") || "";
+      state.cat = cb.getAttribute("data-cat-btn");
+      toggleGroup("data-cat-btn", state.cat);
+      if (cards.length) apply();
+      return;
+    }
+
+    var copyBtn = t.closest(".copy");
+    if (copyBtn){
+      var code = copyBtn.getAttribute("data-code") || "";
       var done = function(){
         showToast(root.getAttribute("data-copied") || "Copied");
-        var old = cb.textContent;
-        cb.textContent = root.getAttribute("data-copied") || old;
-        setTimeout(function(){ cb.textContent = old; }, 1500);
+        var old = copyBtn.textContent;
+        copyBtn.textContent = root.getAttribute("data-copied") || old;
+        setTimeout(function(){ copyBtn.textContent = old; }, 1500);
       };
       var fallback = function(){
         try{
@@ -269,15 +369,54 @@ h1{margin:0;font-size:clamp(24px,5.4vw,34px);line-height:1.2;letter-spacing:-.03
     }
   });
 
+  document.addEventListener("keydown", function(e){
+    var t = e.target;
+    if (!t || !t.closest) return;
+    var tab = t.closest("[data-tab]");
+    if (!tab) return;
+    var tabs = Array.prototype.slice.call(document.querySelectorAll("[data-tab]"));
+    var i = tabs.indexOf(tab);
+    var next = -1;
+    if (e.key === "ArrowRight") next = (i + 1) % tabs.length;
+    else if (e.key === "ArrowLeft") next = (i - 1 + tabs.length) % tabs.length;
+    else if (e.key === "Home") next = 0;
+    else if (e.key === "End") next = tabs.length - 1;
+    if (next >= 0){ e.preventDefault(); tabs[next].focus(); tabs[next].click(); }
+  });
+
   var toastEl = document.getElementById("toast");
+  var toastMsg = document.getElementById("toast-msg");
   var toastTimer = null;
+  function hideToast(){
+    if (!toastEl) return;
+    toastEl.classList.remove("show");
+    if (toastTimer){ clearTimeout(toastTimer); toastTimer = null; }
+  }
   function showToast(msg){
     if (!toastEl) return;
-    toastEl.textContent = msg;
+    if (toastMsg) toastMsg.textContent = msg;
     toastEl.classList.add("show");
     clearTimeout(toastTimer);
-    toastTimer = setTimeout(function(){ toastEl.classList.remove("show"); }, 1800);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove("show"); }, 2600);
   }
+
+  function syncFades(){
+    document.querySelectorAll(".langwrap, .scrollwrap").forEach(function(w){
+      var sc = w.querySelector(".langs, .chips, .mainnav");
+      if (!sc) return;
+      var overflow = sc.scrollWidth > sc.clientWidth + 2;
+      var atEnd = sc.scrollLeft + sc.clientWidth >= sc.scrollWidth - 2;
+      w.classList.toggle("has-overflow", overflow);
+      w.classList.toggle("at-end", atEnd);
+    });
+  }
+  document.addEventListener("scroll", function(e){
+    var el = e.target;
+    if (el && el.classList && (el.classList.contains("langs") || el.classList.contains("chips") || el.classList.contains("mainnav"))) syncFades();
+  }, true);
+  window.addEventListener("resize", syncFades);
+  window.addEventListener("load", syncFades);
+  syncFades();
 
   if (cards.length) apply();
 })();

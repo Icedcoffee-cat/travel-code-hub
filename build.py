@@ -61,9 +61,13 @@ L = {
         "search_ph": "도시·상품·브랜드 검색 (예: 오사카, eSIM, USJ)",
         "chip_all": "전체", "chip_urgent": "마감임박", "chip_new": "신규 (NEW)", "chip_code": "쿠폰코드 있음",
         "chip_discount": "할인율순", "chip_flights": "항공권 특가",
+        "tab_best": "베스트", "tab_region": "지역별", "tab_cat": "카테고리",
         "sec_lang": "언어별", "sec_region": "지역별", "sec_best": "베스트별",
         "sec_lang_note": "다른 언어 페이지로 바로 이동", "sec_region_note": "지역을 누르면 아래 목록이 걸러져요",
-        "sec_best_note": "할인율 높은 순 TOP 3 — 누르면 해당 카드로 이동",
+        "sec_cat_note": "카테고리를 누르면 아래 목록이 걸러져요",
+        "sec_best_note": "베스트 TOP 3 — 누르면 해당 카드로 이동",
+        "sort_label": "정렬", "sort_deadline": "마감임박순", "sort_new": "최신순", "sort_discount": "할인율순",
+        "best_caption": "베스트 기준: 검증일 · 할인율 · 마감 임박순", "close": "닫기",
         "copy": "복사", "copied": "복사됨", "code": "쿠폰코드", "go": "예약하러 가기",
         "ends": "마감", "no_deadline": "기간 미표기", "verified": "확인", "new_badge": "NEW", "urgent_badge": "마감임박",
         "empty": "조건에 맞는 특가가 없어요. 검색어나 필터를 바꿔 보세요.",
@@ -99,9 +103,13 @@ L = {
         "search_ph": "Search city, activity, brand (e.g. Osaka, eSIM, USJ)",
         "chip_all": "All", "chip_urgent": "Ending soon", "chip_new": "New", "chip_code": "Has promo code",
         "chip_discount": "Biggest discount", "chip_flights": "Flight deals",
+        "tab_best": "Best", "tab_region": "Regions", "tab_cat": "Categories",
         "sec_lang": "By language", "sec_region": "By region", "sec_best": "Best of",
         "sec_lang_note": "Jump to another language", "sec_region_note": "Tap a region to filter the list below",
-        "sec_best_note": "Top 3 by discount — tap to jump to the card",
+        "sec_cat_note": "Tap a category to filter the list below",
+        "sec_best_note": "Best 3 picks — tap to jump to the card",
+        "sort_label": "Sort", "sort_deadline": "Ending soon", "sort_new": "Newest", "sort_discount": "Biggest discount",
+        "best_caption": "Best criteria: verified date · discount · ending soon", "close": "Close",
         "copy": "Copy", "copied": "Copied", "code": "Promo code", "go": "View deal",
         "ends": "Ends", "no_deadline": "No end date listed", "verified": "Checked", "new_badge": "NEW", "urgent_badge": "Ending soon",
         "empty": "No deals match. Try a different search or filter.",
@@ -137,9 +145,13 @@ L = {
         "search_ph": "搜尋城市、行程、品牌（例：大阪、eSIM、USJ）",
         "chip_all": "全部", "chip_urgent": "即將截止", "chip_new": "最新（NEW）", "chip_code": "有優惠代碼",
         "chip_discount": "折扣最多", "chip_flights": "機票優惠",
+        "tab_best": "精選", "tab_region": "地區", "tab_cat": "類別",
         "sec_lang": "語言別", "sec_region": "地區別", "sec_best": "精選排行",
         "sec_lang_note": "切換其他語言", "sec_region_note": "點選地區即可篩選下方清單",
-        "sec_best_note": "折扣最高前 3 名 — 點選即可跳到該卡片",
+        "sec_cat_note": "點選類別即可篩選下方清單",
+        "sec_best_note": "精選前 3 名 — 點選即可跳到該卡片",
+        "sort_label": "排序", "sort_deadline": "即將截止", "sort_new": "最新", "sort_discount": "折扣最多",
+        "best_caption": "精選標準：查核日 · 折扣 · 即將截止", "close": "關閉",
         "copy": "複製", "copied": "已複製", "code": "優惠代碼", "go": "前往預訂",
         "ends": "截止", "no_deadline": "未標示期限", "verified": "查核", "new_badge": "NEW", "urgent_badge": "即將截止",
         "empty": "沒有符合的優惠，請更改搜尋字或篩選條件。",
@@ -175,9 +187,13 @@ L = {
         "search_ph": "都市・体験・ブランドで検索（例：大阪、eSIM、USJ）",
         "chip_all": "すべて", "chip_urgent": "締切間近", "chip_new": "新着（NEW）", "chip_code": "クーポンコードあり",
         "chip_discount": "割引率順", "chip_flights": "航空券セール",
+        "tab_best": "ベスト", "tab_region": "地域", "tab_cat": "カテゴリ",
         "sec_lang": "言語別", "sec_region": "地域別", "sec_best": "ベスト別",
         "sec_lang_note": "他の言語ページへ移動", "sec_region_note": "地域をタップすると下の一覧が絞り込まれます",
-        "sec_best_note": "割引率トップ3 — タップすると該当カードへ移動",
+        "sec_cat_note": "カテゴリをタップすると下の一覧が絞り込まれます",
+        "sec_best_note": "ベスト TOP 3 — タップすると該当カードへ移動",
+        "sort_label": "並び替え", "sort_deadline": "締切間近", "sort_new": "新着", "sort_discount": "割引率順",
+        "best_caption": "ベスト基準：確認日・割引率・締切間近", "close": "閉じる",
         "copy": "コピー", "copied": "コピーしました", "code": "クーポンコード", "go": "予約・購入へ",
         "ends": "まで", "no_deadline": "期限表記なし", "verified": "確認", "new_badge": "NEW", "urgent_badge": "締切間近",
         "empty": "条件に合うセールはありません。検索語やフィルターを変えてください。",
@@ -213,9 +229,13 @@ L = {
         "search_ph": "ค้นหาเมือง กิจกรรม แบรนด์ (เช่น โอซาก้า, eSIM, USJ)",
         "chip_all": "ทั้งหมด", "chip_urgent": "ใกล้หมดเวลา", "chip_new": "ใหม่ (NEW)", "chip_code": "มีโค้ดส่วนลด",
         "chip_discount": "ลดมากสุด", "chip_flights": "ดีลตั๋วเครื่องบิน",
+        "tab_best": "ยอดนิยม", "tab_region": "ภูมิภาค", "tab_cat": "หมวดหมู่",
         "sec_lang": "ตามภาษา", "sec_region": "ตามภูมิภาค", "sec_best": "ยอดเยี่ยม",
         "sec_lang_note": "ไปยังภาษาอื่น", "sec_region_note": "แตะภูมิภาคเพื่อกรองรายการด้านล่าง",
-        "sec_best_note": "ลดมากสุด 3 อันดับ — แตะเพื่อไปยังการ์ดนั้น",
+        "sec_cat_note": "แตะหมวดหมู่เพื่อกรองรายการด้านล่าง",
+        "sec_best_note": "3 อันดับยอดนิยม — แตะเพื่อไปยังการ์ดนั้น",
+        "sort_label": "เรียงตาม", "sort_deadline": "ใกล้หมดเวลา", "sort_new": "ล่าสุด", "sort_discount": "ลดมากสุด",
+        "best_caption": "เกณฑ์ยอดนิยม: วันที่ตรวจสอบ · ส่วนลด · ใกล้หมดเวลา", "close": "ปิด",
         "copy": "คัดลอก", "copied": "คัดลอกแล้ว", "code": "โค้ดส่วนลด", "go": "ไปที่ข้อเสนอ",
         "ends": "ถึง", "no_deadline": "ไม่ระบุวันสิ้นสุด", "verified": "ตรวจสอบ", "new_badge": "NEW", "urgent_badge": "ใกล้หมดเวลา",
         "empty": "ไม่พบดีลที่ตรงเงื่อนไข ลองเปลี่ยนคำค้นหรือตัวกรอง",
@@ -251,9 +271,13 @@ L = {
         "search_ph": "Buscar cidade, atividade, marca (ex.: Osaka, eSIM, USJ)",
         "chip_all": "Tudo", "chip_urgent": "Termina em breve", "chip_new": "Novo", "chip_code": "Com código promocional",
         "chip_discount": "Maior desconto", "chip_flights": "Passagens",
+        "tab_best": "Destaques", "tab_region": "Regiões", "tab_cat": "Categorias",
         "sec_lang": "Por idioma", "sec_region": "Por região", "sec_best": "Destaques",
         "sec_lang_note": "Ir para outro idioma", "sec_region_note": "Toque na região para filtrar a lista abaixo",
-        "sec_best_note": "Top 3 em desconto — toque para ir ao cartão",
+        "sec_cat_note": "Toque em uma categoria para filtrar a lista abaixo",
+        "sec_best_note": "Top 3 destaques — toque para ir ao cartão",
+        "sort_label": "Ordenar", "sort_deadline": "Termina em breve", "sort_new": "Mais recentes", "sort_discount": "Maior desconto",
+        "best_caption": "Critérios de destaque: verificado · desconto · termina em breve", "close": "Fechar",
         "copy": "Copiar", "copied": "Copiado", "code": "Código promocional", "go": "Ver oferta",
         "ends": "Até", "no_deadline": "Sem data final listada", "verified": "Verificado", "new_badge": "NOVO", "urgent_badge": "Termina em breve",
         "empty": "Nenhuma oferta encontrada. Tente outra busca ou filtro.",
@@ -275,109 +299,142 @@ L = {
 
 CSS = """
 :root{
-  --ivory:#FAF8F4; --paper:#FFFFFF; --ink:#222220; --muted:#6B675F; --faint:#98938A;
-  --line:#E6E0D4; --tint:#F2EEE5; --pine:#2E4A3F; --rust:#A6402B;
-  --radius:16px; --shadow:0 1px 0 rgba(34,34,32,.04);
+  --bg:#FAF8F4; --surface:#FFFFFF; --text:#222220; --muted:#76746E;
+  --border:#D1D5DB; --badge-bg:#222220; --badge-txt:#FAF8F4;
+  --discount-bg:#FFEBEE; --discount-txt:#C62828;
+  --subtle:#F3F4F6; --soft:#F9FAFB; --faint:#9CA3AF; --max:1200px;
+  --radius:16px; --shadow:0 1px 2px rgba(34,34,32,.05);
 }
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html,body{margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:16px}
-body{background:var(--ivory);color:var(--ink);line-height:1.5;word-break:keep-all;overflow-wrap:anywhere;
-  font-family:Pretendard,"Noto Sans KR","Noto Sans TC","Noto Sans JP","Noto Sans Thai",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{background:var(--bg);color:var(--text);font-size:15px;line-height:1.55;word-break:keep-all;overflow-wrap:anywhere;
+  font-family:"Pretendard","Noto Sans KR","Apple SD Gothic Neo","Noto Sans TC","PingFang TC","Noto Sans JP","Hiragino Sans","Yu Gothic","Noto Sans Thai","Leelawadee UI","Thonburi","Sukhumvit Set",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
   font-variant-numeric:tabular-nums;-webkit-text-size-adjust:100%}
-html[lang="th"] body{word-break:normal}
+@media (min-width:768px){body{font-size:16px}}
+html[lang="th"] body{line-height:1.6;word-break:normal;font-family:"Noto Sans Thai","Leelawadee UI","Thonburi","Sukhumvit Set","Noto Sans KR","Noto Sans TC","Noto Sans JP",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
 html[lang="en"] body,html[lang="pt"] body{word-break:normal}
+html[lang="th"] h1,html[lang="th"] h3,html[lang="th"] .price{line-height:1.5}
+html[lang="th"] .mainnav a,html[lang="th"] .langs a,html[lang="th"] .tab,html[lang="th"] .chip,html[lang="th"] .sortchip,html[lang="th"] .b,html[lang="th"] .go,html[lang="th"] .copy,html[lang="th"] .bestlist .bt{line-height:1.6}
 a{color:inherit}
-.wrap{max-width:1080px;margin:0 auto;padding:14px 16px 56px}
-.head{display:grid;gap:10px;padding:4px 0 2px}
-.head-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 14px;min-width:0}
-.mark{font-weight:800;font-size:18px;letter-spacing:-.02em;text-decoration:none;white-space:nowrap}
-.langs{display:flex;flex-wrap:wrap;gap:6px}
-.langs a{display:inline-flex;align-items:center;min-height:32px;padding:0 10px;border:1px solid var(--line);border-radius:999px;
-  background:var(--paper);color:var(--muted);font-size:12.5px;font-weight:600;text-decoration:none;white-space:nowrap}
-.langs a[aria-current="true"]{background:var(--ink);border-color:var(--ink);color:var(--ivory)}
-.mainnav{display:flex;gap:6px;overflow-x:auto;padding-bottom:2px;scrollbar-width:none;-webkit-overflow-scrolling:touch;min-width:0}
+:focus-visible{outline:2px solid var(--text);outline-offset:2px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 16px 56px}
+.topbar{position:sticky;top:0;z-index:40;background:var(--bg);border-bottom:1px solid var(--border)}
+.topbar-inner{max-width:var(--max);margin:0 auto;padding:8px 16px;display:flex;align-items:center;gap:12px;min-width:0}
+.mark{flex:0 0 auto;font-weight:800;font-size:17px;letter-spacing:-.02em;line-height:1.3;text-decoration:none;white-space:nowrap}
+.langwrap{position:relative;flex:1 1 auto;min-width:0}
+.langs{display:flex;flex-wrap:nowrap;align-items:center;gap:6px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;white-space:nowrap;font-size:13px;padding:2px 24px 2px 0;padding-right:24px;scroll-padding-right:24px;min-width:0}
+.langs::-webkit-scrollbar{display:none}
+.langs a{flex:0 0 auto;flex-shrink:0;display:inline-flex;align-items:center;min-height:34px;padding:0 12px;border:1px solid var(--border);border-radius:999px;background:var(--surface);color:var(--muted);font-size:13px;font-weight:600;line-height:1.3;text-decoration:none;white-space:nowrap}
+.langs a[aria-current="true"]{background:var(--badge-bg);border-color:var(--badge-bg);color:var(--badge-txt)}
+.scrollwrap{position:relative;min-width:0}
+.langfade,.scrollfade{position:absolute;top:0;right:0;bottom:0;width:28px;pointer-events:none;background:linear-gradient(to right,rgba(250,248,244,0),var(--bg) 95%);opacity:1;transition:opacity .15s ease}
+.scrollwrap:not(.has-overflow) .scrollfade,.scrollwrap.at-end .scrollfade,.langwrap.at-end .langfade{opacity:0}
+.mainnav{display:flex;gap:8px;overflow-x:auto;padding:12px 24px 2px 0;padding-right:24px;scroll-padding-right:24px;scrollbar-width:none;-webkit-overflow-scrolling:touch;min-width:0;white-space:nowrap}
 .mainnav::-webkit-scrollbar{display:none}
-.mainnav a{flex:0 0 auto;display:inline-flex;align-items:center;min-height:38px;padding:0 14px;border-radius:999px;background:var(--paper);
-  border:1px solid var(--line);color:var(--muted);font-size:13.5px;font-weight:700;text-decoration:none;white-space:nowrap}
-.mainnav a[aria-current="page"]{background:var(--ink);border-color:var(--ink);color:var(--ivory)}
-.hero{padding:18px 2px 6px;display:grid;gap:6px}
-.kicker{margin:0;font-size:12.5px;letter-spacing:.04em;color:var(--muted);text-transform:uppercase}
-h1{margin:0;font-size:clamp(24px,5.4vw,34px);line-height:1.2;letter-spacing:-.03em;font-weight:800;text-wrap:balance}
-.tagline{margin:0;color:var(--muted);font-size:14.5px;max-width:62ch}
-.disc{margin:10px 0 0;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--tint);color:var(--muted);font-size:12.5px;line-height:1.55}
-.panel{margin-top:18px;background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:14px;display:grid;gap:10px;min-width:0}
-.panel h2{margin:0;font-size:13px;letter-spacing:.08em;color:var(--muted);font-weight:700;text-transform:uppercase}
-.panel .hint{margin:0;font-size:12px;color:var(--faint)}
-.trio{display:grid;gap:12px;margin-top:18px}
-@media (min-width:820px){.trio{grid-template-columns:repeat(3,minmax(0,1fr))}}
-.trio .panel{margin-top:0}
+.mainnav a{flex:0 0 auto;display:inline-flex;align-items:center;min-height:40px;padding:0 16px;border-radius:999px;background:var(--surface);border:1px solid var(--border);color:var(--muted);font-size:14px;font-weight:700;line-height:1.35;text-decoration:none;white-space:nowrap}
+.mainnav a[aria-current="page"]{background:var(--badge-bg);border-color:var(--badge-bg);color:var(--badge-txt)}
+.head{display:grid;gap:10px;padding:12px 0 2px}
+.head-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 14px;min-width:0}
+.hero{padding:18px 2px 4px;display:grid;gap:8px}
+.kicker{margin:0;font-size:12.5px;letter-spacing:.04em;color:var(--muted);text-transform:uppercase;font-weight:600}
+h1{margin:0;font-size:clamp(26px,5.4vw,36px);line-height:1.18;letter-spacing:-.03em;font-weight:800;text-wrap:balance}
+.tagline{margin:0;color:var(--muted);font-size:15px;line-height:1.55;max-width:64ch}
+.disc{margin:8px 0 0;padding:10px 12px;border:1px solid var(--border);border-radius:12px;background:var(--soft);color:var(--muted);font-size:12.5px;line-height:1.6}
+.panel{margin-top:18px;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:14px;display:grid;gap:10px;min-width:0;box-shadow:var(--shadow)}
+.panel h2{margin:0;font-size:13px;letter-spacing:.06em;color:var(--muted);font-weight:700;text-transform:uppercase}
+.panel .hint{margin:0;font-size:13px;color:var(--muted)}
 .langgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
 @media (min-width:560px){.langgrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
-.langcard{display:flex;align-items:center;justify-content:space-between;gap:6px;min-height:44px;padding:0 12px;border-radius:12px;background:var(--ivory);
-  border:1px solid var(--line);text-decoration:none;font-size:13px;font-weight:700;min-width:0}
+.langcard{display:flex;align-items:center;justify-content:space-between;gap:6px;min-height:48px;padding:0 12px;border-radius:12px;background:var(--soft);border:1px solid var(--border);text-decoration:none;font-size:14px;font-weight:700;min-width:0}
 .langcard span{color:var(--muted);font-weight:600;font-size:12px;white-space:nowrap}
-.langcard[aria-current="true"]{background:var(--ink);border-color:var(--ink);color:var(--ivory)}
-.langcard[aria-current="true"] span{color:#D8D3C7}
-.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:2px;scrollbar-width:none;-webkit-overflow-scrolling:touch;min-width:0}
+.langcard[aria-current="true"]{background:var(--badge-bg);border-color:var(--badge-bg);color:var(--badge-txt)}
+.viewtabs{margin-top:18px;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:10px;display:grid;gap:10px;min-width:0;box-shadow:var(--shadow)}
+.tabbar{display:flex;gap:4px;background:var(--subtle);border-radius:999px;padding:4px;min-width:0}
+.tab{flex:1 1 0;min-width:0;min-height:42px;padding:0 8px;border:0;border-radius:999px;background:transparent;color:var(--muted);font:inherit;font-size:13.5px;font-weight:700;line-height:1.35;cursor:pointer;white-space:nowrap}
+.tab[aria-selected="true"]{background:var(--badge-bg);color:var(--badge-txt);box-shadow:0 1px 2px rgba(0,0,0,.08)}
+.tab:active{background:var(--surface)}
+.tab[aria-selected="true"]:active{background:#3A3A36}
+.tabpanel{min-width:0;display:grid;gap:8px}
+.tabpanel .hint{margin:0;font-size:13px;color:var(--muted);line-height:1.5}
+.bestlist{display:grid;gap:8px;margin:0;padding:0;list-style:none;min-width:0}
+@media (min-width:820px){.bestlist{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.bestlist li{min-width:0}
+.bestlist a{display:flex;align-items:center;gap:10px;min-height:46px;padding:8px 10px;border-radius:12px;background:var(--soft);border:1px solid var(--border);text-decoration:none;font-size:14px;min-width:0}
+.bestlist a:active{background:var(--subtle)}
+.bestlist .rank{flex:0 0 auto;width:24px;height:24px;border-radius:999px;background:var(--badge-bg);color:var(--badge-txt);font-size:12px;font-weight:800;display:inline-flex;align-items:center;justify-content:center}
+.bestlist .bt{flex:1 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;line-height:1.5}
+.bestlist .bd{flex:0 0 auto;font-weight:800;color:var(--discount-txt);font-size:13px;white-space:nowrap}
+.chips{display:flex;flex-wrap:nowrap;gap:8px;overflow-x:auto;padding:2px 24px 2px 0;padding-right:24px;scroll-padding-right:24px;scrollbar-width:none;-webkit-overflow-scrolling:touch;min-width:0;white-space:nowrap}
 .chips::-webkit-scrollbar{display:none}
-.chip{flex:0 0 auto;min-height:38px;padding:0 14px;border:1px solid var(--line);border-radius:999px;background:var(--paper);color:var(--muted);
-  font:inherit;font-size:13px;font-weight:700;cursor:pointer;white-space:nowrap}
-.chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--ivory)}
-.chip.link{text-decoration:none;display:inline-flex;align-items:center;color:var(--pine);border-color:#CFD9D2;background:#F3F7F4}
-.bestlist{display:grid;gap:6px;margin:0;padding:0;list-style:none}
-.bestlist a{display:flex;align-items:center;gap:10px;min-height:40px;padding:6px 10px;border-radius:10px;background:var(--ivory);border:1px solid var(--line);
-  text-decoration:none;font-size:13px;min-width:0}
-.bestlist .rank{flex:none;width:22px;height:22px;border-radius:999px;background:var(--ink);color:var(--ivory);font-size:11.5px;font-weight:800;display:inline-flex;align-items:center;justify-content:center}
-.bestlist .bt{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.bestlist .bd{flex:none;font-weight:800;color:var(--rust);font-size:12.5px}
+.chip{flex:0 0 auto;min-height:40px;padding:0 14px;border:1px solid var(--border);border-radius:999px;background:var(--surface);color:var(--muted);font:inherit;font-size:13.5px;font-weight:700;line-height:1.35;cursor:pointer;white-space:nowrap}
+.chip[aria-pressed="true"]{background:var(--badge-bg);border-color:var(--badge-bg);color:var(--badge-txt)}
+.chip:active{background:var(--subtle)}
+.chip[aria-pressed="true"]:active{background:#3A3A36}
+.chip.link{text-decoration:none;display:inline-flex;align-items:center;color:var(--text);border-color:var(--border);background:var(--soft)}
+.chip-spacer{flex:0 0 12px;width:12px;min-width:12px;pointer-events:none}
+.viewtabs .scrollfade{background:linear-gradient(to right,rgba(255,255,255,0),var(--surface) 95%)}
 .controls{margin-top:16px;display:grid;gap:10px;min-width:0}
-.search{display:flex;align-items:center;gap:8px;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:0 12px;min-height:46px;min-width:0}
-.search:focus-within{border-color:var(--ink)}
+.search{display:flex;align-items:center;gap:8px;background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:0 12px;min-height:48px;min-width:0}
+.search:focus-within{border-color:var(--text);box-shadow:0 0 0 3px rgba(34,34,32,.06)}
 .search svg{flex:none;width:18px;height:18px;color:var(--muted)}
-.search input{flex:1;min-width:0;border:0;outline:0;background:transparent;color:var(--ink);font:inherit;font-size:15px;padding:10px 0;appearance:none}
+.search input{flex:1;min-width:0;border:0;outline:0;background:transparent;color:var(--text);font:inherit;font-size:15px;padding:10px 0;appearance:none}
 .search input::placeholder{color:var(--faint)}
 .search input::-webkit-search-cancel-button{-webkit-appearance:none}
 .meta{font-size:13px;color:var(--muted)}
+.sortrow{display:flex;align-items:flex-start;gap:8px;flex-wrap:wrap;min-width:0}
+.sortchips{display:flex;flex-wrap:wrap;gap:8px;min-width:0;flex:1 1 auto}
+.sortchip{flex:0 1 auto;min-height:40px;padding:0 14px;border:1px solid var(--border);border-radius:999px;background:var(--surface);color:var(--text);font:inherit;font-size:13.5px;font-weight:700;line-height:1.35;cursor:pointer;white-space:nowrap}
+.sortchip[aria-pressed="true"]{background:var(--badge-bg);border-color:var(--badge-bg);color:var(--badge-txt)}
+.sortchip:active{background:var(--subtle)}
+.sortchip[aria-pressed="true"]:active{background:#3A3A36}
+.best-caption{margin:10px 2px 0;font-size:12.5px;line-height:1.5;color:var(--muted)}
 .grid{margin-top:12px;display:grid;grid-template-columns:minmax(0,1fr);gap:12px;min-width:0}
-@media (min-width:760px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (min-width:1060px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
-.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:16px;display:flex;flex-direction:column;gap:8px;min-width:0;scroll-margin-top:16px}
-.card:target{outline:2px solid var(--ink);outline-offset:2px}
-.card-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 8px}
-.brand{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:700;color:var(--muted);min-width:0}
-.dot{width:8px;height:8px;border-radius:999px;background:var(--pine);display:inline-block;flex:none}
-.badges{display:flex;flex-wrap:wrap;gap:5px}
-.b{display:inline-flex;align-items:center;min-height:22px;padding:0 8px;border-radius:999px;font-size:11.5px;font-weight:800;letter-spacing:.02em;white-space:nowrap}
-.b.new{background:var(--pine);color:#fff}
-.b.urgent{background:var(--rust);color:#fff}
-.b.off{background:var(--tint);color:var(--ink);border:1px solid var(--line)}
-.card h3{margin:0;font-size:16.5px;line-height:1.35;font-weight:800;letter-spacing:-.01em;text-wrap:balance}
-.price-row{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 8px}
-.price{font-size:21px;font-weight:800;letter-spacing:-.01em;line-height:1.2}
-.was{font-size:12.5px;color:var(--faint);text-decoration:line-through}
-.save{font-size:12.5px;font-weight:800;color:var(--rust)}
-.terms{margin:0;display:flex;flex-wrap:wrap;gap:4px 10px;font-size:12.5px;color:var(--muted);line-height:1.5}
-.dl{display:inline-flex;align-items:center;gap:5px;font-weight:700;color:var(--ink)}
-.dl .dot{background:var(--faint)}
-.dl.urgent{color:var(--rust)}
-.dl.urgent .dot{background:var(--rust)}
-.note{margin:0;font-size:13px;line-height:1.55;color:var(--muted)}
-.codebox{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin:0;padding:10px 12px;border-radius:12px;background:var(--tint);border:1px dashed #CFC7B5;font-size:12.5px}
-.codebox .k{color:var(--muted)}
+@media (min-width:768px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}}
+@media (min-width:1100px){.grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:16px;display:flex;flex-direction:column;gap:8px;min-width:0;scroll-margin-top:76px;box-shadow:var(--shadow)}
+.card:target{outline:2px solid var(--text);outline-offset:2px}
+.card-top{display:flex;justify-content:space-between;align-items:flex-start;gap:8px;min-width:0}
+.brand{display:inline-flex;align-items:center;gap:6px;flex:1 1 auto;min-width:0;font-size:12.5px;font-weight:700;color:var(--muted);line-height:1.45}
+.brand-t{min-width:0;overflow-wrap:anywhere}
+.dot{width:8px;height:8px;border-radius:999px;background:var(--badge-bg);display:inline-block;flex:none}
+.badges{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px;min-width:0;flex:0 1 auto}
+.b{display:inline-flex;align-items:center;flex-shrink:0;min-height:24px;padding:1px 8px;border-radius:999px;font-size:11.5px;font-weight:800;letter-spacing:.02em;white-space:nowrap;line-height:1.5}
+.b.best{background:var(--badge-bg);color:var(--badge-txt)}
+.b.new{background:var(--surface);color:var(--text);border:1px solid var(--text)}
+.b.urgent{background:var(--discount-bg);color:var(--discount-txt);border:1px solid #FECDD3}
+.b.off{background:var(--subtle);color:var(--text);border:1px solid var(--border)}
+.b.disc{background:var(--discount-bg);color:var(--discount-txt);border:1px solid #FECDD3}
+.card h3{margin:0;font-size:17px;line-height:1.38;font-weight:800;letter-spacing:-.01em;text-wrap:balance;min-width:0}
+.price-row{display:flex;align-items:center;flex-wrap:wrap;gap:6px 8px;min-width:0}
+.price{font-size:clamp(21px,2.8vw,24px);font-weight:800;letter-spacing:-.015em;line-height:1.25}
+.was{font-size:13px;color:var(--muted);text-decoration:line-through}
+.save{font-weight:800}
+.note{margin:0;font-size:14px;line-height:1.55;color:var(--muted)}
+.codebox{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin:0;padding:10px 12px;border-radius:12px;background:var(--soft);border:1px dashed var(--border);font-size:13px;line-height:1.5}
+.codebox .k{color:var(--muted);font-size:12.5px}
 .codebox b{font-family:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace;font-size:14px;letter-spacing:.03em;overflow-wrap:anywhere}
-.copy{margin-left:auto;min-height:34px;padding:0 12px;border:0;border-radius:999px;background:var(--ink);color:var(--ivory);font:inherit;font-size:12.5px;font-weight:800;cursor:pointer;white-space:nowrap}
-.codenote{margin:0;font-size:12px;color:var(--muted)}
+.copy{margin-left:auto;min-height:48px;padding:0 16px;border:0;border-radius:999px;background:var(--badge-bg);color:var(--badge-txt);font:inherit;font-size:13px;font-weight:800;line-height:1.5;cursor:pointer;white-space:nowrap}
+.copy:active{background:#3A3A36}
+.codenote{margin:0;font-size:12px;line-height:1.5;color:var(--muted)}
+.terms{margin:auto 0 0;padding-top:2px;display:flex;flex-wrap:wrap;gap:4px 10px;font-size:12.5px;color:var(--muted);line-height:1.55}
+.dl{display:inline-flex;align-items:center;gap:5px;font-weight:700;color:var(--text)}
+.dl .dot{background:var(--muted)}
+.dl.urgent{color:var(--discount-txt)}
+.dl.urgent .dot{background:var(--discount-txt)}
 .foot{margin-top:2px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px}
-.verified{flex:1 1 100px;font-size:11.5px;color:var(--faint)}
-.go{flex:none;min-height:42px;padding:0 16px;display:inline-flex;align-items:center;justify-content:center;border-radius:12px;background:var(--ink);color:var(--ivory);font-size:13.5px;font-weight:800;text-decoration:none;white-space:nowrap}
+.verified{flex:1 1 100px;min-width:0;font-size:12px;line-height:1.45;color:var(--muted)}
+.go{flex:0 0 auto;min-height:48px;padding:0 18px;display:inline-flex;align-items:center;justify-content:center;border-radius:12px;background:var(--badge-bg);color:var(--badge-txt);font-size:14px;font-weight:800;line-height:1.4;text-decoration:none;white-space:nowrap}
+.go:active{background:#3A3A36}
 .empty{padding:36px 12px;text-align:center;color:var(--muted);font-size:14px}
-.section-title{margin:28px 4px 0;font-size:13px;letter-spacing:.08em;color:var(--muted);font-weight:700;text-transform:uppercase}
-.footnote{margin:22px 2px 0;font-size:12px;line-height:1.6;color:var(--muted)}
-.disclosure{margin:14px 0 0;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--tint);font-size:12px;line-height:1.6;color:var(--muted)}
-.toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,16px);background:var(--ink);color:var(--ivory);padding:10px 16px;border-radius:999px;
-  font-size:13.5px;font-weight:700;opacity:0;pointer-events:none;transition:opacity .18s ease,transform .18s ease;z-index:50;max-width:calc(100vw - 32px)}
-.toast.show{opacity:1;transform:translate(-50%,0)}
+.section-title{margin:28px 4px 0;font-size:13px;letter-spacing:.06em;color:var(--muted);font-weight:700;text-transform:uppercase}
+.footnote{margin:22px 2px 0;font-size:12.5px;line-height:1.6;color:var(--muted)}
+.disclosure{margin:14px 0 0;padding:12px 14px;border:1px solid var(--border);border-radius:12px;background:var(--soft);font-size:12.5px;line-height:1.6;color:var(--muted)}
+.toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,16px);display:flex;align-items:center;gap:10px;background:var(--badge-bg);color:var(--badge-txt);padding:8px 8px 8px 16px;border-radius:999px;font-size:13.5px;font-weight:700;line-height:1.5;opacity:0;pointer-events:none;transition:opacity .18s ease,transform .18s ease;z-index:50;max-width:calc(100vw - 32px);box-shadow:0 8px 24px rgba(0,0,0,.16)}
+.toast.show{opacity:1;transform:translate(-50%,0);pointer-events:auto}
+.toast-msg{min-width:0;overflow-wrap:anywhere}
+.toast-close{flex:0 0 auto;width:32px;height:32px;min-width:32px;border:0;border-radius:999px;background:rgba(250,248,244,.16);color:var(--badge-txt);font:inherit;font-size:15px;font-weight:800;line-height:1;cursor:pointer;display:inline-flex;align-items:center;justify-content:center}
+.toast-close:active{background:rgba(250,248,244,.3)}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .is-hidden{display:none !important}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none !important}}
@@ -391,8 +448,15 @@ JS = r"""
   var countEl = document.getElementById("count");
   var emptyEl = document.getElementById("empty");
   var searchEl = document.getElementById("q");
-  var state = { q: "", region: "all", brand: "all", quick: "", sort: "" };
-  var original = cards.map(function(c){ return Number(c.getAttribute("data-idx") || 0); });
+  var state = { q: "", region: "all", brand: "all", cat: "all", quick: "", sort: "" };
+
+  function idxOf(c){ return Number(c.getAttribute("data-idx") || 0); }
+  function numAttr(c, name, fallback){
+    var v = c.getAttribute(name);
+    if (v === null || v === "") return fallback;
+    var n = Number(v);
+    return isNaN(n) ? fallback : n;
+  }
 
   function apply(){
     var terms = state.q.trim().toLowerCase().split(/\s+/).filter(Boolean);
@@ -405,6 +469,7 @@ JS = r"""
       }
       if (ok && state.region !== "all" && c.getAttribute("data-region") !== state.region) ok = false;
       if (ok && state.brand !== "all" && c.getAttribute("data-brand") !== state.brand) ok = false;
+      if (ok && state.cat !== "all" && c.getAttribute("data-cat") !== state.cat) ok = false;
       if (ok && state.quick === "urgent" && c.getAttribute("data-urgent") !== "1") ok = false;
       if (ok && state.quick === "new" && c.getAttribute("data-new") !== "1") ok = false;
       if (ok && state.quick === "code" && c.getAttribute("data-code") !== "1") ok = false;
@@ -416,56 +481,104 @@ JS = r"""
 
     var ordered = cards.slice().sort(function(a, b){
       if (state.sort === "discount"){
-        var d = Number(b.getAttribute("data-disc") || 0) - Number(a.getAttribute("data-disc") || 0);
-        if (d !== 0) return d;
+        var da = numAttr(a, "data-disc", -1), db = numAttr(b, "data-disc", -1);
+        if (da !== db) return db - da;
+      } else if (state.sort === "deadline"){
+        var ta = numAttr(a, "data-dl", 0), tb = numAttr(b, "data-dl", 0);
+        if (ta && tb && ta !== tb) return ta - tb;
+        if (ta && !tb) return -1;
+        if (!ta && tb) return 1;
+      } else if (state.sort === "new"){
+        var va = numAttr(a, "data-verified", 0), vb = numAttr(b, "data-verified", 0);
+        if (va !== vb) return vb - va;
       }
-      return Number(a.getAttribute("data-idx") || 0) - Number(b.getAttribute("data-idx") || 0);
+      return idxOf(a) - idxOf(b);
     });
-    ordered.forEach(function(c){ list.appendChild(c); });
+    if (list) ordered.forEach(function(c){ list.appendChild(c); });
   }
 
   if (searchEl){
     searchEl.addEventListener("input", function(e){ state.q = e.target.value || ""; apply(); });
   }
 
+  function toggleGroup(attr, value){
+    document.querySelectorAll("[" + attr + "]").forEach(function(b){
+      b.setAttribute("aria-pressed", value === b.getAttribute(attr) ? "true" : "false");
+    });
+  }
+
   document.addEventListener("click", function(e){
-    var qb = e.target.closest ? e.target.closest("[data-quick]") : null;
-    if (qb){
-      var v = qb.getAttribute("data-quick");
-      if (v === "discount"){
-        state.sort = state.sort === "discount" ? "" : "discount";
-        document.querySelectorAll("[data-quick='discount']").forEach(function(b){ b.setAttribute("aria-pressed", state.sort === "discount" ? "true" : "false"); });
-      } else {
-        state.quick = state.quick === v ? "" : v;
-        document.querySelectorAll("[data-quick]").forEach(function(b){
-          if (b.getAttribute("data-quick") !== "discount") b.setAttribute("aria-pressed", state.quick === b.getAttribute("data-quick") ? "true" : "false");
-        });
-      }
-      apply();
+    var t = e.target;
+    if (!t || !t.closest) return;
+
+    var tab = t.closest("[data-tab]");
+    if (tab){
+      var name = tab.getAttribute("data-tab");
+      document.querySelectorAll("[data-tab]").forEach(function(b){
+        var sel = b === tab;
+        b.setAttribute("aria-selected", sel ? "true" : "false");
+        b.setAttribute("tabindex", sel ? "0" : "-1");
+      });
+      document.querySelectorAll(".tabpanel").forEach(function(p){
+        var show = p.id === "panel-" + name;
+        p.classList.toggle("is-hidden", !show);
+        if (show) p.removeAttribute("hidden"); else p.setAttribute("hidden", "");
+      });
       return;
     }
-    var bb = e.target.closest ? e.target.closest("[data-brand-btn]") : null;
+
+    if (t.closest("#toast-close")){ hideToast(); return; }
+
+    var sb = t.closest("[data-sort]");
+    if (sb){
+      var sv = sb.getAttribute("data-sort");
+      state.sort = state.sort === sv ? "" : sv;
+      toggleGroup("data-sort", state.sort);
+      if (cards.length) apply();
+      return;
+    }
+
+    var qb = t.closest("[data-quick]");
+    if (qb){
+      var qv = qb.getAttribute("data-quick");
+      state.quick = state.quick === qv ? "" : qv;
+      toggleGroup("data-quick", state.quick);
+      if (cards.length) apply();
+      return;
+    }
+
+    var bb = t.closest("[data-brand-btn]");
     if (bb){
       state.brand = bb.getAttribute("data-brand-btn");
-      document.querySelectorAll("[data-brand-btn]").forEach(function(b){ b.setAttribute("aria-pressed", state.brand === b.getAttribute("data-brand-btn") ? "true" : "false"); });
-      apply();
+      toggleGroup("data-brand-btn", state.brand);
+      if (cards.length) apply();
       return;
     }
-    var rb = e.target.closest ? e.target.closest("[data-region-btn]") : null;
+
+    var rb = t.closest("[data-region-btn]");
     if (rb){
       state.region = rb.getAttribute("data-region-btn");
-      document.querySelectorAll("[data-region-btn]").forEach(function(b){ b.setAttribute("aria-pressed", state.region === b.getAttribute("data-region-btn") ? "true" : "false"); });
-      apply();
+      toggleGroup("data-region-btn", state.region);
+      if (cards.length) apply();
       return;
     }
-    var cb = e.target.closest ? e.target.closest(".copy") : null;
+
+    var cb = t.closest("[data-cat-btn]");
     if (cb){
-      var code = cb.getAttribute("data-code") || "";
+      state.cat = cb.getAttribute("data-cat-btn");
+      toggleGroup("data-cat-btn", state.cat);
+      if (cards.length) apply();
+      return;
+    }
+
+    var copyBtn = t.closest(".copy");
+    if (copyBtn){
+      var code = copyBtn.getAttribute("data-code") || "";
       var done = function(){
         showToast(root.getAttribute("data-copied") || "Copied");
-        var old = cb.textContent;
-        cb.textContent = root.getAttribute("data-copied") || old;
-        setTimeout(function(){ cb.textContent = old; }, 1500);
+        var old = copyBtn.textContent;
+        copyBtn.textContent = root.getAttribute("data-copied") || old;
+        setTimeout(function(){ copyBtn.textContent = old; }, 1500);
       };
       var fallback = function(){
         try{
@@ -480,15 +593,54 @@ JS = r"""
     }
   });
 
+  document.addEventListener("keydown", function(e){
+    var t = e.target;
+    if (!t || !t.closest) return;
+    var tab = t.closest("[data-tab]");
+    if (!tab) return;
+    var tabs = Array.prototype.slice.call(document.querySelectorAll("[data-tab]"));
+    var i = tabs.indexOf(tab);
+    var next = -1;
+    if (e.key === "ArrowRight") next = (i + 1) % tabs.length;
+    else if (e.key === "ArrowLeft") next = (i - 1 + tabs.length) % tabs.length;
+    else if (e.key === "Home") next = 0;
+    else if (e.key === "End") next = tabs.length - 1;
+    if (next >= 0){ e.preventDefault(); tabs[next].focus(); tabs[next].click(); }
+  });
+
   var toastEl = document.getElementById("toast");
+  var toastMsg = document.getElementById("toast-msg");
   var toastTimer = null;
+  function hideToast(){
+    if (!toastEl) return;
+    toastEl.classList.remove("show");
+    if (toastTimer){ clearTimeout(toastTimer); toastTimer = null; }
+  }
   function showToast(msg){
     if (!toastEl) return;
-    toastEl.textContent = msg;
+    if (toastMsg) toastMsg.textContent = msg;
     toastEl.classList.add("show");
     clearTimeout(toastTimer);
-    toastTimer = setTimeout(function(){ toastEl.classList.remove("show"); }, 1800);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove("show"); }, 2600);
   }
+
+  function syncFades(){
+    document.querySelectorAll(".langwrap, .scrollwrap").forEach(function(w){
+      var sc = w.querySelector(".langs, .chips, .mainnav");
+      if (!sc) return;
+      var overflow = sc.scrollWidth > sc.clientWidth + 2;
+      var atEnd = sc.scrollLeft + sc.clientWidth >= sc.scrollWidth - 2;
+      w.classList.toggle("has-overflow", overflow);
+      w.classList.toggle("at-end", atEnd);
+    });
+  }
+  document.addEventListener("scroll", function(e){
+    var el = e.target;
+    if (el && el.classList && (el.classList.contains("langs") || el.classList.contains("chips") || el.classList.contains("mainnav"))) syncFades();
+  }, true);
+  window.addEventListener("resize", syncFades);
+  window.addEventListener("load", syncFades);
+  syncFades();
 
   if (cards.length) apply();
 })();
@@ -527,6 +679,29 @@ def short_date(iso: str) -> str:
         return f"{int(m)}/{int(d)}"
     except Exception:
         return iso
+
+
+RE_VERIFIED = re.compile(r"(\d{4})-(\d{2})-(\d{2})(?:[ T](\d{2}):(\d{2}))?")
+
+
+def verified_sort_key(v) -> int:
+    """verified 문자열에서 정렬용 숫자(YYYYMMDDHHMM, 12자리)를 뽑는다."""
+    m = RE_VERIFIED.search(str(v or ""))
+    if not m:
+        return 0
+    y, mo, d, hh, mi = m.group(1), m.group(2), m.group(3), m.group(4) or "00", m.group(5) or "00"
+    return int(f"{y}{mo}{d}{hh}{mi}")
+
+
+def deadline_sort_key(d) -> int:
+    """deadline 문자열에서 정렬용 숫자(YYYYMMDD)를 뽑는다. 마감일이 없으면 0."""
+    if not d:
+        return 0
+    try:
+        y, m, dd = [int(x) for x in str(d).split("-")]
+        return y * 10000 + m * 100 + dd
+    except Exception:
+        return 0
 
 
 def url_abs(path: str) -> str:
@@ -570,17 +745,16 @@ def items_for(group: str, lang: str, deals, flights):
     return []
 
 
-def deal_card(item, lang, t, idx, is_flight=False):
-    r = t["region"].get(item.get("region", "global"), item.get("region", ""))
+def deal_card(item, lang, t, idx, is_flight=False, is_top3=False):
     brand = t["brand_label"].get(item.get("brand", "trip"), item.get("brand", ""))
-    cat = t["cat_label"].get(item.get("cat", ""), item.get("cat", ""))
+    cat_label = t["cat_label"].get(item.get("cat", ""), item.get("cat", ""))
     badges = []
+    if is_top3:
+        badges.append('<span class="b best">TOP 3</span>')
     if is_new(item):
         badges.append(f'<span class="b new">{esc(t["new_badge"])}</span>')
     if is_urgent(item):
         badges.append(f'<span class="b urgent">{esc(t["urgent_badge"])}</span>')
-    if item.get("discount"):
-        badges.append(f'<span class="b off">-{int(item["discount"])}%</span>')
     if is_flight and item.get("route"):
         badges.append(f'<span class="b off">{esc(item["route"])}</span>')
 
@@ -596,7 +770,7 @@ def deal_card(item, lang, t, idx, is_flight=False):
 
     period = f'<span>{esc(item.get("period",""))}</span>' if item.get("period") else ""
     was = f'<span class="was">{esc(item["was"])}</span>' if item.get("was") else ""
-    save = f'<span class="save">-{int(item["discount"])}%</span>' if item.get("discount") else ""
+    save = f'<span class="save b disc">-{int(item["discount"])}%</span>' if item.get("discount") else ""
 
     codebox = ""
     if item.get("code"):
@@ -610,20 +784,24 @@ def deal_card(item, lang, t, idx, is_flight=False):
             codebox += f'<p class="codenote">{esc(item["code_note"])}</p>'
 
     hay = " ".join(str(item.get(k, "")) for k in ("title", "note", "period", "code", "price", "was", "route", "brand", "cat", "region")).lower()
+    disc_attr = int(item["discount"]) if item.get("discount") else -1
+    dl_attr = deadline_sort_key(item.get("deadline"))
+    ver_attr = verified_sort_key(item.get("verified"))
+    raw_cat = item.get("cat", "")
     card = (
         f'<article class="card" id="{esc(item["id"])}" data-idx="{idx}" data-region="{esc(item.get("region","global"))}" '
-        f'data-brand="{esc(item.get("brand","trip"))}" data-code="{1 if item.get("code") else 0}" '
+        f'data-brand="{esc(item.get("brand","trip"))}" data-cat="{esc(raw_cat)}" data-code="{1 if item.get("code") else 0}" '
         f'data-urgent="{1 if is_urgent(item) else 0}" data-new="{1 if is_new(item) else 0}" '
-        f'data-disc="{int(item.get("discount") or 0)}" data-hay="{esc(hay)}">'
+        f'data-disc="{disc_attr}" data-dl="{dl_attr}" data-verified="{ver_attr}" data-hay="{esc(hay)}">'
         '<div class="card-top">'
-        f'<span class="brand"><i class="dot"></i>{esc(brand)} · {esc(cat)}</span>'
+        f'<span class="brand"><i class="dot"></i><span class="brand-t">{esc(brand)} · {esc(cat_label)}</span></span>'
         f'<span class="badges">{"".join(badges)}</span>'
         '</div>'
         f'<h3>{esc(item["title"])}</h3>'
         f'<div class="price-row"><span class="price">{esc(item.get("price",""))}</span>{was}{save}</div>'
-        f'<p class="terms">{dl_html}{period}</p>'
         f'<p class="note">{esc(item.get("note",""))}</p>'
         f'{codebox}'
+        f'<p class="terms">{dl_html}{period}</p>'
         '<div class="foot">'
         f'<span class="verified">{esc(t["verified"])} {esc(item.get("verified",""))}</span>'
         f'<a class="go" href="{esc(item["url"])}" target="_blank" rel="noopener sponsored">{esc(t["go"])}</a>'
@@ -667,21 +845,6 @@ def build_page(group, lang, deals, flights):
             cur = ' aria-current="page"' if g2 == group else ""
             nav_links.append(f'<a href="{esc(rel_href(path, p2))}"{cur}>{esc(t["nav"][g2])}</a>')
 
-    # counts per locale (for the "by language" panel)
-    def loc_count(l2):
-        if is_flight:
-            return len([x for x in flights if x["lang"] == l2])
-        return len([x for x in deals if x["lang"] == l2])
-
-    lang_cards = []
-    for l2 in LOCALE_ORDER:
-        cur = ' aria-current="true"' if l2 == lang else ""
-        n = loc_count(l2)
-        lang_cards.append(
-            f'<a class="langcard" href="{esc(rel_href(path, HOME[l2]))}" hreflang="{L[l2]["hreflang"]}"{cur}>'
-            f'{esc(L[l2]["native"])}<span>{n}</span></a>'
-        )
-
     # regions present
     regions = []
     for it in items:
@@ -694,6 +857,31 @@ def build_page(group, lang, deals, flights):
         region_btns.append(
             f'<button type="button" class="chip" data-region-btn="{esc(rg)}" aria-pressed="false">{esc(t["region"].get(rg, rg))} {cnt}</button>'
         )
+    region_chips = (
+        '<div class="scrollwrap">'
+        f'<div class="chips" role="group" aria-label="{esc(t["tab_region"])}">{"".join(region_btns)}<span class="chip-spacer" aria-hidden="true"></span></div>'
+        '<span class="scrollfade" aria-hidden="true"></span>'
+        '</div>'
+    )
+
+    # categories present
+    cats = []
+    for it in items:
+        c = it.get("cat", "")
+        if c and c not in cats:
+            cats.append(c)
+    cat_btns = [f'<button type="button" class="chip" data-cat-btn="all" aria-pressed="true">{esc(t["chip_all"])}</button>']
+    for c in cats:
+        cnt = sum(1 for x in items if x.get("cat") == c)
+        cat_btns.append(
+            f'<button type="button" class="chip" data-cat-btn="{esc(c)}" aria-pressed="false">{esc(t["cat_label"].get(c, c))} {cnt}</button>'
+        )
+    cat_chips = (
+        '<div class="scrollwrap">'
+        f'<div class="chips" role="group" aria-label="{esc(t["tab_cat"])}">{"".join(cat_btns)}<span class="chip-spacer" aria-hidden="true"></span></div>'
+        '<span class="scrollfade" aria-hidden="true"></span>'
+        '</div>'
+    )
 
     # brand filter chips (only when the page mixes several brands)
     brands = []
@@ -707,10 +895,17 @@ def build_page(group, lang, deals, flights):
         for b in brands:
             cnt = sum(1 for x in items if x.get("brand") == b)
             bs.append(f'<button type="button" class="chip" data-brand-btn="{esc(b)}" aria-pressed="false">{esc(t["brand_label"].get(b, b))} {cnt}</button>')
-        brand_row = f'<div class="chips" role="group" aria-label="Brand filter">{"".join(bs)}</div>'
+        brand_row = (
+            '<div class="scrollwrap">'
+            f'<div class="chips" role="group" aria-label="Brand filter">{"".join(bs)}<span class="chip-spacer" aria-hidden="true"></span></div>'
+            '<span class="scrollfade" aria-hidden="true"></span>'
+            '</div>'
+        )
 
-    # best: top 3 by discount
+    # best: top 3 by discount (fallback: first 3 items)
     best = sorted([x for x in items if x.get("discount")], key=lambda x: (-int(x["discount"]), x["title"]))[:3]
+    top3 = best if best else items[:3]
+    top3_ids = set(str(x["id"]) for x in top3)
     best_html = ""
     if best:
         lis = []
@@ -731,23 +926,46 @@ def build_page(group, lang, deals, flights):
     else:
         best_html = f'<p class="hint">{esc(t["sec_best_note"])}</p>'
 
-    # quick chips
+    # quick filter chips (visible, horizontally scrollable)
     quick = [
         f'<button type="button" class="chip" data-quick="urgent" aria-pressed="false">{esc(t["chip_urgent"])}</button>',
         f'<button type="button" class="chip" data-quick="new" aria-pressed="false">{esc(t["chip_new"])}</button>',
         f'<button type="button" class="chip" data-quick="code" aria-pressed="false">{esc(t["chip_code"])}</button>',
-        f'<button type="button" class="chip" data-quick="discount" aria-pressed="false">{esc(t["chip_discount"])}</button>',
     ]
     if group != "flights":
         quick.append(f'<a class="chip link" href="{esc(rel_href(path, PAGES["flights"][lang]))}">{esc(t["chip_flights"])}</a>')
+    quick_row = (
+        '<div class="scrollwrap">'
+        f'<div class="chips" role="group" aria-label="Quick filters">{"".join(quick)}<span class="chip-spacer" aria-hidden="true"></span></div>'
+        '<span class="scrollfade" aria-hidden="true"></span>'
+        '</div>'
+    )
 
-    cards_html = "".join(deal_card(it, lang, t, i, is_flight) for i, it in enumerate(items))
+    # sort chips: visible on mobile (never a hidden dropdown), wraps onto 1-2 rows
+    sort_row = (
+        f'<div class="sortrow"><div class="sortchips" role="group" aria-label="{esc(t["sort_label"])}">'
+        f'<button type="button" class="sortchip" data-sort="deadline" aria-pressed="false">{esc(t["sort_deadline"])}</button>'
+        f'<button type="button" class="sortchip" data-sort="new" aria-pressed="false">{esc(t["sort_new"])}</button>'
+        f'<button type="button" class="sortchip" data-sort="discount" aria-pressed="false">{esc(t["sort_discount"])}</button>'
+        '</div></div>'
+    )
 
-    trio = (
-        '<section class="trio" aria-label="navigation panels">'
-        f'<div class="panel"><h2>{esc(t["sec_lang"])}</h2><p class="hint">{esc(t["sec_lang_note"])}</p><div class="langgrid">{"".join(lang_cards)}</div></div>'
-        f'<div class="panel"><h2>{esc(t["sec_region"])}</h2><p class="hint">{esc(t["sec_region_note"])}</p><div class="chips">{"".join(region_btns)}</div></div>'
-        f'<div class="panel"><h2>{esc(t["sec_best"])}</h2><p class="hint">{esc(t["sec_best_note"])}</p>{best_html}</div>'
+    cards_html = "".join(deal_card(it, lang, t, i, is_flight, str(it["id"]) in top3_ids) for i, it in enumerate(items))
+
+    # 3 compressed core view tabs: Best / Regions / Categories
+    viewtabs = (
+        f'<section class="viewtabs" aria-label="{esc(t["tab_best"])} / {esc(t["tab_region"])} / {esc(t["tab_cat"])}">'
+        '<div class="tabbar" role="tablist" aria-label="View">'
+        f'<button type="button" class="tab" role="tab" id="tab-best" aria-selected="true" aria-controls="panel-best" data-tab="best">{esc(t["tab_best"])}</button>'
+        f'<button type="button" class="tab" role="tab" id="tab-region" aria-selected="false" aria-controls="panel-region" data-tab="region" tabindex="-1">{esc(t["tab_region"])}</button>'
+        f'<button type="button" class="tab" role="tab" id="tab-cat" aria-selected="false" aria-controls="panel-cat" data-tab="cat" tabindex="-1">{esc(t["tab_cat"])}</button>'
+        '</div>'
+        '<div class="tabpanel" id="panel-best" role="tabpanel" aria-labelledby="tab-best">'
+        f'<p class="hint">{esc(t["sec_best_note"])}</p>{best_html}</div>'
+        '<div class="tabpanel is-hidden" id="panel-region" role="tabpanel" aria-labelledby="tab-region" hidden>'
+        f'<p class="hint">{esc(t["sec_region_note"])}</p>{region_chips}</div>'
+        '<div class="tabpanel is-hidden" id="panel-cat" role="tabpanel" aria-labelledby="tab-cat" hidden>'
+        f'<p class="hint">{esc(t["sec_cat_note"])}</p>{cat_chips}</div>'
         '</section>'
     )
 
@@ -796,14 +1014,20 @@ def build_page(group, lang, deals, flights):
 <style>{CSS}</style>
 </head>
 <body>
-<div class="wrap">
-  <header class="head">
-    <div class="head-top">
-      <a class="mark" href="{esc(rel_href(path, HOME[lang]))}">{esc(t["site"])}</a>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="mark" href="{esc(rel_href(path, HOME[lang]))}">{esc(t["site"])}</a>
+    <div class="langwrap">
       <nav class="langs" aria-label="Language">{''.join(lang_links)}</nav>
+      <span class="langfade" aria-hidden="true"></span>
     </div>
-    <nav class="mainnav" aria-label="Menu">{''.join(nav_links)}</nav>
-  </header>
+  </div>
+</header>
+<div class="wrap">
+  <div class="scrollwrap">
+    <nav class="mainnav" aria-label="Menu">{''.join(nav_links)}<span class="chip-spacer" aria-hidden="true"></span></nav>
+    <span class="scrollfade" aria-hidden="true"></span>
+  </div>
 
   <section class="hero">
     <p class="kicker">{esc(t["updated"])} {UPDATED}</p>
@@ -813,7 +1037,7 @@ def build_page(group, lang, deals, flights):
     <p class="disc">{esc(t["disclosure"])}</p>
   </section>
 
-  {trio}
+  {viewtabs}
 
   <section class="controls" aria-label="Search and filters">
     <label class="search">
@@ -821,9 +1045,11 @@ def build_page(group, lang, deals, flights):
       <input id="q" type="search" inputmode="search" autocomplete="off" placeholder="{esc(t["search_ph"])}" aria-label="{esc(t["search_ph"])}">
     </label>
     {brand_row}
-    <div class="chips" role="group" aria-label="Quick filters">{''.join(quick)}</div>
+    {quick_row}
+    {sort_row}
     <p class="meta" id="count">{esc(t["count_pre"])}{len(items)}{esc(t["count_post"])}</p>
   </section>
+  <p class="best-caption">{esc(t["best_caption"])}</p>
 
   <main class="grid" id="cards">
 {cards_html}
@@ -833,7 +1059,10 @@ def build_page(group, lang, deals, flights):
   <p class="footnote">{esc(t["footer_note"])}</p>
   <p class="disclosure">{esc(t["disclosure"])}</p>
 </div>
-<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="toast" id="toast">
+  <span class="toast-msg" id="toast-msg" role="status" aria-live="polite"></span>
+  <button type="button" class="toast-close" id="toast-close" aria-label="{esc(t["close"])}">✕</button>
+</div>
 <script>{JS}</script>
 </body>
 </html>

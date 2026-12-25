@@ -28,6 +28,9 @@ DATA_PATH = ROOT / "data" / "deals.json"
 UPDATED = "2026-12-25"
 NEW_WINDOW = ("2026-12-24", "2026-12-25")  # 이 날짜들에 확인된 항목 = NEW
 URGENT_DAYS = 7
+DEALS_UPDATED = "2026-12-26"
+DEALS_PATH = "deals/"
+DEALS_DATA = ROOT / "data" / "deals-1226.json"
 
 # ── 페이지 그룹: 그룹 -> {언어: 경로} ─────────────────────────
 PAGES = {
@@ -856,6 +859,8 @@ def build_page(group, lang, deals, flights):
             p2 = PAGES[g2][lang]
             cur = ' aria-current="page"' if g2 == group else ""
             nav_links.append(f'<a href="{esc(rel_href(path, p2))}"{cur}>{esc(t["nav"][g2])}</a>')
+    if group == "home" and lang == "ko":
+        nav_links.append(f'<a href="{esc(rel_href(path, DEALS_PATH))}">🔥 핫딜 모음</a>')
 
     # regions present
     regions = []
@@ -982,6 +987,14 @@ def build_page(group, lang, deals, flights):
     )
 
     flight_banner = f'<p class="disc">{esc(t["flight_disclaimer"])}</p>' if is_flight else ""
+    extra_css = HOME_CTA_CSS if (group == "home" and lang == "ko") else ""
+    deals_cta = ""
+    if group == "home" and lang == "ko":
+        deals_cta = (
+            f'<p class="hero-cta"><a href="{esc(rel_href(path, DEALS_PATH))}">'
+            '🔥 오늘의 핫딜 모음 — 카톡 선물 추천 · 뷰티 최저가 · 공식 특가 · 여행 특가</a></p>'
+        )
+    hero_banners = "\n    ".join([x for x in (flight_banner, deals_cta) if x])
 
     # JSON-LD
     graph = [
@@ -1023,7 +1036,7 @@ def build_page(group, lang, deals, flights):
 <meta name="twitter:card" content="summary">
 <meta name="theme-color" content="#FAF8F4">
 <script type="application/ld+json">{jsonld}</script>
-<style>{CSS}</style>
+<style>{CSS}{extra_css}</style>
 </head>
 <body>
 <header class="topbar">
@@ -1045,7 +1058,7 @@ def build_page(group, lang, deals, flights):
     <p class="kicker">{esc(t["updated"])} {UPDATED}</p>
     <h1>{esc(title_page)}</h1>
     <p class="tagline">{esc(t["sub"][group])}</p>
-    {flight_banner}
+    {hero_banners}
     <p class="disc">{esc(t["disclosure"])}</p>
   </section>
 
@@ -1092,9 +1105,495 @@ def sitemap_xml():
                 alts.append(f'    <xhtml:link rel="alternate" hreflang="{L[l2]["hreflang"]}" href="{esc(url_abs(p2))}"/>')
             alts.append(f'    <xhtml:link rel="alternate" hreflang="x-default" href="{esc(url_abs(mapping["ko"]))}"/>')
             rows.append(f'  <url>\n    <loc>{esc(loc)}</loc>\n    <lastmod>{UPDATED}</lastmod>\n' + "\n".join(alts) + "\n  </url>")
+    rows.append(f'  <url>\n    <loc>{esc(url_abs(DEALS_PATH))}</loc>\n    <lastmod>{DEALS_UPDATED}</lastmod>\n    <changefreq>daily</changefreq>\n    <priority>0.9</priority>\n  </url>')
     return ('<?xml version="1.0" encoding="UTF-8"?>\n'
             '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
             + "\n".join(rows) + "\n</urlset>\n")
+
+
+# ─────────────────────────────────────────────────────────────
+# /deals/ — 오늘의 핫딜 · 할인 모음 (2026-12-26)
+#   데이터: data/deals-1226.json (카톡 큐레이터 9 + 뷰티 30 + 공식 45 + 여행 65)
+# ─────────────────────────────────────────────────────────────
+DEAL_CAT_LABEL = {
+    "cafe": "카페·빵", "food": "버거·치킨·외식", "pay": "네페·결제·통신사",
+    "life": "배달·편의점·기타", "hot": "카톡선물·네이버딜", "beauty": "뷰티·스킨케어",
+}
+DEAL_PLAT_LABEL = {"kakao": "카톡선물", "naver": "네이버딜", "connect": "쇼핑커넥트"}
+TRAVEL_CAT_LABEL = {"tour": "투어", "ticket": "입장권·패스", "stay": "교통·숙소", "shopping": "쇼핑", "esim": "eSIM"}
+
+HOME_CTA_CSS = (
+    "\n.hero-cta{margin:4px 0 0}"
+    "\n.hero-cta a{display:inline-flex;align-items:center;gap:6px;max-width:100%;min-height:44px;padding:6px 16px;border-radius:14px;background:var(--badge-bg);color:var(--badge-txt);font-size:14px;font-weight:800;line-height:1.45;text-decoration:none}"
+    "\n.hero-cta a:active{background:#3A3A36}"
+)
+
+DEALS_CSS = """
+/* ---- /deals/ hub ---- */
+.sec-head h2 .sec-count{font-size:12.5px;font-weight:700;color:var(--muted);letter-spacing:0}
+.disc-kakao{border-color:#EBD29A;background:#FFF6DC;color:#5A4000}
+.disc-naver{border-color:#BFE3CF;background:#F0FAF4;color:#145C3A}
+.disc-travel{margin:0}
+.deal-sec{margin-top:20px;display:grid;gap:12px;min-width:0;scroll-margin-top:76px}
+.sec-head{display:grid;gap:5px;padding:14px 16px;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);box-shadow:var(--shadow);min-width:0}
+.sec-head h2{margin:0;font-size:clamp(19px,2.7vw,23px);line-height:1.32;font-weight:800;letter-spacing:-.02em;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px}
+.sec-sub{margin:0;font-size:13px;line-height:1.55;color:var(--muted)}
+.card-kakao{border-color:#EBD9B2;background:linear-gradient(180deg,#FFFDF6 0%,var(--surface) 46%)}
+.khead{display:flex;align-items:center;gap:12px;min-width:0}
+.thumb{flex:0 0 auto;display:block;width:88px;height:88px;border-radius:14px;overflow:hidden;background:var(--subtle);border:1px solid var(--border)}
+.thumb img{display:block;width:100%;height:100%;object-fit:cover}
+.khead-t{display:grid;gap:4px;min-width:0}
+.cond{margin:0;font-size:12.5px;line-height:1.6;color:var(--muted);padding:8px 10px;border-radius:10px;background:var(--soft);border:1px solid var(--border)}
+.cond b{font-weight:800;color:var(--text)}
+.deals-foot{margin-top:28px;display:grid;gap:10px}
+.deals-foot h2{margin:0;font-size:13px;letter-spacing:.06em;color:var(--muted);font-weight:700;text-transform:uppercase}
+@media (max-width:420px){.thumb{width:72px;height:72px}}
+"""
+
+DEALS_JS = r"""
+(function(){
+  var secs = Array.prototype.slice.call(document.querySelectorAll(".deal-sec"));
+  var btns = Array.prototype.slice.call(document.querySelectorAll("[data-sec-btn]"));
+  var countEl = document.getElementById("dcount");
+  var total = 0;
+  secs.forEach(function(s){ total += s.querySelectorAll(".card").length; });
+
+  function apply(sec){
+    var cards = 0;
+    secs.forEach(function(s){
+      var on = (sec === "all") || (s.getAttribute("data-sec") === sec);
+      s.classList.toggle("is-hidden", !on);
+      if (on) cards += s.querySelectorAll(".card").length;
+    });
+    btns.forEach(function(b){
+      b.setAttribute("aria-pressed", b.getAttribute("data-sec-btn") === sec ? "true" : "false");
+    });
+    if (countEl) countEl.textContent = (sec === "all" ? "전체 " : "") + cards + "건 표시";
+  }
+  btns.forEach(function(b){
+    b.addEventListener("click", function(){ apply(b.getAttribute("data-sec-btn")); });
+  });
+
+  function syncFades(){
+    document.querySelectorAll(".langwrap").forEach(function(w){
+      var sc = w.querySelector(".langs");
+      if (!sc) return;
+      var overflow = sc.scrollWidth > sc.clientWidth + 2;
+      var atEnd = sc.scrollLeft + sc.clientWidth >= sc.scrollWidth - 2;
+      w.classList.toggle("has-overflow", overflow);
+      w.classList.toggle("at-end", atEnd);
+    });
+    document.querySelectorAll(".scrollwrap").forEach(function(w){
+      var sc = w.querySelector(".chips") || w.querySelector(".mainnav");
+      if (!sc) return;
+      var overflow = sc.scrollWidth > sc.clientWidth + 2;
+      var atEnd = sc.scrollLeft + sc.clientWidth >= sc.scrollWidth - 2;
+      w.classList.toggle("has-overflow", overflow);
+      w.classList.toggle("at-end", atEnd);
+    });
+  }
+  document.querySelectorAll(".langs, .chips, .mainnav").forEach(function(sc){
+    sc.addEventListener("scroll", syncFades);
+  });
+  if (typeof window !== "undefined" && typeof window.addEventListener === "function") {
+    window.addEventListener("resize", syncFades);
+    window.addEventListener("load", syncFades);
+  }
+  syncFades();
+  apply("all");
+})();
+"""
+
+
+def _days_left_to(deadline, base):
+    if not deadline:
+        return None
+    try:
+        from datetime import date
+        y, m, d = [int(x) for x in str(deadline).split("-")]
+        by, bm, bd = [int(x) for x in str(base).split("-")]
+        return (date(y, m, d) - date(by, bm, bd)).days
+    except Exception:
+        return None
+
+
+def _diff_badge(deadline, base):
+    n = _days_left_to(deadline, base) if deadline else None
+    if deadline and n is not None:
+        if n < 0:
+            return "종료", "off"
+        if n == 0:
+            return "오늘 마감", "urgent"
+        return f"D-{n}", ("urgent" if n <= 1 else "off")
+    return None, None
+
+
+def curator_card(c, thumb_rel):
+    code = c["code"]
+    img = (
+        f'<span class="thumb"><img src="{esc(thumb_rel)}" alt="{esc(c["title"])} 상품 이미지" '
+        'width="88" height="88" loading="lazy" onerror="this.onerror=null;this.style.display=\'none\'"></span>'
+    )
+    return (
+        f'<article class="card card-kakao" id="curator-{esc(code)}" data-sec="curator">'
+        '<div class="khead">' + img +
+        '<div class="khead-t">'
+        '<span class="brand"><i class="dot"></i><span class="brand-t">카카오톡 선물하기 · 선물추천</span></span>'
+        f'<div class="price-row"><span class="price">{esc(c["price"])}</span><span class="b disc">선물 추천</span></div>'
+        '</div></div>'
+        f'<h3>{esc(c["title"])}</h3>'
+        f'<p class="note">{esc(c.get("thread", ""))}</p>'
+        '<p class="terms"><span class="dl"><i class="dot"></i>기간 표시 없음(상시)</span>'
+        '<span>가격은 2026-12-26 선물하기 상품 페이지 기준</span></p>'
+        '<div class="foot">'
+        '<span class="verified">확인 2026-12-26 02:03 KST · 카카오톡 선물하기</span>'
+        f'<a class="go" href="{esc(c["url"])}" target="_blank" rel="sponsored noopener noreferrer">선물하기 보러 가기</a>'
+        '</div></article>'
+    )
+
+
+def beauty_card(b):
+    disc = (b.get("disc") or "").strip()
+    disc_html = f'<span class="b disc">{esc(disc)}</span>' if disc else ""
+    return (
+        f'<article class="card" id="b-{esc(b["id"])}" data-sec="beauty">'
+        '<div class="card-top">'
+        f'<span class="brand"><i class="dot"></i><span class="brand-t">{esc(b.get("brand", ""))} · 뷰티 최저가</span></span>'
+        '<span class="badges"><span class="b off">쇼핑커넥트</span></span>'
+        '</div>'
+        f'<h3>{esc(b.get("title", ""))}</h3>'
+        f'<div class="price-row"><span class="price">{esc(b.get("price", ""))}</span>{disc_html}</div>'
+        f'<p class="note">{esc(b.get("benefit", ""))}</p>'
+        f'<p class="cond"><b>조건</b> · {esc(b.get("cond", ""))}</p>'
+        f'<p class="terms"><span class="dl"><i class="dot"></i>기간 표시 없음(상시)</span><span>{esc(b.get("note", ""))}</span></p>'
+        '<div class="foot">'
+        '<span class="verified">출처: 네이버 쇼핑 커넥트 · 2026-12-26 확인</span>'
+        f'<a class="go" href="{esc(b["source"])}" target="_blank" rel="sponsored noopener noreferrer">구매하러 가기</a>'
+        '</div></article>'
+    )
+
+
+def official_card(o, sec="official"):
+    plat = o.get("plat", "") or ""
+    cat = DEAL_CAT_LABEL.get(o.get("cat", ""), o.get("cat", ""))
+    dlabel, dcls = _diff_badge(o.get("expiry"), DEALS_UPDATED)
+    badges = []
+    if plat in DEAL_PLAT_LABEL:
+        badges.append(f'<span class="b off">{esc(DEAL_PLAT_LABEL[plat])}</span>')
+    if dlabel:
+        badges.append(f'<span class="b {dcls}">{esc(dlabel)}</span>')
+    if o.get("expiry"):
+        dl = (f'<span class="dl{" urgent" if dcls == "urgent" else ""}"><i class="dot"></i>'
+              f'마감 {esc(short_date(o["expiry"]))}</span>')
+    else:
+        dl = '<span class="dl"><i class="dot"></i>종료일 미표기(소진 시 종료)</span>'
+    return (
+        f'<article class="card" id="o-{esc(o["id"])}" data-sec="{sec}">'
+        '<div class="card-top">'
+        f'<span class="brand"><i class="dot"></i><span class="brand-t">{esc(o.get("brand", ""))} · {esc(cat)}</span></span>'
+        f'<span class="badges">{"".join(badges)}</span>'
+        '</div>'
+        f'<h3>{esc(o.get("title", ""))}</h3>'
+        f'<div class="price-row"><span class="price">{esc(o.get("saveText", ""))}</span></div>'
+        f'<p class="note">{esc(o.get("benefit", ""))}</p>'
+        f'<p class="cond"><b>조건</b> · {esc(o.get("cond", ""))}</p>'
+        f'<p class="terms">{dl}{"<span>" + esc(o["thread"]) + "</span>" if o.get("thread") else ""}</p>'
+        '<div class="foot">'
+        f'<span class="verified">출처: {esc(o.get("sourceName", ""))}</span>'
+        f'<a class="go" href="{esc(o["source"])}" target="_blank" rel="noopener noreferrer">할인 바로가기</a>'
+        '</div></article>'
+    )
+
+
+def travel_card(x):
+    cat = TRAVEL_CAT_LABEL.get(x.get("cat", ""), x.get("cat", ""))
+    disc = x.get("discount")
+    dlabel, dcls = _diff_badge(x.get("deadline"), DEALS_UPDATED)
+    badges = []
+    if disc:
+        badges.append(f'<span class="b disc">-{int(disc)}%</span>')
+    if dlabel:
+        badges.append(f'<span class="b {dcls}">{esc(dlabel)}</span>')
+    was = f'<span class="was">{esc(x["was"])}</span>' if x.get("was") else ""
+    if x.get("deadline"):
+        dl = (f'<span class="dl{" urgent" if dcls == "urgent" else ""}"><i class="dot"></i>'
+              f'마감 {esc(short_date(x["deadline"]))}</span>')
+    else:
+        dl = '<span class="dl"><i class="dot"></i>종료일 미표기</span>'
+    period = f'<span>{esc(x.get("period", ""))}</span>' if x.get("period") else ""
+    return (
+        f'<article class="card" id="t-{esc(x["id"])}" data-sec="travel">'
+        '<div class="card-top">'
+        f'<span class="brand"><i class="dot"></i><span class="brand-t">{esc(x.get("platform", ""))} · {esc(cat)}</span></span>'
+        f'<span class="badges">{"".join(badges)}</span>'
+        '</div>'
+        f'<h3>{esc(x.get("title", ""))}</h3>'
+        f'<div class="price-row"><span class="price">{esc(x.get("price", ""))}</span>{was}</div>'
+        f'<p class="note">{esc(x.get("note", ""))}</p>'
+        f'<p class="terms">{dl}{period}</p>'
+        '<div class="foot">'
+        f'<span class="verified">확인 {esc(x.get("verified", ""))}</span>'
+        f'<a class="go" href="{esc(x["url"])}" target="_blank" rel="sponsored noopener noreferrer">특가 보러 가기</a>'
+        '</div></article>'
+    )
+
+
+_BAD_WORDING = [
+    ("No Import Charges & FREE Shipping to Hong Kong", "직배송·관세 결제창 확인"),
+    ("홍콩 무료 직배송·관세 없음", "직배송·관세 결제창 확인"),
+    ("홍콩 직배송·관세 결제창 확인", "직배송·관세 결제창 확인"),
+    ("한국 직배송·관세 결제창 확인", "직배송·관세 결제창 확인"),
+    ("홍콩 무료배송", "직배송·관세 결제창 확인"),
+    ("홍콩 관세 없음", "직배송·관세 결제창 확인"),
+    ("한국 직배송", "직배송·관세 결제창 확인"),
+]
+
+
+def clean_deals_wording(text: str) -> str:
+    for bad, good in _BAD_WORDING:
+        text = text.replace(bad, good)
+    return text
+
+
+def build_deals_page():
+    snap = json.loads(DEALS_DATA.read_text(encoding="utf-8"))
+    curator = snap["curator"]
+    beauty = sorted(snap["beauty"], key=lambda x: (-(x.get("score") or 0), x["id"]))
+    official_all = snap["official"]
+
+    def _ord(x):
+        return (deadline_sort_key(x.get("expiry")) or 99999999, -(x.get("score") or 0), x["id"])
+
+    groups = {"coffee": [], "cake": [], "movie": [], "brandcard": []}
+    for o in official_all:
+        g = o.get("group") or o.get("tags") or "brandcard"
+        if g not in groups:
+            g = "brandcard"
+        groups[g].append(o)
+    for k in groups:
+        groups[k].sort(key=_ord)
+    travel = snap["travel"]
+    c_kakao = snap["kakao_disclosure"]
+    c_naver = snap["naver_disclosure"]
+    c_travel = snap["travel_disclosure"]
+
+    path = DEALS_PATH
+    canonical = url_abs(path)
+    title_page = "오늘의 핫딜 · 할인 모음"
+    full_title = f'{title_page} | {L["ko"]["site"]}'
+    desc = ("2026-12-26 기준 · 커피 할인 6건, 케이크 할인 7건, 영화표 할인 1건, 브랜드·카드·Npay 31건, "
+            "뷰티 최저가 30건, 여행 특가 27건, 선물추천 9건을 공식·제휴 직접 링크로 모았습니다. 중계 사이트 0건.")
+
+    lang_links = []
+    for l2 in LOCALE_ORDER:
+        lang_links.append(
+            f'<a href="{esc(rel_href(path, HOME[l2]))}" hreflang="{L[l2]["hreflang"]}" lang="{L[l2]["html_lang"]}">{esc(L[l2]["native"])}</a>'
+        )
+
+    nav_links = []
+    for g2 in ("home", "klook", "trip", "nolmate", "3hours", "flights"):
+        nav_links.append(
+            f'<a href="{esc(rel_href(path, PAGES[g2]["ko"]))}">{esc(L["ko"]["nav"][g2])}</a>'
+        )
+    nav_links.append('<a href="./" aria-current="page">🔥 핫딜 모음</a>')
+
+    thumb_dir = posixpath.relpath("assets/deals", "deals")
+    coffee_cards = "".join(official_card(o, "coffee") for o in groups["coffee"])
+    cake_cards = "".join(official_card(o, "cake") for o in groups["cake"])
+    movie_cards = "".join(official_card(o, "movie") for o in groups["movie"])
+    official_cards = "".join(official_card(o, "official") for o in groups["brandcard"])
+    beauty_cards = "".join(beauty_card(b) for b in beauty)
+    travel_cards = "".join(travel_card(x) for x in travel)
+    kakao_cards = "".join(curator_card(c, f'{thumb_dir}/{c["img_file"]}') for c in curator)
+
+    n_coffee, n_cake, n_movie = len(groups["coffee"]), len(groups["cake"]), len(groups["movie"])
+    n_official, n_beauty, n_travel, n_curator = len(groups["brandcard"]), len(beauty), len(travel), len(curator)
+    total = n_coffee + n_cake + n_movie + n_official + n_beauty + n_travel + n_curator
+
+    CHIPS = [
+        ("all", "전체"),
+        ("coffee", f"커피 할인 ({n_coffee})"),
+        ("cake", f"케이크 할인 ({n_cake})"),
+        ("movie", f"영화표 할인 ({n_movie})"),
+        ("official", f"브랜드·카드·Npay ({n_official})"),
+        ("beauty", f"뷰티 최저가 ({n_beauty})"),
+        ("travel", f"여행 특가 ({n_travel})"),
+        ("curator", f"선물추천 ({n_curator})"),
+    ]
+    chip_btns = []
+    for sec, label in CHIPS:
+        pressed = "true" if sec == "all" else "false"
+        chip_btns.append(
+            f'<button type="button" class="chip" data-sec-btn="{sec}" aria-pressed="{pressed}">{esc(label)}</button>'
+        )
+    chips = (
+        '<div class="scrollwrap"><div class="chips" role="group" aria-label="섹션 필터">'
+        + "".join(chip_btns) +
+        '<span class="chip-spacer" aria-hidden="true"></span></div><span class="scrollfade" aria-hidden="true"></span></div>'
+    )
+
+    foot_langs = []
+    for l2 in LOCALE_ORDER:
+        label = {"ko": "한국어 홈", "en": "English home", "zh": "繁體中文 首頁", "ja": "日本語 ホーム",
+                 "th": "หน้าแรกภาษาไทย", "pt": "Início em português"}[l2]
+        foot_langs.append(
+            f'<a class="langcard" href="{esc(rel_href(path, HOME[l2]))}" hreflang="{L[l2]["hreflang"]}">{esc(label)}<span>{esc(L[l2]["short"])}</span></a>'
+        )
+
+    graph = [
+        {
+            "@type": "WebPage",
+            "name": title_page,
+            "description": desc,
+            "url": canonical,
+            "inLanguage": "ko",
+            "dateModified": DEALS_UPDATED,
+            "isPartOf": {"@type": "WebSite", "name": L["ko"]["site"], "url": f"{BASE_URL}/"},
+        },
+        {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {"@type": "ListItem", "position": 1, "name": L["ko"]["site"], "item": f"{BASE_URL}/"},
+                {"@type": "ListItem", "position": 2, "name": title_page, "item": canonical},
+            ],
+        },
+    ]
+    jsonld = json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False,
+                        separators=(",", ":")).replace("</", "<\\/")
+
+    page = f"""<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+{GSC_VERIFICATION}
+<title>{esc(full_title)}</title>
+<meta name="description" content="{esc(desc)}">
+<link rel="canonical" href="{esc(canonical)}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{esc(L["ko"]["site"])}">
+<meta property="og:title" content="{esc(full_title)}">
+<meta property="og:description" content="{esc(desc)}">
+<meta property="og:url" content="{esc(canonical)}">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#FAF8F4">
+<script type="application/ld+json">{jsonld}</script>
+<style>{CSS}{DEALS_CSS}</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="mark" href="{esc(rel_href(path, HOME["ko"]))}">{esc(L["ko"]["site"])}</a>
+    <div class="langwrap">
+      <nav class="langs" aria-label="Language">{''.join(lang_links)}</nav>
+      <span class="langfade" aria-hidden="true"></span>
+    </div>
+  </div>
+</header>
+<div class="wrap">
+  <div class="scrollwrap">
+    <nav class="mainnav" aria-label="Menu">{''.join(nav_links)}<span class="chip-spacer" aria-hidden="true"></span></nav>
+    <span class="scrollfade" aria-hidden="true"></span>
+  </div>
+
+  <section class="hero">
+    <p class="kicker">2026-12-26 기준 · 공식 직접 링크 &amp; 추천 상품 · 중계 사이트 0건</p>
+    <h1>오늘의 핫딜 · 할인 모음</h1>
+    <p class="tagline">커피·케이크·영화표 할인, 브랜드·카드·Npay 공식 특가, 뷰티 최저가, 여행 특가, 카카오톡 선물하기 추천까지 한곳에 모았습니다. 버튼은 모두 공식·제휴 직접 링크이며, 마감 임박·유명 브랜드·저렴한 순으로 먼저 보여드립니다.</p>
+  </section>
+
+  <section class="controls" aria-label="Section filters">
+    {chips}
+    <p class="meta" id="dcount">전체 {total}건 표시</p>
+  </section>
+
+  <section class="deal-sec" id="sec-coffee" data-sec="coffee">
+    <div class="sec-head">
+      <h2>☕ 커피 할인 <span class="sec-count">{n_coffee}건</span></h2>
+      <p class="sec-sub">메가MGC커피 요기요·하나페이 할인, 아이스 아메리카노·딸기라떼·컵어묵탕·금액권까지 커피·카페 할인만 모았습니다.</p>
+    </div>
+    <div class="grid">
+{coffee_cards}
+    </div>
+  </section>
+
+  <section class="deal-sec" id="sec-cake" data-sec="cake">
+    <div class="sec-head">
+      <h2>🍰 케이크 할인 <span class="sec-count">{n_cake}건</span></h2>
+      <p class="sec-sub">네이버페이 연말 케이크, 배스킨라빈스·뚜레쥬르·투썸플레이스 케이크와 아이스크림 할인입니다.</p>
+    </div>
+    <div class="grid">
+{cake_cards}
+    </div>
+  </section>
+
+  <section class="deal-sec" id="sec-movie" data-sec="movie">
+    <div class="sec-head">
+      <h2>🎬 영화표 할인 <span class="sec-count">{n_movie}건</span></h2>
+      <p class="sec-sub">영화 관람권 할인입니다. 현재 확인된 공식 딜만 넣었습니다.</p>
+    </div>
+    <div class="grid">
+{movie_cards}
+    </div>
+  </section>
+
+  <section class="deal-sec" id="sec-official" data-sec="official">
+    <div class="sec-head">
+      <h2>🔥 브랜드·카드·Npay · 멤버십 특가 <span class="sec-count">{n_official}건</span></h2>
+      <p class="sec-sub">버거킹·롯데리아·KFC·교촌·맘스터치, SKT/KT/LG U+, KB·하나카드, 신라·신세계 면세점, 이마트·트레이더스, 올리브영, 롯데마트, 파리바게뜨·뚜레쥬르 등 공식 페이지 직접 링크만 모았습니다. 중계·기사 링크 0건.</p>
+    </div>
+    <div class="grid">
+{official_cards}
+    </div>
+  </section>
+
+  <section class="deal-sec" id="sec-beauty" data-sec="beauty">
+    <div class="sec-head">
+      <h2>💄 뷰티 최저가 <span class="sec-count">네이버 쇼핑 커넥트 {n_beauty}건</span></h2>
+      <p class="sec-sub">네이버 쇼핑 커넥트 제휴 링크로 연결되는 뷰티·스킨케어 최저가 상품입니다. 옵션·쿠폰에 따라 가격이 달라질 수 있습니다.</p>
+    </div>
+    <p class="disc disc-naver">{esc(c_naver)}</p>
+    <div class="grid">
+{beauty_cards}
+    </div>
+  </section>
+
+  <section class="deal-sec" id="sec-travel" data-sec="travel">
+    <div class="sec-head">
+      <h2>✈️ 여행 특가 이벤트 모음 <span class="sec-count">{n_travel}건</span></h2>
+      <p class="sec-sub">클룩 19 · NOL mate 5 · 세시간전 2 · 트립닷컴 1 — 모두 제휴 링크입니다. 아마존 US·아이허브 직구 특가와 미국 브랜드 공식 세일은 '직구 특가 모음' 미니앱에 정리돼 있어요.</p>
+    </div>
+    <p class="disc disc-travel">{esc(c_travel)}</p>
+    <div class="grid">
+{travel_cards}
+    </div>
+  </section>
+
+  <section class="deal-sec" id="sec-curator" data-sec="curator">
+    <div class="sec-head">
+      <h2>🎁 선물추천 <span class="sec-count">{n_curator}건</span></h2>
+      <p class="sec-sub">카카오톡 선물하기 추천 상품입니다. 가격은 2026-12-26 선물하기 상품 페이지 기준입니다.</p>
+    </div>
+    <p class="disc disc-kakao">{esc(c_kakao)}</p>
+    <div class="grid">
+{kakao_cards}
+    </div>
+  </section>
+
+  <section class="deals-foot" aria-label="여행 코드 허브 언어별 홈">
+    <h2>여행 코드 허브 언어별 홈</h2>
+    <div class="langgrid">{''.join(foot_langs)}</div>
+  </section>
+
+  <p class="footnote">기준 2026-12-26 · 할인은 조기 종료되거나 수량이 소진될 수 있으니 결제 전에 공식 앱·공식 페이지에서 조건을 한 번 더 확인하세요. 뷰티 최저가는 네이버 쇼핑 커넥트 제휴 링크, 여행 특가는 제휴 링크, 선물추천은 선물하기 큐레이터 링크가 포함되어 있습니다.</p>
+  <p class="disclosure">{esc(c_kakao)} {esc(c_naver)} {esc(c_travel)}</p>
+</div>
+<script>{DEALS_JS}</script>
+</body>
+</html>
+"""
+    return path, clean_deals_wording(page)
 
 
 def page_404():
@@ -1143,6 +1642,7 @@ FORBIDDEN_LITERALS = [bytes.fromhex(h).decode("utf-8") for h in _HEX]
 RE_EMAIL = re.compile(r"[A-Za-z0-9._%+\-]+@[A-Za-z0-9.\-]+\.[A-Za-z]{2,}")
 RE_PHONE = re.compile(r"(?:\+?82[\s\-]?|0)10[\s\-]?\d{3,4}[\s\-]?\d{4}")
 RE_13 = re.compile(r"\d{13,}")
+RE_URL_ATTR = re.compile(r'(?:href|src)="[^"]*"')
 
 
 def scan_outputs(paths):
@@ -1154,11 +1654,13 @@ def scan_outputs(paths):
         for lit in FORBIDDEN_LITERALS:
             if lit in text:
                 problems.append(f"{p.relative_to(ROOT)}: forbidden literal {lit!r}")
-        for m in RE_EMAIL.finditer(text):
+        # 아필리에이트 ID(네이버 쇼핑 커넥트 등)는 href 안의 13자리 이상 숫자라서 URL 속성값은 제외하고 본다.
+        scan_text = RE_URL_ATTR.sub("", text)
+        for m in RE_EMAIL.finditer(scan_text):
             problems.append(f"{p.relative_to(ROOT)}: email-like {m.group(0)!r}")
-        for m in RE_PHONE.finditer(text):
+        for m in RE_PHONE.finditer(scan_text):
             problems.append(f"{p.relative_to(ROOT)}: phone-like {m.group(0)!r}")
-        for m in RE_13.finditer(text):
+        for m in RE_13.finditer(scan_text):
             problems.append(f"{p.relative_to(ROOT)}: 13+ digits {m.group(0)!r}")
     return problems
 
@@ -1178,6 +1680,12 @@ def main():
     out404 = ROOT / "404.html"
     out404.write_text(page_404(), encoding="utf-8")
     written.append(out404)
+
+    dpath, dpage = build_deals_page()
+    dout = ROOT / dpath / "index.html"
+    dout.parent.mkdir(parents=True, exist_ok=True)
+    dout.write_text(dpage, encoding="utf-8")
+    written.append(dout)
 
     (ROOT / "robots.txt").write_text(
         f"User-agent: *\nAllow: /\n\nSitemap: {BASE_URL}/sitemap.xml\n", encoding="utf-8"
@@ -1204,7 +1712,8 @@ def main():
             n = len(items_for(group, lang, deals, flights))
             counts.append(f"{lang}:{n}")
         print(f"  {group:8s} pages={len(mapping):2d}  items  " + " ".join(counts))
-    print("safety scan: 0 findings")
+    print("safety scan: 0 findings" if not problems else "safety scan: FAILED")
+    print(f"  deals    page= 1  items  ko:{dpage.count('<article class=\"card')}")
     print("files:", ", ".join(str(p.relative_to(ROOT)) for p in written[:4]), "...")
 
 

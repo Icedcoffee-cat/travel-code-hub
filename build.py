@@ -26,8 +26,8 @@ NAVER_VERIFICATION = '<meta name="naver-site-verification" content="997ca0a24d06
 
 ROOT = Path(__file__).resolve().parent
 DATA_PATH = ROOT / "data" / "deals.json"
-UPDATED = "2026-12-25"
-NEW_WINDOW = ("2026-12-24", "2026-12-25")  # 이 날짜들에 확인된 항목 = NEW
+UPDATED = "2026-12-26"
+NEW_WINDOW = ("2026-12-25", "2026-12-26")  # 이 날짜들에 확인된 항목 = NEW
 URGENT_DAYS = 7
 
 # ── 페이지 그룹: 그룹 -> {언어: 경로} ─────────────────────────
@@ -80,8 +80,8 @@ L = {
         "faq": [
             ["이 사이트의 할인 코드와 특가는 어디서 확인한 건가요?",
              "클룩·트립닷컴·NOL mate·세시간전 공식 페이지에서 직접 확인한 내용만 정리하고, 각 카드에 확인 날짜를 적어 두었습니다. 가격과 재고는 결제 시점에 달라질 수 있습니다."],
-            ["다른 언어 페이지의 코드를 한국 계정에서 쓸 수 있나요?",
-             "아니요. 한국어 페이지의 코드는 한국어 사이트·원화 결제 기준으로 확인한 것이고, 다른 언어 페이지에는 해당 언어권 페이지에서 확인한 링크형 딜만 넣었습니다. 계정과 지역에 따라 적용 여부가 다르니 결제창에서 확인하세요."],
+            ["쿠폰 코드는 어느 사이트에서 쓸 수 있나요?",
+             "각 카드에 적은 확인 경로 그대로입니다. 한국어 사이트·원화 결제 기준으로만 확인한 코드(KLKSHDLDEC, 일본호텔7%할인_2612)는 한국어 페이지에만 넣었고, KLKEUTOUR20%·TNA5223128은 Klook 제휴 메일로 확인해 해당 언어 페이지에도 함께 적었습니다. 결제창에서 적용 여부를 꼭 확인하세요."],
             ["항공권 최저가는 어디서 보나요?",
              "상단 메뉴의 '항공권 특가'에서 트립닷컴 기준 최저가와 프로모션을 확인할 수 있습니다."],
         ],
@@ -122,8 +122,8 @@ L = {
         "faq": [
             ["Where do these deals come from?",
              "Only from official Klook and Trip.com pages, checked on the date shown on each card. Prices and availability can change at checkout."],
-            ["Can I use the coupon codes from the Korean page?",
-             "No. Coupon codes on the Korean page were verified on the Korean site with KRW payment. This English page lists link-based deals verified on English pages only. Check eligibility at checkout."],
+            ["Can I use the coupon codes listed on this page?",
+             "Codes appear where the offer was confirmed. Korea-site-only codes (KLKSHDLDEC, 일본호텔7%할인_2612) are on the Korean page only. KLKEUTOUR20% and TNA5223128 come from Klook's affiliate email and are listed on this page too — checkout application is not yet verified, so please confirm at checkout."],
             ["Where are the flight deals?",
              "Open 'Flight deals' in the menu — lowest fares and promotions from Trip.com."],
         ],
@@ -164,8 +164,8 @@ L = {
         "faq": [
             ["這裡的優惠代碼從哪裡來？",
              "只整理 Klook、Trip.com 官方頁面確認到的內容，每張卡片都標示查核日期。價格與庫存以結帳時為準。"],
-            ["韓國頁面的優惠代碼可以在這裡用嗎？",
-             "不行。韓國頁面的代碼是在韓國站以韓元結帳確認的；本頁只收錄在繁體中文頁面確認的連結型優惠。請在結帳頁確認是否符合資格。"],
+            ["本頁的優惠代碼可以用嗎？",
+             "代碼只在已確認的頁面列出。只在韓國站（韓元結帳）確認的代碼（KLKSHDLDEC、일본호텔7%할인_2612）只放在韓國頁面；KLKEUTOUR20%・TNA5223128 來自 Klook 聯盟信件，也列在本頁，但結帳頁是否適用尚未確認，請於結帳時確認。"],
             ["機票優惠在哪裡？",
              "點選上方「機票優惠」即可查看 Trip.com 的最低票價與活動。"],
         ],
@@ -206,8 +206,8 @@ L = {
         "faq": [
             ["このサイトのクーポンコードはどこで確認したものですか？",
              "Klook・Trip.com の公式ページで確認できた内容だけを掲載し、各カードに確認日を記載しています。価格・在庫は決済時に変わる場合があります。"],
-            ["韓国ページのクーポンコードは日本から使えますか？",
-             "いいえ。韓国ページのコードは韓国語サイト・ウォン決済で確認したものです。日本語ページには日本語ページで確認したリンク型のセールのみ掲載しています。決済画面で適用条件をご確認ください。"],
+            ["このページのクーポンコードは使えますか？",
+             "クーポンコードは確認できたページに掲載しています。韓国語サイト（ウォン決済）専用で確認したコード（KLKSHDLDEC、일본호텔7%할인_2612）は韓国語ページのみです。KLKEUTOUR20%・TNA5223128 は Klook のアフィリエイトメールで確認したもので、このページにも掲載していますが、決済画面での適用は未確認なので決済時にご確認ください。"],
             ["航空券のセールはどこですか？",
              "上部の「航空券セール」から Trip.com の最安値・キャンペーンを確認できます。"],
         ],
@@ -248,8 +248,8 @@ L = {
         "faq": [
             ["โค้ดในหน้านี้ตรวจสอบจากที่ไหน?",
              "เฉพาะข้อมูลที่ตรวจสอบจากหน้าเว็บทางการของ Klook และ Trip.com โดยระบุวันที่ตรวจสอบในแต่ละการ์ด ราคาและสถานะอาจเปลี่ยนตอนชำระเงิน"],
-            ["ใช้โค้ดจากหน้าเกาหลีได้ไหม?",
-             "ไม่ได้ โค้ดในหน้าเกาหลีตรวจสอบบนเว็บภาษาเกาหลีและชำระเป็นวอน หน้านี้รวบรวมเฉพาะดีลแบบลิงก์ที่ตรวจสอบในหน้าภาษาไทย โปรดเช็กเงื่อนไขที่หน้าชำระเงิน"],
+            ["โค้ดส่วนลดในหน้านี้ใช้ได้ไหม?",
+             "โค้ดส่วนลดแสดงไว้ตามที่ตรวจสอบได้ โค้ดเฉพาะเว็บภาษาเกาหลี (KLKSHDLDEC, 일본호텔7%할인_2612) อยู่ในหน้าเกาหลีเท่านั้น ส่วน KLKEUTOUR20% และ TNA5223128 มาจากอีเมลพันธมิตรของ Klook จึงแสดงในหน้านี้ด้วย แต่ยังไม่ยืนยันการใช้งานที่หน้าชำระเงิน โปรดตรวจสอบตอนชำระเงิน"],
             ["ดีลตั๋วเครื่องบินอยู่ที่ไหน?",
              "เมนู 'ดีลตั๋วเครื่องบิน' ด้านบน รวมราคาถูกสุดและโปรโมชันจาก Trip.com"],
         ],
@@ -290,8 +290,8 @@ L = {
         "faq": [
             ["De onde vêm estas ofertas?",
              "Apenas de páginas oficiais da Klook e Trip.com, verificadas na data indicada em cada cartão. Preços e disponibilidade podem mudar no checkout."],
-            ["Posso usar os códigos da página coreana?",
-             "Não. Os códigos da página em coreano foram verificados no site coreano com pagamento em won. Esta página em português lista apenas ofertas por link verificadas em páginas em português/inglês. Confira a elegibilidade no checkout."],
+            ["Posso usar os códigos promocionais desta página?",
+             "Os códigos aparecem onde a oferta foi confirmada. Códigos só da página coreana (KLKSHDLDEC, 일본호텔7%할인_2612) ficam apenas na página em coreano. KLKEUTOUR20% e TNA5223128 vêm do e-mail de afiliado da Klook e também estão nesta página — a aplicação no checkout ainda não foi verificada; confira no checkout."],
             ["Onde estão as ofertas de passagens?",
              "No menu 'Passagens' — tarifas mais baixas e promoções da Trip.com."],
         ],

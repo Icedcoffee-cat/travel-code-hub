@@ -14,6 +14,7 @@ import posixpath
 import re
 import sys
 from pathlib import Path
+from urllib.parse import parse_qsl, quote, urlencode, urlsplit, urlunsplit
 
 # ─────────────────────────────────────────────────────────────
 # 배포 주소 (Cloudflare Pages 도메인을 바꾸면 이 한 줄만 수정)
@@ -29,6 +30,14 @@ DATA_PATH = ROOT / "data" / "deals.json"
 UPDATED = "2026-12-28"
 NEW_WINDOW = ("2026-12-27", "2026-12-28")  # 이 날짜들에 확인된 항목 = NEW
 URGENT_DAYS = 7
+
+# ── Klook 채널 라벨(2026-12-28 사용자 승인) ─────────────────
+# 클룩 제휴 포털 '링크 변환기'에서 라벨 hub_ko/hub_en/hub_zh/hub_ja/hub_th/hub_pt 로
+# 광고를 1개씩 만든 뒤 받은 ADID(aff_adid). 라벨은 URL 파라미터가 아니라 광고(ADID)에 붙고,
+# 포털이 발급한 형식은 https://affiliate.klook.com/redirect?aid=145590&aff_adid=<ADID>&k_site=<encoded clean URL>.
+# 실측: 같은 aff_adid 에 k_site 만 바꿔 넣어도 해당 목적지로 302 리다이렉트됨(2026-12-28).
+KLOOK_AID = "145590"
+KLOOK_HUB_ADID = {"ko": "1714593", "en": "1714594", "zh": "1714597", "ja": "1714599", "th": "1714603", "pt": "1714604"}
 
 # ── 페이지 그룹: 그룹 -> {언어: 경로} ─────────────────────────
 PAGES = {
@@ -306,6 +315,18 @@ L = {
 #   · 갤럭시 마카오 그랜드 리조트 덱: 2026-11-16~2027-03-25 정비 휴장, 2027-03-26 재개장 예정.
 #   · 알펜시아: 기존 리프트권 링크 판매종료(12/17) → 트립닷컴 호텔 2080807(홀리데이 인 리조트 알펜시아).
 # ─────────────────────────────────────────────────────────────
+def klook_channel_url(url: str, lang: str) -> str:
+    """클룩 제휴 URL(?aid=145590)을 채널 라벨 aff_adid 리다이렉트 URL 로 바꾼다.
+    k_site 에는 ?aid=145590 을 뗀 www.klook.com 목적지 URL 을 퍼센트 인코딩해 넣는다."""
+    if not isinstance(url, str) or "www.klook.com/" not in url or "aid=145590" not in url:
+        return url
+    u = urlsplit(url)
+    q = [(k, v) for k, v in parse_qsl(u.query, keep_blank_values=True) if k.lower() != "aid"]
+    clean = urlunsplit((u.scheme, u.netloc, u.path, urlencode(q), ""))
+    adid = KLOOK_HUB_ADID[lang]
+    return f"https://affiliate.klook.com/redirect?aid={KLOOK_AID}&aff_adid={adid}&k_site={quote(clean, safe='')}"
+
+
 _GALAXY_KL = {
     "ko": "https://www.klook.com/ko/hotels/detail/490967-galaxy-hotel/?aid=145590",
     "en": "https://www.klook.com/en-US/hotels/detail/490967-galaxy-hotel/?aid=145590",
@@ -338,6 +359,10 @@ _SD_KL = {
     "th": "https://www.klook.com/th/activity/2128-disney-resort-shang-hai/?aid=145590",
     "pt": "https://www.klook.com/en-US/activity/2128-disney-resort-shang-hai/?aid=145590",
 }
+
+# 2026-12-28: 최상단 핀 카드의 클룩 링크도 언어별 hub_{lang} 라벨로 변환
+_GALAXY_KL = {l: klook_channel_url(u, l) for l, u in _GALAXY_KL.items()}
+_SD_KL = {l: klook_channel_url(u, l) for l, u in _SD_KL.items()}
 
 PINS = {
     "ko": {
@@ -1113,6 +1138,7 @@ def deal_card(item, lang, t, idx, is_flight=False, is_top3=False):
     dl_attr = deadline_sort_key(item.get("deadline"))
     ver_attr = verified_sort_key(item.get("verified"))
     raw_cat = item.get("cat", "")
+    go_url = klook_channel_url(item["url"], lang) if item.get("brand") == "klook" else item["url"]
     card = (
         f'<article class="card" id="{esc(item["id"])}" data-idx="{idx}" data-region="{esc(item.get("region","global"))}" '
         f'data-brand="{esc(item.get("brand","trip"))}" data-cat="{esc(raw_cat)}" data-code="{1 if item.get("code") else 0}" '
@@ -1129,7 +1155,7 @@ def deal_card(item, lang, t, idx, is_flight=False, is_top3=False):
         f'<p class="terms">{dl_html}{period}</p>'
         '<div class="foot">'
         f'<span class="verified">{esc(t["verified"])} {esc(item.get("verified",""))}</span>'
-        f'<a class="go" href="{esc(item["url"])}" target="_blank" rel="noopener sponsored">{esc(t["go"])}</a>'
+        f'<a class="go" href="{esc(go_url)}" target="_blank" rel="noopener sponsored">{esc(t["go"])}</a>'
         '</div>'
         '</article>'
     )

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "deals": [
   {
    "id": "ko-glp-mastercard-2plus1",
@@ -121,23 +121,6 @@
    "note": "4.8(368) · 즉시 확정·당일 사용 · QR 입장 · 1회 최소·최대 2장 고정 구매 · 성인 1인 48,900원=2장 97,800원, 같은 날 일반 성인권 89,500원 대비 약 45% 저렴 · 대한민국 여권 소지자만 구매·이용 · 이용일 변경 불가·환불 불가 · 익스프레스 패스 미포함 · 12세부터 성인권",
    "url": "https://nolmate.com/n/mJfHfw",
    "verified": "2026-12-27 09:18 KST"
-  },
-  {
-   "id": "ko-trip-koreanair-live",
-   "lang": "ko",
-   "brand": "trip",
-   "cat": "flight",
-   "region": "kr",
-   "title": "대한항공 전노선 얼리버드 라이브 — 항공 50% 쿠폰은 선착순 소진, 라이브 8% 쿠폰·호텔 20%는 유효",
-   "price": "항공 8% 쿠폰 (최대 2.5만원)",
-   "discount": 8,
-   "deadline": "2026-12-27",
-   "period": "쿠폰 ~12/27 23:59 · 탑승 ~2027-08-31 · 오늘 마감",
-   "note": "대한항공 한국 출발 국제선 · ⚠ 항공 50%·항공+호텔 50%·항공+호텔 10%·매일 10% 쿠폰은 '선착순 쿠폰 소진 완료' · 남은 쿠폰: 대한항공 라이브 8%(최대 2.5만원, 코드 VHNTQGZDEI)·[앱] 라이브쇼 대표 호텔 20%(최대 5만원, 코드 RPXJBVDAFN, 삿포로 뷰 호텔 오도리 파크·오리엔탈 호텔 교토 로쿠조) · 대한항공 전노선·비즈니스석 단독특가(서울→도쿄 왕복 401,800원~·서울→오사카 344,100원~)는 그대로 · 앱 KRW 결제·회원 ID당 1회·앱 전용 · 프로모션 KR-58409",
-   "url": "https://kr.trip.com/sale/w/mj1iqfayjdyq81fk/26winterbrandingke.html?locale=ko-KR&Allianceid=11539907&SID=337265951&trip_sub3=D21686016",
-   "verified": "2026-12-27 09:19 KST",
-   "code": "VHNTQGZDEI",
-   "code_note": "대한항공 라이브 8% 선착순 쿠폰(최대 2.5만원) · 앱 전용 · 12/25 라이브 탭 표시 기준 · 결제창 적용 미확인"
   },
   {
    "id": "ko-klook-eutour20",
@@ -1132,22 +1115,6 @@
    "note": "4.7 (9.9K則評價) · 500K+ 人參加過 · 即時確認 · 憑證兌換前無條件退改 · 2027/1/4~6 休園 · 單日票 HK$166",
    "url": "https://www.klook.com/zh-HK/activity/3328-leofoo-village-theme-park-taipei/?aid=145590",
    "verified": "2026-12-24 20:47 KST"
-  },
-  {
-   "id": "zh-klook-73590",
-   "lang": "zh",
-   "brand": "klook",
-   "cat": "ticket",
-   "region": "hk",
-   "title": "香港故宮文化博物館「維港夜韻」聖誕夜間入場門票",
-   "price": "HK$180",
-   "was": "HK$270",
-   "discount": 33,
-   "deadline": "2026-12-27",
-   "period": "只限 12/24~27 四天",
-   "note": "4.7 (9.0K則評價) · 600K+ 人參加過 · 特別展覽 + 聖誕優先通行 · 即時確認 · 不可取消",
-   "url": "https://www.klook.com/zh-HK/activity/73590-hong-kong-palace-museum-ticket/?aid=145590",
-   "verified": "2026-12-23 14:29 KST"
   },
   {
    "id": "zh-klook-86237",

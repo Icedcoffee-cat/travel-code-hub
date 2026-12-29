@@ -27,8 +27,8 @@ NAVER_VERIFICATION = '<meta name="naver-site-verification" content="997ca0a24d06
 
 ROOT = Path(__file__).resolve().parent
 DATA_PATH = ROOT / "data" / "deals.json"
-UPDATED = "2026-12-28"
-NEW_WINDOW = ("2026-12-27", "2026-12-28")  # 이 날짜들에 확인된 항목 = NEW
+UPDATED = "2026-12-29"
+NEW_WINDOW = ("2026-12-28", "2026-12-29")  # 이 날짜들에 확인된 항목 = NEW
 URGENT_DAYS = 7
 
 # ── Klook 채널 라벨(2026-12-28 사용자 승인) ─────────────────

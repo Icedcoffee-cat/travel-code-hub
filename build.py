@@ -27,8 +27,8 @@ NAVER_VERIFICATION = '<meta name="naver-site-verification" content="997ca0a24d06
 
 ROOT = Path(__file__).resolve().parent
 DATA_PATH = ROOT / "data" / "deals.json"
-UPDATED = "2026-12-31"
-NEW_WINDOW = ("2026-12-30", "2026-12-31")  # 이 날짜들에 확인된 항목 = NEW
+UPDATED = "2027-01-01"
+NEW_WINDOW = ("2026-12-31", "2027-01-01")  # 이 날짜들에 확인된 항목 = NEW
 URGENT_DAYS = 7
 
 # ── Klook 채널 라벨(2026-12-28 사용자 승인) ─────────────────
@@ -90,7 +90,7 @@ L = {
             ["이 사이트의 할인 코드와 특가는 어디서 확인한 건가요?",
              "클룩·트립닷컴·NOL mate·세시간전과 그랜드 리스보아 팰리스 공식 페이지에서 직접 확인한 내용만 정리하고, 각 카드에 확인 날짜를 적어 두었습니다. 가격과 재고는 결제 시점에 달라질 수 있습니다."],
             ["쿠폰 코드는 어느 사이트에서 쓸 수 있나요?",
-             "각 카드에 적은 확인 경로 그대로입니다. 한국어 사이트·원화 결제 기준으로만 확인한 코드(KLKSHDLDEC, 일본호텔7%할인_2612)는 한국어 페이지에만 넣었고, KLKEUTOUR20%·TNA5223128은 Klook 제휴 메일로 확인해 해당 언어 페이지에도 함께 적었습니다. 결제창에서 적용 여부를 꼭 확인하세요."],
+             "각 카드에 적은 확인 경로 그대로입니다. 2027-01-01 기준으로 살아 있는 코드만 남겼어요 — 세시간전 전용 클룩 쿠폰 3종(세시간전2701~2703, ~3/31), 오사카 주유패스 10%(10OFFOAP), 유로카 렌터카 30%(KR30OFFEUROPCAR, ~1/8), 마스터카드 호텔 22%(MC22OFFHOTEL), Hertz 15%(CARRENTALHERTZ), 상시 코드 HOTELONAPP·TAKAYAMA2800·JRBUSAN26·JRWDELIVERY·HQHOTEL24·HQATT24입니다. 12/31에 끝난 유럽 투어 20%(KLKEUTOUR20%)·일본 겨울 5%(TNA5223128)·일본 호텔 7%·상하이 디즈니 15%는 삭제했고, 결제창에서 적용 여부를 꼭 확인하세요."],
             ["항공권 최저가는 어디서 보나요?",
              "상단 메뉴의 '항공권 특가'에서 트립닷컴 기준 최저가와 프로모션을 확인할 수 있습니다."],
         ],
@@ -132,7 +132,7 @@ L = {
             ["Where do these deals come from?",
              "Only from official Klook and Trip.com pages, checked on the date shown on each card. Prices and availability can change at checkout."],
             ["Can I use the coupon codes listed on this page?",
-             "Codes appear where the offer was confirmed. Korea-site-only codes (KLKSHDLDEC, 일본호텔7%할인_2612) are on the Korean page only. KLKEUTOUR20% and TNA5223128 come from Klook's affiliate email and are listed on this page too — checkout application is not yet verified, so please confirm at checkout."],
+             "Only codes still live on 1 Jan 2027 are listed: the three 3hours-only Klook coupons (세시간전2701–2703, until 31 Mar), Osaka Amazing Pass 10% (10OFFOAP), Europcar 30% (KR30OFFEUROPCAR, until 8 Jan), Mastercard hotels 22% (MC22OFFHOTEL), Hertz 15% (CARRENTALHERTZ), and the always-on HOTELONAPP, TAKAYAMA2800, JRBUSAN26, JRWDELIVERY, HQHOTEL24 and HQATT24. Europe tours 20% (KLKEUTOUR20%), Japan winter 5% (TNA5223128), Japan hotels 7% and Shanghai Disney 15% ended on 31 Dec and were removed. Checkout application is not yet verified — please confirm at checkout."],
             ["Where are the flight deals?",
              "Open 'Flight deals' in the menu — lowest fares and promotions from Trip.com."],
         ],
@@ -174,7 +174,7 @@ L = {
             ["這裡的優惠代碼從哪裡來？",
              "只整理 Klook、Trip.com 官方頁面確認到的內容，每張卡片都標示查核日期。價格與庫存以結帳時為準。"],
             ["本頁的優惠代碼可以用嗎？",
-             "代碼只在已確認的頁面列出。只在韓國站（韓元結帳）確認的代碼（KLKSHDLDEC、일본호텔7%할인_2612）只放在韓國頁面；KLKEUTOUR20% 來自 Klook 聯盟信件，也列在本頁，但結帳頁是否適用尚未確認，請於結帳時確認。"],
+             "只保留 2027-01-01 仍有效的代碼：三小時前專屬 Klook 優惠券（세시간전2701–2703，至 3/31）、大阪周遊卡 10%（10OFFOAP）、Europcar 租車 30%（KR30OFFEUROPCAR，至 1/8）、Mastercard 飯店 22%（MC22OFFHOTEL）、Hertz 15%（CARRENTALHERTZ），以及常設代碼 HOTELONAPP、TAKAYAMA2800、JR BUSAN26、JRWDELIVERY、HQHOTEL24、HQATT24。已於 12/31 結束的歐洲團 20%（KLKEUTOUR20%）、日本冬季 5%（TNA5223128）、日本飯店 7%、上海迪士尼 15% 已移除，結帳頁是否適用請於結帳時確認。"],
             ["機票優惠在哪裡？",
              "點選上方「機票優惠」即可查看 Trip.com 的最低票價與活動。"],
         ],
@@ -216,7 +216,7 @@ L = {
             ["このサイトのクーポンコードはどこで確認したものですか？",
              "Klook・Trip.com の公式ページで確認できた内容だけを掲載し、各カードに確認日を記載しています。価格・在庫は決済時に変わる場合があります。"],
             ["このページのクーポンコードは使えますか？",
-             "クーポンコードは確認できたページに掲載しています。韓国語サイト（ウォン決済）専用で確認したコード（KLKSHDLDEC、일본호텔7%할인_2612）は韓国語ページのみです。KLKEUTOUR20%・TNA5223128 は Klook のアフィリエイトメールで確認したもので、このページにも掲載していますが、決済画面での適用は未確認なので決済時にご確認ください。"],
+             "2027-01-01 時点で有効なコードのみ掲載しています：3hours 専用 Klook クーポン3種（세시간전2701〜2703・3/31まで）、大阪周遊パス10%（10OFFOAP）、Europcar レンタカー30%（KR30OFFEUROPCAR・1/8まで）、Mastercard ホテル22%（MC22OFFHOTEL）、Hertz 15%（CARRENTALHERTZ）、常設の HOTELONAPP・TAKAYAMA2800・JR BUSAN26・JRWDELIVERY・HQHOTEL24・HQATT24 です。12/31 に終了したヨーロッパツアー20%（KLKEUTOUR20%）、日本冬5%（TNA5223128）、日本ホテル7%、上海ディズニー15% は削除しました。決済画面での適用は未確認なので決済時にご確認ください。"],
             ["航空券のセールはどこですか？",
              "上部の「航空券セール」から Trip.com の最安値・キャンペーンを確認できます。"],
         ],
@@ -258,7 +258,7 @@ L = {
             ["โค้ดในหน้านี้ตรวจสอบจากที่ไหน?",
              "เฉพาะข้อมูลที่ตรวจสอบจากหน้าเว็บทางการของ Klook และ Trip.com โดยระบุวันที่ตรวจสอบในแต่ละการ์ด ราคาและสถานะอาจเปลี่ยนตอนชำระเงิน"],
             ["โค้ดส่วนลดในหน้านี้ใช้ได้ไหม?",
-             "โค้ดส่วนลดแสดงไว้ตามที่ตรวจสอบได้ โค้ดเฉพาะเว็บภาษาเกาหลี (KLKSHDLDEC, 일본호텔7%할인_2612) อยู่ในหน้าเกาหลีเท่านั้น ส่วน KLKEUTOUR20% มาจากอีเมลพันธมิตรของ Klook จึงแสดงในหน้านี้ด้วย แต่ยังไม่ยืนยันการใช้งานที่หน้าชำระเงิน โปรดตรวจสอบตอนชำระเงิน"],
+             "แสดงเฉพาะโค้ดที่ยังใช้ได้ ณ 1 ม.ค. 2027 ได้แก่ คูปอง Klook เฉพาะ 3hours 3 ใบ (세시간전2701–2703 ถึง 31 มี.ค.), Osaka Amazing Pass 10% (10OFFOAP), Europcar 30% (KR30OFFEUROPCAR ถึง 8 ม.ค.), โรงแรม Mastercard 22% (MC22OFFHOTEL), Hertz 15% (CARRENTALHERTZ) และโค้ดประจำ HOTELONAPP, TAKAYAMA2800, JRBUSAN26, JRWDELIVERY, HQHOTEL24, HQATT24 ส่วนโค้ดที่สิ้นสุด 31 ธ.ค. (ทัวร์ยุโรป 20% KLKEUTOUR20%, ญี่ปุ่นฤดูหนาว 5% TNA5223128, โรงแรมญี่ปุ่น 7%, Shanghai Disney 15%) ถูกลบแล้ว โปรดตรวจสอบการใช้งานตอนชำระเงิน"],
             ["ดีลตั๋วเครื่องบินอยู่ที่ไหน?",
              "เมนู 'ดีลตั๋วเครื่องบิน' ด้านบน รวมราคาถูกสุดและโปรโมชันจาก Trip.com"],
         ],
@@ -300,7 +300,7 @@ L = {
             ["De onde vêm estas ofertas?",
              "Apenas de páginas oficiais da Klook e Trip.com, verificadas na data indicada em cada cartão. Preços e disponibilidade podem mudar no checkout."],
             ["Posso usar os códigos promocionais desta página?",
-             "Os códigos aparecem onde a oferta foi confirmada. Códigos só da página coreana (KLKSHDLDEC, 일본호텔7%할인_2612) ficam apenas na página em coreano. KLKEUTOUR20% vem do e-mail de afiliado da Klook e também está nesta página — a aplicação no checkout ainda não foi verificada; confira no checkout."],
+             "Só ficam os códigos válidos em 01/01/2027: os três cupons Klook exclusivos da 3hours (세시간전2701–2703, até 31/03), Osaka Amazing Pass 10% (10OFFOAP), Europcar 30% (KR30OFFEUROPCAR, até 08/01), hotéis Mastercard 22% (MC22OFFHOTEL), Hertz 15% (CARRENTALHERTZ) e os permanentes HOTELONAPP, TAKAYAMA2800, JRBUSAN26, JRWDELIVERY, HQHOTEL24 e HQATT24. Os códigos encerrados em 31/12 (tours na Europa 20% KLKEUTOUR20%, Japão inverno 5% TNA5223128, hotéis no Japão 7%, Shanghai Disney 15%) foram removidos. A aplicação no checkout ainda não foi verificada; confira no checkout."],
             ["Onde estão as ofertas de passagens?",
              "No menu 'Passagens' — tarifas mais baixas e promoções da Trip.com."],
         ],
@@ -311,7 +311,7 @@ L = {
 # ─────────────────────────────────────────────────────────────
 # 최상단 핀 섹션 — 최신 쇼츠 주제 3개 (홈 페이지만 · 6개국어)
 #   링크는 모두 2026-12-25 실측·검증된 제휴 링크만 사용한다.
-#   · KLKSHDLDEC 쿠폰은 한국어(ko) 홈 전용.
+#   · 상하이 디즈니 15% 코드(15% 쿠폰)는 12/31 만료 → 2027-01-01 조기예약 할인으로 교체.
 #   · 갤럭시 마카오 그랜드 리조트 덱: 2026-11-16~2027-03-25 정비 휴장, 2027-03-26 재개장 예정.
 #   · 알펜시아: 기존 리프트권 링크 판매종료(12/17) → 트립닷컴 호텔 2080807(홀리데이 인 리조트 알펜시아).
 # ─────────────────────────────────────────────────────────────
@@ -369,7 +369,7 @@ PINS = {
         "kicker": "최신 쇼츠 주제",
         "title": "쇼츠에서 다룬 여행 3곳",
         "note": "유튜브·스레드 최신 쇼츠에서 소개한 주제를 바로 예약할 수 있게 모았습니다.",
-        "foot": "가격·운영 정보는 2026-12-25 확인 기준이며 결제 시점에 달라질 수 있어요. 이 섹션에는 제휴 링크가 포함되어 있습니다.",
+        "foot": "가격·운영 정보는 카드별 확인일(2026-12-25~2027-01-01) 기준이며 결제 시점에 달라질 수 있어요. 이 섹션에는 제휴 링크가 포함되어 있습니다.",
         "cards": [
             {
                 "kicker": "마카오 · 호텔", "title": "갤럭시 마카오 — 그랜드 리조트 덱",
@@ -389,12 +389,10 @@ PINS = {
                 "links": [{"label": "트립닷컴에서 보기", "href": _ALP_TR["ko"]}],
             },
             {
-                "kicker": "상하이 · 입장권", "title": "상하이 디즈니랜드 1일 티켓 + 15% 쿠폰",
-                "price": "1일 ₩77,500~ · 2일 ₩141,500~",
-                "sub": "4.8(25.8K) · 1M+ 선택 · 즉시 확정 · 10주년·주토피아 랜드",
-                "code": "KLKSHDLDEC", "code_label": "쿠폰코드", "copy_label": "복사",
-                "code_note": "15% 쿠폰 · 12/31 23:59까지 · ₩80,000 이상 결제 시 최대 ₩20,000 · 한국어 사이트·원화 결제 기준 · 1계정 1회",
-                "caveat": "1일권 1장(₩77,500)은 쿠폰 최소 금액 ₩80,000 미만 — 2일권 또는 2인 이상 결제 시 적용",
+                "kicker": "상하이 · 입장권", "title": "상하이 디즈니랜드 1일 티켓 — 10일 전 예약 시 최대 10% 할인",
+                "price": "1일 ₩76,600~ (일반가 ₩78,000) · 2일 ₩141,500~",
+                "sub": "4.8(25.8K) · 1M+ 선택 · 즉시 확정 · 10주년·주토피아 랜드 · 2027-01-01 실측",
+                "caveat": "12/31까지 적용되던 15% 쿠폰은 종료 — 지금은 10일 전 예약 시 최대 10% 할인으로 판매 중입니다.",
                 "links": [
                     {"label": "클룩에서 보기", "href": _SD_KL["ko"]},
                     {"label": "상세 카드 보기", "href": "#ko-klook-2128", "internal": True},
@@ -406,7 +404,7 @@ PINS = {
         "kicker": "Latest Shorts",
         "title": "Three trips from our latest Shorts",
         "note": "The places and deals from our latest YouTube and Threads Shorts — book them straight from here.",
-        "foot": "Prices and operating details checked on 25 Dec 2026 (KST) and may change at checkout. This section includes affiliate links.",
+        "foot": "Prices and operating details are as checked on the date shown on each card (25 Dec 2026 – 1 Jan 2027, KST) and may change at checkout. This section includes affiliate links.",
         "cards": [
             {
                 "kicker": "Macau · Hotel", "title": "Galaxy Macau — Grand Resort Deck",
@@ -429,7 +427,7 @@ PINS = {
                 "kicker": "Shanghai · Ticket", "title": "Shanghai Disneyland 1-Day Ticket",
                 "price": "See live price on Klook",
                 "sub": "Klook ★4.8 (25.8K reviews) · 1M+ booked · instant confirmation · 10th anniversary & Zootopia land",
-                "caveat": "The 15% code from our Korean Shorts works on the Korean Klook site (KRW payment) only.",
+                "caveat": "The 15% code that ran until 31 Dec has ended — the Korean site now sells it with up to 10% off for bookings made 10+ days ahead.",
                 "links": [{"label": "View on Klook", "href": _SD_KL["en"]}],
             },
         ],
@@ -461,7 +459,7 @@ PINS = {
                 "kicker": "上海 · 門票", "title": "上海迪士尼樂園 1 日門票",
                 "price": "價格請於 Klook 頁面查看",
                 "sub": "Klook 評分 4.8（25.8K 則評價）· 1M+ 人預訂 · 即時確認 · 10 週年・動物方城市園區",
-                "caveat": "韓國 Shorts 出現的 15% 優惠代碼只適用於韓文 Klook 網站（韓元結帳）。",
+                "caveat": "原本至 12/31 的 15% 代碼已結束 — 韓國站現以「10 天前預訂最高 10% 折扣」販售中。",
                 "links": [{"label": "在 Klook 查看", "href": _SD_KL["zh"]}],
             },
         ],
@@ -470,7 +468,7 @@ PINS = {
         "kicker": "最新ショート",
         "title": "最新ショートで紹介した3つの旅",
         "note": "YouTube・Threads の最新ショートで紹介したテーマを、そのまま予約できるようにまとめました。",
-        "foot": "価格・営業情報は 2026-12-25（KST）確認時点のもので、決済時に変わる場合があります。このセクションにはアフィリエイトリンクが含まれます。",
+        "foot": "価格・営業情報は各カードの確認日（2026-12-25〜2027-01-01・KST）時点のもので、決済時に変わる場合があります。このセクションにはアフィリエイトリンクが含まれます。",
         "cards": [
             {
                 "kicker": "マカオ · ホテル", "title": "ギャラクシー・マカオ — グランド・リゾート・デッキ",
@@ -493,7 +491,7 @@ PINS = {
                 "kicker": "上海 · チケット", "title": "上海ディズニーランド 1デー・チケット",
                 "price": "料金は Klook ページで確認",
                 "sub": "Klook 評価 4.8（25.8K 件）· 1M+ 予約 · 即時確定 · 10周年・ズートピアランド",
-                "caveat": "韓国ショートの15%クーポンコードは韓国語 Klook サイト専用（ウォン決済）です。",
+                "caveat": "12/31 までの15%クーポンコードは終了 — 韓国サイトでは現在「10日前予約で最大10%オフ」で販売中です。",
                 "links": [{"label": "Klook で見る", "href": _SD_KL["ja"]}],
             },
         ],
@@ -502,7 +500,7 @@ PINS = {
         "kicker": "Shorts ล่าสุด",
         "title": "3 ทริปจาก Shorts ล่าสุดของเรา",
         "note": "หัวข้อจาก YouTube และ Threads Shorts ล่าสุด กดจองได้ทันทีจากหน้านี้",
-        "foot": "ราคาและข้อมูลการให้บริการตรวจสอบเมื่อ 25 ธ.ค. 2026 (KST) และอาจเปลี่ยนแปลงตอนชำระเงิน ส่วนนี้มีลิงก์พันธมิตร",
+        "foot": "ราคาและข้อมูลการให้บริการอ้างอิงวันที่ตรวจสอบบนแต่ละการ์ด (25 ธ.ค. 2026 – 1 ม.ค. 2027, KST) และอาจเปลี่ยนตอนชำระเงิน ส่วนนี้มีลิงก์พันธมิตร",
         "cards": [
             {
                 "kicker": "มาเก๊า · โรงแรม", "title": "Galaxy Macau — Grand Resort Deck",
@@ -525,7 +523,7 @@ PINS = {
                 "kicker": "เซี่ยงไฮ้ · ตั๋ว", "title": "ตั๋ว Shanghai Disneyland 1 วัน",
                 "price": "ดูราคาที่หน้า Klook",
                 "sub": "Klook คะแนน 4.8 (25.8K) · จองแล้ว 1M+ · ยืนยันทันที · โซน 10 ปีและ Zootopia",
-                "caveat": "โค้ดส่วนลด 15% จาก Shorts ภาษาเกาหลีใช้ได้เฉพาะเว็บ Klook ภาษาเกาหลี (ชำระเป็นวอน) เท่านั้น",
+                "caveat": "โค้ดส่วนลด 15% ที่ใช้ได้ถึง 31 ธ.ค. สิ้นสุดแล้ว — ตอนนี้เว็บเกาหลีขายแบบจองล่วงหน้า 10 วันขึ้นไป ลดสูงสุด 10%",
                 "links": [{"label": "ดูที่ Klook", "href": _SD_KL["th"]}],
             },
         ],
@@ -534,7 +532,7 @@ PINS = {
         "kicker": "Shorts recentes",
         "title": "Três viagens dos nossos Shorts recentes",
         "note": "Temas dos nossos Shorts mais recentes no YouTube e no Threads — reserve direto por aqui.",
-        "foot": "Preços e informações verificados em 25/12/2026 (KST) e podem mudar no checkout. Esta seção contém links de afiliados.",
+        "foot": "Preços e informações conforme a data de verificação de cada card (25/12/2026 – 01/01/2027, KST) e podem mudar no checkout. Esta seção contém links de afiliados.",
         "cards": [
             {
                 "kicker": "Macau · Hotel", "title": "Galaxy Hotel Macau — Grand Resort Deck",
@@ -557,7 +555,7 @@ PINS = {
                 "kicker": "Xangai · Ingresso", "title": "Ingresso Shanghai Disneyland — 1 dia",
                 "price": "Veja o preço na Klook",
                 "sub": "Klook 4.8 (25,8K avaliações) · 1M+ reservas · confirmação imediata · 10º aniversário e Zootopia (página em inglês)",
-                "caveat": "O código de 15% do Shorts em coreano vale apenas no site coreano da Klook (pagamento em won).",
+                "caveat": "O código de 15% que valia até 31/12 terminou — o site coreano agora vende com até 10% de desconto para reservas feitas com 10 dias ou mais de antecedência.",
                 "links": [{"label": "Ver na Klook", "href": _SD_KL["pt"]}],
             },
         ],

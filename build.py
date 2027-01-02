@@ -27,8 +27,8 @@ NAVER_VERIFICATION = '<meta name="naver-site-verification" content="997ca0a24d06
 
 ROOT = Path(__file__).resolve().parent
 DATA_PATH = ROOT / "data" / "deals.json"
-UPDATED = "2027-01-01"
-NEW_WINDOW = ("2026-12-31", "2027-01-01")  # 이 날짜들에 확인된 항목 = NEW
+UPDATED = "2027-01-02"
+NEW_WINDOW = ("2027-01-01", "2027-01-02")  # 이 날짜들에 확인된 항목 = NEW
 URGENT_DAYS = 7
 
 # ── Klook 채널 라벨(2026-12-28 사용자 승인) ─────────────────
@@ -90,7 +90,7 @@ L = {
             ["이 사이트의 할인 코드와 특가는 어디서 확인한 건가요?",
              "클룩·트립닷컴·NOL mate·세시간전과 그랜드 리스보아 팰리스 공식 페이지에서 직접 확인한 내용만 정리하고, 각 카드에 확인 날짜를 적어 두었습니다. 가격과 재고는 결제 시점에 달라질 수 있습니다."],
             ["쿠폰 코드는 어느 사이트에서 쓸 수 있나요?",
-             "각 카드에 적은 확인 경로 그대로입니다. 2027-01-01 기준으로 살아 있는 코드만 남겼어요 — 세시간전 전용 클룩 쿠폰 3종(세시간전2701~2703, ~3/31), 오사카 주유패스 10%(10OFFOAP), 유로카 렌터카 30%(KR30OFFEUROPCAR, ~1/8), 마스터카드 호텔 22%(MC22OFFHOTEL), Hertz 15%(CARRENTALHERTZ), 상시 코드 HOTELONAPP·TAKAYAMA2800·JRBUSAN26·JRWDELIVERY·HQHOTEL24·HQATT24입니다. 12/31에 끝난 유럽 투어 20%(KLKEUTOUR20%)·일본 겨울 5%(TNA5223128)·일본 호텔 7%·상하이 디즈니 15%는 삭제했고, 결제창에서 적용 여부를 꼭 확인하세요."],
+             "각 카드에 적은 확인 경로 그대로입니다. 2027-01-02 기준으로 살아 있는 코드만 남겼어요 — 세시간전 전용 클룩 쿠폰 3종(세시간전2701~2703, ~3/31), 유럽 투어 20%(27KLKEUTOUR20%, ~1/31 · 제휴 메일 기준), 필리핀 호텔 10%(SWITCHTOSUMMERHT10, ~1/15), 호텔 페스타 홍콩 호텔 3만원(HKHOLICHOTEL3)·카카오페이 호텔 5%(WNNWKKP27HOTJAN, ~1/31), 오사카 주유패스 10%(10OFFOAP), 유로카 렌터카 30%(KR30OFFEUROPCAR, ~1/8), 마스터카드 호텔 22%(MC22OFFHOTEL), Hertz 15%(CARRENTALHERTZ), 상시 코드 HOTELONAPP·TAKAYAMA2800·JRBUSAN26·JRWDELIVERY·HQHOTEL24·HQATT24입니다. 12/31에 끝난 유럽 투어 20%(KLKEUTOUR20%)·일본 겨울 5%(TNA5223128)·일본 호텔 7%·상하이 디즈니 15%는 삭제했고, 결제창에서 적용 여부를 꼭 확인하세요."],
             ["항공권 최저가는 어디서 보나요?",
              "상단 메뉴의 '항공권 특가'에서 트립닷컴 기준 최저가와 프로모션을 확인할 수 있습니다."],
         ],
@@ -132,7 +132,7 @@ L = {
             ["Where do these deals come from?",
              "Only from official Klook and Trip.com pages, checked on the date shown on each card. Prices and availability can change at checkout."],
             ["Can I use the coupon codes listed on this page?",
-             "Only codes still live on 1 Jan 2027 are listed: the three 3hours-only Klook coupons (세시간전2701–2703, until 31 Mar), Osaka Amazing Pass 10% (10OFFOAP), Europcar 30% (KR30OFFEUROPCAR, until 8 Jan), Mastercard hotels 22% (MC22OFFHOTEL), Hertz 15% (CARRENTALHERTZ), and the always-on HOTELONAPP, TAKAYAMA2800, JRBUSAN26, JRWDELIVERY, HQHOTEL24 and HQATT24. Europe tours 20% (KLKEUTOUR20%), Japan winter 5% (TNA5223128), Japan hotels 7% and Shanghai Disney 15% ended on 31 Dec and were removed. Checkout application is not yet verified — please confirm at checkout."],
+             "Only codes still live on 2 Jan 2027 are listed: the three 3hours-only Klook coupons (세시간전2701–2703, until 31 Mar), Europe tours 20% (27KLKEUTOUR20%, until 31 Jan — from the Klook affiliate email), Philippine hotels 10% (SWITCHTOSUMMERHT10, until 15 Jan), Hotel Festa Hong Kong hotels KRW 30,000 off (HKHOLICHOTEL3) and KakaoPay hotels 5% (WNNWKKP27HOTJAN, until 31 Jan), Osaka Amazing Pass 10% (10OFFOAP), Europcar 30% (KR30OFFEUROPCAR, until 8 Jan), Mastercard hotels 22% (MC22OFFHOTEL), Hertz 15% (CARRENTALHERTZ), and the always-on HOTELONAPP, TAKAYAMA2800, JRBUSAN26, JRWDELIVERY, HQHOTEL24 and HQATT24. Europe tours 20% (KLKEUTOUR20%), Japan winter 5% (TNA5223128), Japan hotels 7% and Shanghai Disney 15% ended on 31 Dec and were removed. Checkout application is not yet verified — please confirm at checkout."],
             ["Where are the flight deals?",
              "Open 'Flight deals' in the menu — lowest fares and promotions from Trip.com."],
         ],
@@ -174,7 +174,7 @@ L = {
             ["這裡的優惠代碼從哪裡來？",
              "只整理 Klook、Trip.com 官方頁面確認到的內容，每張卡片都標示查核日期。價格與庫存以結帳時為準。"],
             ["本頁的優惠代碼可以用嗎？",
-             "只保留 2027-01-01 仍有效的代碼：三小時前專屬 Klook 優惠券（세시간전2701–2703，至 3/31）、大阪周遊卡 10%（10OFFOAP）、Europcar 租車 30%（KR30OFFEUROPCAR，至 1/8）、Mastercard 飯店 22%（MC22OFFHOTEL）、Hertz 15%（CARRENTALHERTZ），以及常設代碼 HOTELONAPP、TAKAYAMA2800、JR BUSAN26、JRWDELIVERY、HQHOTEL24、HQATT24。已於 12/31 結束的歐洲團 20%（KLKEUTOUR20%）、日本冬季 5%（TNA5223128）、日本飯店 7%、上海迪士尼 15% 已移除，結帳頁是否適用請於結帳時確認。"],
+             "只保留 2027-01-02 仍有效的代碼：三小時前專屬 Klook 優惠券（세시간전2701–2703，至 3/31）、歐洲團 20%（27KLKEUTOUR20%，至 1/31，依 Klook 聯盟郵件）、菲律賓飯店 10%（SWITCHTOSUMMERHT10，至 1/15）、香港飯店 3 萬韓元（HKHOLICHOTEL3，至 1/31）與 KakaoPay 飯店 5%（WNNWKKP27HOTJAN，至 1/31）、大阪周遊卡 10%（10OFFOAP）、Europcar 租車 30%（KR30OFFEUROPCAR，至 1/8）、Mastercard 飯店 22%（MC22OFFHOTEL）、Hertz 15%（CARRENTALHERTZ），以及常設代碼 HOTELONAPP、TAKAYAMA2800、JR BUSAN26、JRWDELIVERY、HQHOTEL24、HQATT24。已於 12/31 結束的歐洲團 20%（KLKEUTOUR20%）、日本冬季 5%（TNA5223128）、日本飯店 7%、上海迪士尼 15% 已移除，結帳頁是否適用請於結帳時確認。"],
             ["機票優惠在哪裡？",
              "點選上方「機票優惠」即可查看 Trip.com 的最低票價與活動。"],
         ],
@@ -216,7 +216,7 @@ L = {
             ["このサイトのクーポンコードはどこで確認したものですか？",
              "Klook・Trip.com の公式ページで確認できた内容だけを掲載し、各カードに確認日を記載しています。価格・在庫は決済時に変わる場合があります。"],
             ["このページのクーポンコードは使えますか？",
-             "2027-01-01 時点で有効なコードのみ掲載しています：3hours 専用 Klook クーポン3種（세시간전2701〜2703・3/31まで）、大阪周遊パス10%（10OFFOAP）、Europcar レンタカー30%（KR30OFFEUROPCAR・1/8まで）、Mastercard ホテル22%（MC22OFFHOTEL）、Hertz 15%（CARRENTALHERTZ）、常設の HOTELONAPP・TAKAYAMA2800・JR BUSAN26・JRWDELIVERY・HQHOTEL24・HQATT24 です。12/31 に終了したヨーロッパツアー20%（KLKEUTOUR20%）、日本冬5%（TNA5223128）、日本ホテル7%、上海ディズニー15% は削除しました。決済画面での適用は未確認なので決済時にご確認ください。"],
+             "2027-01-02 時点で有効なコードのみ掲載しています：3hours 専用 Klook クーポン3種（세시간전2701〜2703・3/31まで）、ヨーロッパツアー20%（27KLKEUTOUR20%・1/31まで・Klook アフィリエイトメール基準）、フィリピンホテル10%（SWITCHTOSUMMERHT10・1/15まで）、ホテルフェスタ香港ホテル3万ウォン（HKHOLICHOTEL3）・KakaoPayホテル5%（WNNWKKP27HOTJAN・1/31まで）、大阪周遊パス10%（10OFFOAP）、Europcar レンタカー30%（KR30OFFEUROPCAR・1/8まで）、Mastercard ホテル22%（MC22OFFHOTEL）、Hertz 15%（CARRENTALHERTZ）、常設の HOTELONAPP・TAKAYAMA2800・JR BUSAN26・JRWDELIVERY・HQHOTEL24・HQATT24 です。12/31 に終了したヨーロッパツアー20%（KLKEUTOUR20%）、日本冬5%（TNA5223128）、日本ホテル7%、上海ディズニー15% は削除しました。決済画面での適用は未確認なので決済時にご確認ください。"],
             ["航空券のセールはどこですか？",
              "上部の「航空券セール」から Trip.com の最安値・キャンペーンを確認できます。"],
         ],
@@ -258,7 +258,7 @@ L = {
             ["โค้ดในหน้านี้ตรวจสอบจากที่ไหน?",
              "เฉพาะข้อมูลที่ตรวจสอบจากหน้าเว็บทางการของ Klook และ Trip.com โดยระบุวันที่ตรวจสอบในแต่ละการ์ด ราคาและสถานะอาจเปลี่ยนตอนชำระเงิน"],
             ["โค้ดส่วนลดในหน้านี้ใช้ได้ไหม?",
-             "แสดงเฉพาะโค้ดที่ยังใช้ได้ ณ 1 ม.ค. 2027 ได้แก่ คูปอง Klook เฉพาะ 3hours 3 ใบ (세시간전2701–2703 ถึง 31 มี.ค.), Osaka Amazing Pass 10% (10OFFOAP), Europcar 30% (KR30OFFEUROPCAR ถึง 8 ม.ค.), โรงแรม Mastercard 22% (MC22OFFHOTEL), Hertz 15% (CARRENTALHERTZ) และโค้ดประจำ HOTELONAPP, TAKAYAMA2800, JRBUSAN26, JRWDELIVERY, HQHOTEL24, HQATT24 ส่วนโค้ดที่สิ้นสุด 31 ธ.ค. (ทัวร์ยุโรป 20% KLKEUTOUR20%, ญี่ปุ่นฤดูหนาว 5% TNA5223128, โรงแรมญี่ปุ่น 7%, Shanghai Disney 15%) ถูกลบแล้ว โปรดตรวจสอบการใช้งานตอนชำระเงิน"],
+             "แสดงเฉพาะโค้ดที่ยังใช้ได้ ณ 2 ม.ค. 2027 ได้แก่ คูปอง Klook เฉพาะ 3hours 3 ใบ (세시간전2701–2703 ถึง 31 มี.ค.), ทัวร์ยุโรป 20% (27KLKEUTOUR20% ถึง 31 ม.ค. ตามอีเมลพันธมิตร Klook), โรงแรมฟิลิปปินส์ 10% (SWITCHTOSUMMERHT10 ถึง 15 ม.ค.), โรงแรมฮ่องกง 30,000 วอน (HKHOLICHOTEL3) และโรงแรมจ่ายผ่าน KakaoPay 5% (WNNWKKP27HOTJAN ถึง 31 ม.ค.), Osaka Amazing Pass 10% (10OFFOAP), Europcar 30% (KR30OFFEUROPCAR ถึง 8 ม.ค.), โรงแรม Mastercard 22% (MC22OFFHOTEL), Hertz 15% (CARRENTALHERTZ) และโค้ดประจำ HOTELONAPP, TAKAYAMA2800, JRBUSAN26, JRWDELIVERY, HQHOTEL24, HQATT24 ส่วนโค้ดที่สิ้นสุด 31 ธ.ค. (ทัวร์ยุโรป 20% KLKEUTOUR20%, ญี่ปุ่นฤดูหนาว 5% TNA5223128, โรงแรมญี่ปุ่น 7%, Shanghai Disney 15%) ถูกลบแล้ว โปรดตรวจสอบการใช้งานตอนชำระเงิน"],
             ["ดีลตั๋วเครื่องบินอยู่ที่ไหน?",
              "เมนู 'ดีลตั๋วเครื่องบิน' ด้านบน รวมราคาถูกสุดและโปรโมชันจาก Trip.com"],
         ],
@@ -300,7 +300,7 @@ L = {
             ["De onde vêm estas ofertas?",
              "Apenas de páginas oficiais da Klook e Trip.com, verificadas na data indicada em cada cartão. Preços e disponibilidade podem mudar no checkout."],
             ["Posso usar os códigos promocionais desta página?",
-             "Só ficam os códigos válidos em 01/01/2027: os três cupons Klook exclusivos da 3hours (세시간전2701–2703, até 31/03), Osaka Amazing Pass 10% (10OFFOAP), Europcar 30% (KR30OFFEUROPCAR, até 08/01), hotéis Mastercard 22% (MC22OFFHOTEL), Hertz 15% (CARRENTALHERTZ) e os permanentes HOTELONAPP, TAKAYAMA2800, JRBUSAN26, JRWDELIVERY, HQHOTEL24 e HQATT24. Os códigos encerrados em 31/12 (tours na Europa 20% KLKEUTOUR20%, Japão inverno 5% TNA5223128, hotéis no Japão 7%, Shanghai Disney 15%) foram removidos. A aplicação no checkout ainda não foi verificada; confira no checkout."],
+             "Só ficam os códigos válidos em 02/01/2027: os três cupons Klook exclusivos da 3hours (세시간전2701–2703, até 31/03), tours na Europa 20% (27KLKEUTOUR20%, até 31/01 — conforme o e-mail de parceiros da Klook), hotéis nas Filipinas 10% (SWITCHTOSUMMERHT10, até 15/01), hotéis em Hong Kong 30.000 won (HKHOLICHOTEL3) e hotéis com KakaoPay 5% (WNNWKKP27HOTJAN, até 31/01), Osaka Amazing Pass 10% (10OFFOAP), Europcar 30% (KR30OFFEUROPCAR, até 08/01), hotéis Mastercard 22% (MC22OFFHOTEL), Hertz 15% (CARRENTALHERTZ) e os permanentes HOTELONAPP, TAKAYAMA2800, JRBUSAN26, JRWDELIVERY, HQHOTEL24 e HQATT24. Os códigos encerrados em 31/12 (tours na Europa 20% KLKEUTOUR20%, Japão inverno 5% TNA5223128, hotéis no Japão 7%, Shanghai Disney 15%) foram removidos. A aplicação no checkout ainda não foi verificada; confira no checkout."],
             ["Onde estão as ofertas de passagens?",
              "No menu 'Passagens' — tarifas mais baixas e promoções da Trip.com."],
         ],
@@ -369,7 +369,7 @@ PINS = {
         "kicker": "최신 쇼츠 주제",
         "title": "쇼츠에서 다룬 여행 3곳",
         "note": "유튜브·스레드 최신 쇼츠에서 소개한 주제를 바로 예약할 수 있게 모았습니다.",
-        "foot": "가격·운영 정보는 카드별 확인일(2026-12-25~2027-01-01) 기준이며 결제 시점에 달라질 수 있어요. 이 섹션에는 제휴 링크가 포함되어 있습니다.",
+        "foot": "가격·운영 정보는 카드별 확인일(2026-12-25~2027-01-02) 기준이며 결제 시점에 달라질 수 있어요. 이 섹션에는 제휴 링크가 포함되어 있습니다.",
         "cards": [
             {
                 "kicker": "마카오 · 호텔", "title": "갤럭시 마카오 — 그랜드 리조트 덱",
@@ -404,7 +404,7 @@ PINS = {
         "kicker": "Latest Shorts",
         "title": "Three trips from our latest Shorts",
         "note": "The places and deals from our latest YouTube and Threads Shorts — book them straight from here.",
-        "foot": "Prices and operating details are as checked on the date shown on each card (25 Dec 2026 – 1 Jan 2027, KST) and may change at checkout. This section includes affiliate links.",
+        "foot": "Prices and operating details are as checked on the date shown on each card (25 Dec 2026 – 2 Jan 2027, KST) and may change at checkout. This section includes affiliate links.",
         "cards": [
             {
                 "kicker": "Macau · Hotel", "title": "Galaxy Macau — Grand Resort Deck",
@@ -436,7 +436,7 @@ PINS = {
         "kicker": "最新 Shorts 主題",
         "title": "最新 Shorts 介紹的 3 個行程",
         "note": "把最新 YouTube・Threads Shorts 介紹的主題整理出來，可以直接點連結預訂。",
-        "foot": "價格與營業資訊以 2026-12-25（KST）查核為準，結帳時可能變動。本區含有聯盟連結。",
+        "foot": "價格與營業資訊以各卡片確認日（2026-12-25～2027-01-02，KST）為準，結帳時可能變動。本區含有聯盟連結。",
         "cards": [
             {
                 "kicker": "澳門 · 酒店", "title": "澳門銀河酒店 — 天浪淘園",
@@ -468,7 +468,7 @@ PINS = {
         "kicker": "最新ショート",
         "title": "最新ショートで紹介した3つの旅",
         "note": "YouTube・Threads の最新ショートで紹介したテーマを、そのまま予約できるようにまとめました。",
-        "foot": "価格・営業情報は各カードの確認日（2026-12-25〜2027-01-01・KST）時点のもので、決済時に変わる場合があります。このセクションにはアフィリエイトリンクが含まれます。",
+        "foot": "価格・営業情報は各カードの確認日（2026-12-25〜2027-01-02・KST）時点のもので、決済時に変わる場合があります。このセクションにはアフィリエイトリンクが含まれます。",
         "cards": [
             {
                 "kicker": "マカオ · ホテル", "title": "ギャラクシー・マカオ — グランド・リゾート・デッキ",
@@ -500,7 +500,7 @@ PINS = {
         "kicker": "Shorts ล่าสุด",
         "title": "3 ทริปจาก Shorts ล่าสุดของเรา",
         "note": "หัวข้อจาก YouTube และ Threads Shorts ล่าสุด กดจองได้ทันทีจากหน้านี้",
-        "foot": "ราคาและข้อมูลการให้บริการอ้างอิงวันที่ตรวจสอบบนแต่ละการ์ด (25 ธ.ค. 2026 – 1 ม.ค. 2027, KST) และอาจเปลี่ยนตอนชำระเงิน ส่วนนี้มีลิงก์พันธมิตร",
+        "foot": "ราคาและข้อมูลการให้บริการอ้างอิงวันที่ตรวจสอบบนแต่ละการ์ด (25 ธ.ค. 2026 – 2 ม.ค. 2027, KST) และอาจเปลี่ยนตอนชำระเงิน ส่วนนี้มีลิงก์พันธมิตร",
         "cards": [
             {
                 "kicker": "มาเก๊า · โรงแรม", "title": "Galaxy Macau — Grand Resort Deck",
@@ -532,7 +532,7 @@ PINS = {
         "kicker": "Shorts recentes",
         "title": "Três viagens dos nossos Shorts recentes",
         "note": "Temas dos nossos Shorts mais recentes no YouTube e no Threads — reserve direto por aqui.",
-        "foot": "Preços e informações conforme a data de verificação de cada card (25/12/2026 – 01/01/2027, KST) e podem mudar no checkout. Esta seção contém links de afiliados.",
+        "foot": "Preços e informações conforme a data de verificação de cada card (25/12/2026 – 02/01/2027, KST) e podem mudar no checkout. Esta seção contém links de afiliados.",
         "cards": [
             {
                 "kicker": "Macau · Hotel", "title": "Galaxy Hotel Macau — Grand Resort Deck",
